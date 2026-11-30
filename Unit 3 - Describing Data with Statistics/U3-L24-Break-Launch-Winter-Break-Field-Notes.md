@@ -56,7 +56,7 @@ deadline is real. Before you come back on Jan 4, do exactly this, on paper:
    seconds instead of five minutes.
 
 4. **Compute the five-number summary.** q1, median, q3 using the **same**
-   `percentile` convention you used in L08, L14, and L21: `k = (n - 1) x p`,
+   `percentile` convention you used in L08 and L14: `k = (n - 1) x p`,
    interpolate between the two values that straddle it. Write the `k` you
    computed for q1 and for q3.
 

@@ -4,7 +4,7 @@
 smallest thing a stranger can rely on.
 
 Last lab of the unit. You have written statistics code five times now: once
-each in L03, L05, L08, L14, and L21. Today you do the part nobody assigns:
+each in L03, L05, L08, and L14. Today you do the part nobody assigns:
 you make it into a **thing other people can use without breaking**.
 
 The bar is not "it works on my data." The bar is: someone else can call it,
@@ -21,7 +21,7 @@ R2. median(v)        -> float. Works for odd and even n.
 R3. mode(v)          -> the single most frequent value; None if no value is
                         strictly most frequent (all unique, or a tie at the top)
 R4. stdev(v)         -> float (population, divide by n).
-R5. percentile(v, p) -> float. p in [0, 1], matching U3 L08/L14/L21.
+R5. percentile(v, p) -> float. p in [0, 1], matching U3 L08/L14.
 R6. five_number(v)   -> (min, q1, median, q3, max)
 R7. iqr_fences(v)    -> (lo, hi)
 R8. outliers(v)      -> list, may be empty
@@ -65,7 +65,7 @@ Now every function **starts** with `_check`, including `stdev`.
 
 ### The functions
 
-Six of these you already wrote in L14 and L21. Paste them, add `_check` as the
+Six of these you already wrote in L14. Paste them, add `_check` as the
 first line of each, and delete the old `if not values: raise` lines that
 `_check` now handles for you. `mode` and the `percentile` range check are new.
 
@@ -345,7 +345,7 @@ Add a module docstring that answers, for a stranger:
 - What does this module compute? ______
 - **Population or sample standard deviation?** ______
 - Does `percentile` take 0–1 or 0–100? (It is 0–1. Say why that matches
-  U3 L08, L14, and L21 rather than contradicting them.) ______
+  U3 L08 and L14 rather than contradicting them.) ______
 - What happens on bad input? ______
 - What is `mode` for a tie? ______
 
