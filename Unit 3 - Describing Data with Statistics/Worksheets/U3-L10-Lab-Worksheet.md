@@ -10,6 +10,10 @@ Work top to bottom in your terminal and in privacy_audit.md. Change every box to
 
 ☐  Open the terminal and go to the lab repo:  cd ~/compmath-u3-stats-lab
 
+☐  Pull the starter files before you start. Required, not optional:  git pull   → Paste the first line it prints:
+
+_____________________________________________________________________
+
 ☐  Confirm where you are:  pwd   →  Path on screen:
 
 _____________________________________________________________________

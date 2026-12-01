@@ -12,10 +12,24 @@ anything until you can prove it is safe.
 
 ## PART 0 — SET UP (5 min)
 
+**Step 0 is a pull, and it is required before you touch anything else.**
+
 ```bash
 cd ~/compmath-u3-stats-lab
+git pull
 pwd
 ```
+
+Your repo was seeded before the starter files were finalized, so a clone
+made earlier is missing `README.md`, `journal-TEMPLATE.md`, `journal_check.yml`
+and `self_check.py`. The pull is what brings them in. A clean pull prints
+`Already up to date.`; if it lists files instead, that is expected — you just
+received the starter set, not an error. If it refuses to merge, stop and show
+me the terminal instead of forcing anything.
+
+Do this every lab, before your first keystroke. Pulling after you have written
+your audit file is how you end up with a merge conflict in the one file you
+have to submit.
 
 **Critical parsing note.** This file has a comment line, a real header, and
 quoted fields containing commas — every name looks like `"Jordan, Haddad"`.
