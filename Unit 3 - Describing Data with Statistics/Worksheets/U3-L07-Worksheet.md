@@ -1,9 +1,4 @@
-# U3 L07 — Paper Check: Centers and Spread
-
-Name: ___________________________  Date: ____
-
-
-Closed notes. Paper only, no terminals and no code. A calculator is allowed; Python is not. Show your arithmetic on every numeric answer — a bare answer with no working is a zero. Hand this sheet in at the end of the period.
+# U3 L07 — Paper Check: Centers and Spread    Name: ___________________________
 
 
 ## 1: Centers on a small dataset
@@ -38,10 +33,6 @@ B:  12  15  15  18  20  22  25
 
 _____________________________________________________________________
 
-
-_____________________________________________________________________
-
-
 ## 2: Even counts and quartiles
 
 
@@ -52,9 +43,11 @@ C:  4  7  9  12  15  19  22  26
 
 Eight values, so there is no single middle value. Use the linear-interpolation method: the percentile at fraction p sits at index k = (n − 1) × p, and you interpolate between the two values that bracket it.
 
-8. For p25, k = 7 × 0.25 = ______________   The bracketing values are ______________ and ______________   Q1 = ______________
+8. For p25, k = 7 × 0.25 = ______________
+The bracketing values are ______________ and ______________   Q1 = ______________
 
-9. For p75, k = 7 × 0.75 = ______________   The bracketing values are ______________ and ______________   Q3 = ______________
+9. For p75, k = 7 × 0.75 = ______________
+The bracketing values are ______________ and ______________   Q3 = ______________
 
 10. Median of C, from the two middle values ______________ and ______________ = ______________
 
@@ -64,7 +57,8 @@ Eight values, so there is no single middle value. Use the linear-interpolation m
 
 13. Upper fence = Q3 + 1.5 × IQR = ______________
 
-14. Is any value in C beyond that fence? ______________________  How far is the largest value from the fence? ______________
+14. Is any value in C beyond that fence? ______________________
+How far is the largest value from the fence? ______________
 
 15. What does that tell you about dataset C? Then compute the same fence for dataset A and state whether the 40 is beyond it.
 
@@ -92,19 +86,6 @@ ________  ________  ________  ________  ________  ________  ________  ________
 
 21. Square root of that = ______________ (**standard deviation**)
 
-22. Your step 20 answer is in squared units; step 21 is in the units of the data. Which of the two can you picture, and why did we have to take the square root at all?
-
-
-_____________________________________________________________________
-
-23. In one sentence: why is the standard deviation the number you show a non-mathematician, and the variance the one you keep for your own algebra?
-
-
-_____________________________________________________________________
-
-___
-
-
 ## 4: Which statistic? Justify your choice
 
 
@@ -121,11 +102,6 @@ Name the single best statistic for each claim and defend it in one sentence. A w
 
 
 
-6. Write a claim of your own about a real dataset, name its best statistic, and defend it.
-
-Claim: _______________________________________________________________
-
-Statistic: ______________   Defense: ______________________________
 
 
 ## 5: The interpretation set
@@ -160,18 +136,3 @@ Longest:        26 minutes
 
 
 _____________________________________________________________________
-
-8. The window 11.36 − 5.28 to 11.36 + 5.28 is 6.08 to 16.64. How much of the wait distribution does one standard deviation cover here, and what does the gap between that and the 68% rule of thumb tell you about the shape of the data?
-
-
-_____________________________________________________________________
-
-9. Someone wants to say "wait times are stable." Using only the five numbers above, write the strongest **honest** version of that claim, then the strongest **dishonest** version, so you can recognize both.
-
-
-_____________________________________________________________________
-
-
-_____________________________________________________________________
-
-**TURN IN** — this completed sheet, all five sections, with your working, at the end of the period.
