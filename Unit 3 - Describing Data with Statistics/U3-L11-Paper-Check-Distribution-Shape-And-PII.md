@@ -40,8 +40,7 @@ deviation. Show one line of work.
 12. variance = ______ (mean of the 12 squared deviations)
 13. standard deviation = ______ (square root, to 2 decimal places)
 14. Is the standard deviation bigger or smaller than the IQR from Part 1?
-    (Careful — the answer is **not** what most people expect. Your sd is
-    about 15.21 and your IQR is 21.50, so the sd is **smaller**.)
+    (Careful — the answer is **not** what most people expect.)
     Both are in minutes, but they answer different questions: the sd is a
     typical distance from the mean, while the IQR is the width of the middle
     half. Explain in one sentence why a single enormous value inflates the sd
