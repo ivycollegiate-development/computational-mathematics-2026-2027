@@ -4,7 +4,11 @@
 
 **Closed notes. Paper only. No laptop.** Show your arithmetic; a bare
 answer is not evidence. Every part below is checkable, so check your own work
-before you hand it in. Total 50 points.
+before you hand it in.
+
+**Two periods, one paper, 50 points.** Day 1: Parts 1-2 (25 pts). Day 2:
+Parts 3-4 (25 pts). The sheet stays in the room between periods and is
+collected at the bell on Day 2.
 
 ## PART 1 — PERCENTILES BY HAND (15 pts)
 
@@ -45,6 +49,13 @@ deviation. Show one line of work.
     typical distance from the mean, while the IQR is the width of the middle
     half. Explain in one sentence why a single enormous value inflates the sd
     but cannot inflate the IQR.
+
+## STOP — DAY 1 ENDS HERE
+
+Parts 1-2 are due at the bell. Do not start Part 3. Your sheet is collected
+and returned to you at the start of the next class.
+
+## DAY 2
 
 ## PART 3 — CLASSIFY THE COLUMNS (15 pts)
 
@@ -91,7 +102,8 @@ The file contains 120 members, 4 tiers, 30 members each.
 
 ## TURN IN
 
-Hand in this paper at the end of the period. Marked out of 50.
+Hand in this paper at the end of this period — the second of the two.
+Marked out of 50.
 
 Show all working. If you are unsure, write down what you tried — partial
 method with a wrong number scores higher than a right number with no method.

@@ -17,8 +17,8 @@ spend, tier — **without publishing anyone's identity**.
 
 The defining feature of this project is not the charts. It is that **the
 privacy filter runs first, and the dashboard refuses to render if it fails.**
-You built the requirements in L10, you measured the cost in L12, and tomorrow
-you build the engine that enforces them.
+You built the requirements in L10, you measured the cost in L12, and in the
+next class you build the engine that enforces them.
 
 ## PART 1 — DECIDE YOUR AUDIENCE (7 min)
 
@@ -112,14 +112,14 @@ Which of those five is the one you are most tempted to skip, and why?
 
 | Lab | Date | What you build |
 |---|---|---|
-| L14 | Dec 4 | `stats_engine.py` — load, compute, summarise |
-| L15 | Dec 7 | `privacy_filter.py` — the gate, and the refusals |
-| L17 | Dec 9 | `dashboard.py` — the four charts |
-| L19 | Dec 11 | Fix the findings from peer review |
+| L14 | Dec 8 | `stats_engine.py` — load, compute, summarise |
+| L15 | Dec 9 | `privacy_filter.py` — the gate, and the refusals |
+| L17 | Dec 11 | `dashboard.py` — the four charts |
+| L19 | Dec 15 | Fix the findings from peer review |
 
 Write one sentence per lab saying what *done* looks like. Keep this spec — in
-four days you will be graded against it, including by your classmates, who
-will read it during peer review on Dec 10.
+five class days you will be graded against it, including by your classmates,
+who will read it during peer review on Dec 14.
 
 ## DATASET APPROVAL
 
