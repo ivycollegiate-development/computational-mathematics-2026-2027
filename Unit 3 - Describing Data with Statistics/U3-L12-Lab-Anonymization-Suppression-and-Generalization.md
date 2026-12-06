@@ -14,8 +14,11 @@ decide how much trade is right, and to be able to defend it.
 
 ```bash
 cd ~/compmath-u3-stats-lab
+git pull
 pwd
 ```
+
+`git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone will give you stale numbers everywhere below.
 
 ```python
 import csv
@@ -65,18 +68,14 @@ for fields, label in combos:
 
 Write these in your notes:
 
-1. `Zip_Code` alone: how many distinct values, and what is *k*? (109
-   distinct, so **k = 1**.)
-2. `Age + Zip_Code`: how many groups, and what is *k*? (This is the one to
-   stare at. **120 groups from 120 rows, k = 1** — every single member is
-   unique on age and zip together.)
-3. `Age` alone: *k* = ______ (45 distinct ages across 120 members, and 13 of
-   those ages belong to exactly one person. So k = 1 here too — just via a
-   different route.)
+1. `Zip_Code` alone: how many distinct values, and what is *k*? ______
+2. `Age + Zip_Code`: how many groups, and what is *k*? ______
+   (This is the one to stare at.)
+3. `Age` alone: *k* = ______
 
 **The lesson:** a column can be harmless by itself and lethal in combination.
-Zip alone is 109 values; age alone is 45. Together they identify all 120
-people. Neither is a name.
+Write down what your run printed for columns one and two, then look at what
+the pair does. Neither column is a name.
 
 ## PART 2 — TECHNIQUE 1: SUPPRESSION (15 min)
 
@@ -98,13 +97,11 @@ for field in ("City", "Membership_Tier", "Zip_Code", "Age"):
           f"k_now={k_value(kept, [field])}")
 ```
 
-- Grouping by `City` drops **0** rows and leaves k = 20. Nothing to do.
-- Grouping by `Zip_Code` drops **all 120 rows** — the `k` printed is **0**,
-  not a number, because the list is empty. That is the most important line in
-  this lab. Read the lesson: *no zip code appears more than 5 times*, so a
-  k≥5 rule on zip keeps nothing at all. You did not anonymize the data; you
-  deleted it.
-- By `Age` it drops **91** rows and keeps 29, leaving k = 5. Partly working.
+- Grouping by `City`: nothing to do — every group is already large.
+- Grouping by `Zip_Code`: read that line very carefully. The `k` printed is
+  **0**, and 0 is not a count of people — it is what `k_value` returns for an
+  empty list. That is the most important line in this lab.
+- By `Age`: partly working. Note how many rows it costs you to get there.
 
 Then: what is the *right* threshold? Try a rule of `k >= 5` and a stricter
 `k >= 10` and compare what survives.
@@ -116,12 +113,11 @@ for rule in (3, 5, 10):
 ```
 
 4. For a rule of **k ≥ 5**, how many rows survive grouping by `Zip_Code`?
-   (**Zero**.) Now try **k ≥ 3**: you keep just **3** rows out of 120. Is a
-   3-person dataset a privacy win? What have you actually produced?
+   ______ Now try **k ≥ 3**: how many survive? ______ Is a 3-person
+   dataset a privacy win? What have you actually produced?
 5. Why is a big drop a *warning sign* rather than a *success*? What does a
-   120-row drop tell you about the column you grouped on? (It tells you the
-   column was unique per person, so it should have been *dropped as a column*
-   in L10 — not filtered row by row.)
+   120-row drop tell you about the column you grouped on, and what should
+   have happened to that column back in L10?
 
 ## PART 3 — TECHNIQUE 2: GENERALIZATION (20 min)
 
@@ -156,32 +152,25 @@ for (z, city), n in sorted(cross.items()):
     print(f"  {z} -> {city:<10} {n}")
 ```
 
-Notice that **every** `Zip3` appears with exactly one `City`. Now you see why.
+Print the crosstab below and read the mapping. **Every** `Zip3` appears with
+exactly one `City`. Now you see why.
 
 Answer in your notes:
 
-6. Read the table honestly: a 10-year age band alone gives k = **3** — still
-   below 5. Band + city gives k = **1** with **6** people still unique. Band
-   + city + tier gives k = **1** with **14** unique.
-   **None of these reach k ≥ 5.** Stop and look at that, because it is the
-   surprise of this lab: **adding** a column made anonymity *worse*.
-7. Try a wider band. A **15-year** band alone gives k = **15** — comfortably
-   above 5. But adding tier back on drops it to k = **1** with 1 person
-   unique. A **25-year** band gives k = **16** alone, and k = **3** with tier.
+6. Read the table honestly: record *k* for each of the four combinations.
+   ______ Does any of them reach k ≥ 5? ______ Stop and look at that,
+   because it is the surprise of this lab: **adding** a column made anonymity
+   *worse*. Say why, in one sentence.
+7. Try a wider band. Record *k* for a **15-year** band alone and with tier
+   back on. ______ Then a **25-year** band alone and with tier. ______
    So: how many of the 120 members remain individually identifiable under
    your best option? Write the number down. (The honest answer is *some*,
    unless you give up a whole dimension.)
-8. Try a **5-year** age band instead of 10. Does *k* go up or down, and why?
-   Is a narrower band more private? (It is *less* private — every extra year
-   of precision is a chance to become unique. You are trading accuracy for
-   privacy, and both directions cost something.)
-9. What happened to `Zip3`? It produced only **6** values, so k = 20 and
-   nothing looks unique. But check what those six prefixes actually are:
-   print the crosstab of `Zip3` against `City`.
-   Every `Zip3` maps to exactly **one** city, and Taichung owns two of them.
-   **`Zip3` is just `City` wearing a disguise.** Keeping both is publishing
-   the same fact twice and pretending you anonymized one of them. Did you
-   gain privacy? No.
+8. Try a **5-year** age band instead of 10. Does *k* go up or down? ______
+   Why? Is a narrower band more private? Say why not.
+9. What happened to `Zip3`? How many values did it produce, and what *k*?
+   ______ Print the crosstab of `Zip3` against `City` and read the mapping.
+   What does that make `Zip3`, and what does it cost you to publish both?
 
 ## PART 4 — YOUR ANONYMIZATION PASS (20 min)
 
@@ -226,10 +215,10 @@ Your job: make it work end to end and **report**, in a file
 `anonymization_report.md`:
 
 1. The *k* before and after, using `["Age", "Zip_Code", "City"]` as the
-   published identifying fields. (Before: k = 1 with 120 unique. After: report
-   what you actually got — and if it is still 1, say so plainly. An honest
-   k = 1 with a written explanation is a better report than a k you got by
-   deleting rows until the number looked good.)
+   published identifying fields. Report what you actually got — and if it is
+   still 1, say so plainly. An honest k = 1 with a written explanation is a
+   better report than a k you got by deleting rows until the number looked
+   good.
 2. Whether any direct identifier survives (there must be none).
 3. What each transformation cost in accuracy — one sentence per technique.
 4. Your final recommendation for `age_width` and `zip_digits`, with a
@@ -255,7 +244,7 @@ git commit -m "U3 L12 anonymization pass: suppression, generalization, measured 
 git push
 ```
 
-## TURN IN — PULL REQUEST LINK (due 11:59 PM tonight)
+## TURN IN — PUSH CONFIRMATION SCREENSHOT (due 11:59 PM tonight)
 
 Your `anonymize.py` and `anonymization_report.md`, pushed above, are the
 turn-in. Submit the **push confirmation line** as a screenshot to this

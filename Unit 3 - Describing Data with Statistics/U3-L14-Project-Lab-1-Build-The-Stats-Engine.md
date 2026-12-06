@@ -267,7 +267,7 @@ git commit -m "U3 L14 stats engine: load, summarise, group, fence, with assertio
 git push -u origin u3-dashboard
 ```
 
-## TURN IN — PULL REQUEST LINK (due 11:59 PM tonight)
+## TURN IN — PUSH CONFIRMATION SCREENSHOT (due 11:59 PM tonight)
 
 Your `stats_engine.py`, pushed above, is the turn-in. Submit the **push
 confirmation line** as a screenshot to this assignment on Google Classroom.

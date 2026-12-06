@@ -306,7 +306,7 @@ git commit -m "U3 L17 dashboard: four gated charts, each labelled with its stati
 git push
 ```
 
-## TURN IN — PULL REQUEST LINK (due 11:59 PM tonight)
+## TURN IN — PUSH CONFIRMATION SCREENSHOT (due 11:59 PM tonight)
 
 Your `dashboard.py` and `dashboard.png`, pushed above, are the turn-in.
 Submit the **push confirmation line** as a screenshot to this assignment on
