@@ -46,7 +46,7 @@
 || 12 | **Nov 16 (Assessment)** | **Nov 17** | **Nov 18** | **Nov 19** | **Nov 20** | U3 ||
 ||| 13 | **Nov 23** (L05 Day 01) | **Nov 24** (L05 Day 02) | **Nov 25** (L05 Day 03) | Nov 26 — NO CLASS | **Nov 27** (L07 Paper Check) | U3 ||
 ||| 14 | **Nov 30** (L08) | **Dec 01** (L09) | **Dec 02** (L10) | **Dec 03** (L11 Paper Check, Day 1) | **Dec 04** (L11 Paper Check, Day 2) | U3 ||
-||| 15 | **Dec 07** (L12+L13) | **Dec 08** (L14) | **Dec 09** (L15) | **Dec 10** (L16 Paper Check) | **Dec 11** (L17) | U3 ||
+||| 15 | **Dec 07** (L12) | **Dec 08** (L13+L14) | **Dec 09** (L15) | **Dec 10** (L16 Paper Check) | **Dec 11** (L17) | U3 ||
 ||| 16 | **Dec 14** (L18) | **Dec 15** (L19+L20) | **Dec 16** (L22 Paper Check) | **Dec 17** (L23+L24) | Dec 18½ — NO CLASS | U3→project ||
 | | | | **=== WINTER BREAK ===** | Dec 19–Jan 3 | | |
 || 17 | **Jan 04** | **Jan 05** | **Jan 06** | **Jan 07** | **Jan 08** | U4 ||
