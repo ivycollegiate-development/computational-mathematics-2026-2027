@@ -8,7 +8,7 @@ Work top to bottom in your terminal with the lab open beside this sheet. Change 
 
 ## 0: Set up
 
-☐  Open the terminal and go to the lab repo:  cd ~/compmath-u3-stats-lab
+☐  Open the terminal, go to the lab repo and pull:  cd ~/compmath-u3-stats-lab   then   git pull
 
 ☐  Confirm where you are, then copy the path it prints:
 

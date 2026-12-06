@@ -9,7 +9,7 @@ Work top to bottom as you build the dashboard, filling this sheet from your own 
 
 ## 0: Set up
 
-☐  In the terminal:  cd ~/compmath-u3-stats-lab   then   git checkout u3-dashboard   then   ls stats_engine.py privacy_filter.py   then   git branch --show-current — record the branch it prints below.
+☐  In the terminal:  cd ~/compmath-u3-stats-lab   then   git pull   then   git checkout u3-dashboard   then   ls stats_engine.py privacy_filter.py   then   git branch --show-current — record the branch it prints below.
 
 ☐  Create dashboard.py in that repo. No new libraries — matplotlib and csv, as in Unit 2.
 
