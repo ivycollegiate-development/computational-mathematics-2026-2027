@@ -14,8 +14,11 @@ dataset.**
 
 ```bash
 cd ~/compmath-u3-stats-lab
+git pull
 git checkout u3-dashboard
 ```
+
+`git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone gives you stale numbers.
 
 Create `privacy_filter.py`. It will import from yesterday's file:
 

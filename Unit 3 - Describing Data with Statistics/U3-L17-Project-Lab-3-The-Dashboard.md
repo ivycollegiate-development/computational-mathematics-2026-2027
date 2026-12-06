@@ -13,8 +13,11 @@ title, axis labels with units, and a note naming what it hides.
 
 ```bash
 cd ~/compmath-u3-stats-lab
+git pull
 git checkout u3-dashboard
 ```
+
+`git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone gives you stale numbers.
 
 You should have `stats_engine.py` and `privacy_filter.py` in your repo. You
 are adding `dashboard.py`. No new libraries — matplotlib and `csv`, same as

@@ -16,9 +16,12 @@ block is checked by an assertion.
 
 ```bash
 cd ~/compmath-u3-stats-lab
+git pull
 git checkout -b u3-dashboard
 pwd
 ```
+
+`git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone gives you stale numbers.
 
 Create `stats_engine.py` in your repo. Everything today goes in that one file.
 
