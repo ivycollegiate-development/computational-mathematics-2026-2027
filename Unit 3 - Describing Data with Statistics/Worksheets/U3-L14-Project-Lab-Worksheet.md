@@ -8,7 +8,7 @@ Work top to bottom, terminal and editor side by side. Change each ☐ to ☑ onc
 
 ## 0: Set up
 
-☐  Go to the repo and branch:  cd ~/compmath-u3-stats-lab   then   git checkout -b u3-dashboard
+☐  Go to the repo, pull, and branch:  cd ~/compmath-u3-stats-lab   then   git pull   then   git checkout -b u3-dashboard
 
 ☐  Confirm where you are:  pwd   →  paste the path your shell printed:
 

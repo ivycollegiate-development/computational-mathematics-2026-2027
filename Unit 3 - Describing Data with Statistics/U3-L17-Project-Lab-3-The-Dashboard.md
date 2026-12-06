@@ -85,8 +85,8 @@ def chart_spend_distribution(rows, ax):
             bbox=dict(boxstyle="round", facecolor="#fff8e1", edgecolor="#d0a000"))
 ```
 
-**Before you run it, fix one thing in the code above.** The first draft of
-that text box computed the median as `sorted(values)[len(values)//2]`. That
+**The code above is right — the first draft of it was not.** That text box
+first computed the median as `sorted(values)[len(values)//2]`. That
 is wrong, and it is wrong in a way worth understanding: with 120 values,
 `len(values)//2` is 60, which is the **61st** value, not the middle. A true
 median averages the 60th and 61st. The text box would have printed **96.42**
