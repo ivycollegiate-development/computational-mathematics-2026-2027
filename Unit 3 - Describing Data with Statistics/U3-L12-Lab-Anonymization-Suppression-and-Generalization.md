@@ -152,6 +152,8 @@ for fields, label in ((["Age_Band"],               "age band (10-wide)"),
 cross = Counter((b["Zip3"], b["City"]) for b in banded)
 for (z, city), n in sorted(cross.items()):
     print(f"  {z} -> {city:<10} {n}")
+
+exit()
 ```
 
 Print the crosstab below and read the mapping. **Every** `Zip3` appears with
@@ -180,6 +182,9 @@ Now build the function the project will actually use. Write
 `anonymize.py` in your repo with this design:
 
 ```python
+
+python3
+
 import csv
 from collections import Counter
 
@@ -211,6 +216,8 @@ def k_value(rows, fields):
     if not rows:
         return 0
     return min(Counter(tuple(r[f] for f in fields) for r in rows).values())
+
+exit()
 ```
 
 Your job: make it work end to end and **report**, in a file
