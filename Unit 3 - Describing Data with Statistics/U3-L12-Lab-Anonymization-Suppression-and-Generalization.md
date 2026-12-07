@@ -21,6 +21,8 @@ pwd
 `git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone will give you stale numbers everywhere below.
 
 ```python
+python3
+
 import csv
 import statistics as st
 from collections import Counter
