@@ -16,13 +16,16 @@ decide how much trade is right, and to be able to defend it.
 cd ~/compmath-u3-stats-lab
 git pull
 pwd
+python3
 ```
 
 `git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone will give you stale numbers everywhere below.
 
-```python
-python3
+You are now in the Python REPL (the prompt shows `>>>`). Paste each Python
+block below at that prompt. **Keep this one session open through Part 3** —
+`rows`, `banded` and `k_value` exist only inside it.
 
+```python
 import csv
 import statistics as st
 from collections import Counter
@@ -152,9 +155,14 @@ for fields, label in ((["Age_Band"],               "age band (10-wide)"),
 cross = Counter((b["Zip3"], b["City"]) for b in banded)
 for (z, city), n in sorted(cross.items()):
     print(f"  {z} -> {city:<10} {n}")
+```
 
+```bash
 exit()
 ```
+
+Leave the REPL (`exit()`, or Ctrl-D) before Part 4 — from here you are
+writing a file, not typing at a prompt.
 
 Print the crosstab below and read the mapping. **Every** `Zip3` appears with
 exactly one `City`. Now you see why.
@@ -179,12 +187,10 @@ Answer in your notes:
 ## PART 4 — YOUR ANONYMIZATION PASS (20 min)
 
 Now build the function the project will actually use. Write
-`anonymize.py` in your repo with this design:
+`anonymize.py` in your repo with this design (**a file, not the REPL** — save
+it with `nano anonymize.py` or VS Code, then run `python3 anonymize.py`):
 
 ```python
-
-python3
-
 import csv
 from collections import Counter
 
@@ -216,8 +222,6 @@ def k_value(rows, fields):
     if not rows:
         return 0
     return min(Counter(tuple(r[f] for f in fields) for r in rows).values())
-
-exit()
 ```
 
 Your job: make it work end to end and **report**, in a file
