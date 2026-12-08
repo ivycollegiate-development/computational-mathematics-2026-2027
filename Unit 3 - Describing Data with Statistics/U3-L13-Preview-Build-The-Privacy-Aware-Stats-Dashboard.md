@@ -112,14 +112,14 @@ Which of those five is the one you are most tempted to skip, and why?
 
 | Lab | Date | What you build |
 |---|---|---|
-| L14 | Dec 8 | `stats_engine.py` — load, compute, summarise |
-| L15 | Dec 9 | `privacy_filter.py` — the gate, and the refusals |
-| L17 | Dec 11 | `dashboard.py` — the four charts |
-| L19 | Dec 15 | Fix the findings from peer review |
+| L14 | Dec 10 | `stats_engine.py` — load, compute, summarise |
+| L15 | Dec 11 | `privacy_filter.py` — the gate, and the refusals |
+| L17 | Dec 14 | `dashboard.py` — the four charts |
+| L19 | Dec 16 | Fix the findings from peer review |
 
 Write one sentence per lab saying what *done* looks like. Keep this spec — in
 five class days you will be graded against it, including by your classmates,
-who will read it during peer review on Dec 14.
+who will read it during peer review on Dec 15.
 
 ## DATASET APPROVAL
 
