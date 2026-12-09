@@ -120,7 +120,7 @@ Your definition of done must include all five of these:
 15. Which of those five are you most tempted to skip, and why? ______________________
 
 
-## 5: Plan the four labs
+## 5: Plan the five labs
 
 
 | Lab | Date | What you build | What done looks like |
@@ -129,6 +129,7 @@ Your definition of done must include all five of these:
 | L15 | Dec 11 | privacy_filter.py — the gate, and the refusals | ______________________ |
 | L17 | Dec 14 | dashboard.py — the two charts (spend histogram, median spend by city) | ______________________ |
 | L19 | Dec 15 | Fix the findings from the in-class peer swap | ______________________ |
+| L20 | Dec 16 | README, polish, self-audit, and the written defense | ______________________ |
 
 
 

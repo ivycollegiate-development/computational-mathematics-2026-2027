@@ -75,7 +75,7 @@ b. The single value responsible for the entire impression is ___________________
 
 c. Rewrite the tier comparison so it is honest, in one sentence: ______________________
 
-8. **Reading a number you have never seen.** A chart title says **"Average satisfaction"**, the ratings run 1 to 5, and the distribution is strongly right-skewed — most people answer 4 or 5, a few answer 1.
+8. **Reading a number you have never seen.** A chart title says **"Average satisfaction"**, the ratings run 1 to 5, and the distribution is strongly left-skewed — most people answer 4 or 5, a few answer 1.
 
 a. The word "average" is ambiguous between ______________________ and ______________________
 

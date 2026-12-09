@@ -4,6 +4,10 @@
 Name: ___________________________  Date: ____   Period: ____
 
 
+> **Superseded 2026-12-09.** L23 was retired, so Part A of this sheet has no
+> lesson. The winter-break field notes now live on their own sheet:
+> `Worksheets/U3-L24-Winter-Break-Field-Notes.md`. Kept for the record only.
+
 Two lessons, one sheet: Part A is the statslib lab, Part B is the break launch. Work top to bottom from your own terminal and change each ☐ to ☑ as you finish that step. Every number here comes off your own screen or your own paper — nothing on this sheet gives you the answer, and the sheet is checked against your output, not against a key.
 
 
