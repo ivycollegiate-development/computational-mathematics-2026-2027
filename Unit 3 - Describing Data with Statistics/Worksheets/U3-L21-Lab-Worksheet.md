@@ -28,7 +28,7 @@ values returned for Age = ______________________
 
 ## 2: Build the fence
 
-☐  Type five_number(values) and iqr_fences(values) from PART 1. Reuse your percentile from U3 L08 and U3 L14 — copy it, do not rewrite it.
+☐  Type five_number(values) — that function is in the engine you built in L14. Then write iqr_fences(values) yourself in this lab's PART 1; it is new today, which is the point of the lesson. Reuse your percentile from U3 L08 and U3 L14 — copy it, do not rewrite it.
 
 ☐  Run five_number on Monthly_Visits. Record all five numbers and both fences:
 
