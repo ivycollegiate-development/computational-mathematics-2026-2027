@@ -24,11 +24,27 @@ cd ~/compmath-u3-stats-lab
 git pull
 git checkout -b u3-dashboard
 pwd
+ls data/u3_project_dataset.csv
 ```
 
 `git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone gives you stale numbers.
 
-Create `stats_engine.py` in your repo. Everything today goes in that one file.
+`pwd` must end in `/compmath-u3-stats-lab`, and `ls` must print the dataset path rather than `No such file or directory`. If either one fails you are in the wrong folder, and nothing below will work from there. `git checkout -b` creates the branch the first time; if it answers `fatal: a branch named 'u3-dashboard' already exists`, you made it on an earlier attempt — run `git checkout u3-dashboard` without the `-b`.
+
+**Create the file — at the repo root, never inside `data/`:**
+
+```bash
+touch stats_engine.py
+code stats_engine.py
+```
+
+`touch` makes the empty file so the editor has something to open; `code` opens it in the editor pane. Everything today goes in that one file.
+
+Two checks before you type a line: the editor tab reads `stats_engine.py`, and the Explorer on the left shows it beside `data/`, not inside it. A tab reading `data/stats_engine.py` means you are standing in `data/` — run `rm data/stats_engine.py`, then `cd ..`, `pwd`, and create it again from the repo root.
+
+`code` not found? Use `code-server stats_engine.py`. No editor pane either way? In the Explorer, right-click a blank area → **New File** → `stats_engine.py`, at the same level as `data/`.
+
+The file is empty on purpose — PART 1 fills it. Every run today is `python3 stats_engine.py` from this folder, or `python stats_engine.py` if `python3` is not found.
 
 ## PART 1 — THE LOADER (8 min)
 
