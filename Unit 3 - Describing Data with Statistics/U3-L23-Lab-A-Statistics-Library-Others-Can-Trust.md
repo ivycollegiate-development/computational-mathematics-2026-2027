@@ -1,5 +1,10 @@
 # U3 L23 — Lab: A Statistics Library Others Can Trust
 
+> **RETIRED — not scheduled (2026-12-09).** There is no day for it before the Dec 17 close, and
+> nothing grades it. The artifact it would have produced (`statslib.py`) is replaced by
+> `stats_engine.py` from L14, which the L25 return day now runs. Kept as an optional
+> extra-credit or summer-school lab.
+
 **LO:** build a tested, documented module with honest error handling — the
 smallest thing a stranger can rely on.
 

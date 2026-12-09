@@ -11,7 +11,10 @@ type them.
 **SHOW YOUR WORK.** A bare answer to a percentile question earns half credit.
 For every numeric answer, write the setup line and then the answer.
 
-You have 55 minutes. There are 25 points.
+You have 25 minutes for the check and 25 points to earn. The rest of the
+period is the swap-and-grade: you mark a partner's paper against the projected
+key while the class corrects, and the last fifteen minutes are the winter-break
+field-notes handout (L24).
 
 ---
 

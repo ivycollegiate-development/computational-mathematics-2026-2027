@@ -17,12 +17,12 @@ wrong *before* it is graded.
 pwd
 cd ~/compmath-u3-stats-lab
 git pull
-python3 statslib.py
+python3 stats_engine.py
 ls data/
 ```
 
 - If your clone lives somewhere else, `cd ~` first and check with `ls`.
-- **If `statslib.py` runs and prints `all tests passed`**, good. If any test
+- **If `stats_engine.py` runs and prints `all tests passed`**, good. If any test
   still fails from Dec 17, do not delete it — fix it today, and note what the
   bug was.
 
@@ -95,7 +95,7 @@ chat — this one is yours, because a group answer is a negotiated answer.
 - The one I could do again *right now*, cold, without looking: ______
 - The one I have been **faking**: ______
 - The one I still cannot tell apart from its neighbour: ______
-- If my `statslib.py` had to ship and I could not fix it, which one function
+- If my `stats_engine.py` had to ship and I could not fix it, which one function
   would scare me least to leave broken, and which one would scare me most: ______
 
 **The last line is the interesting one.** A person who knows which part of

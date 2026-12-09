@@ -2,7 +2,7 @@
 
 **LO:** finish, document, and defend a dashboard that a stranger can trust.
 
-Last project day. Everything after this is the wrap-up unit (L22–L23), so
+Last project day. Everything after this is the wrap-up (L22's paper check), so
 what you leave behind is what gets graded. Today is about the unglamorous
 work that separates a working program from something you would be willing to
 put your name on.
@@ -208,7 +208,8 @@ just not gradable, because the numbers are the work.
 
 ## AND THEN
 
-L22–L23 close the unit: a paper check and a statistics library
-other people can trust. Your dashboard becomes the reference implementation
-for that last lab, so the thing you polish today is the thing you will be
-relying on in four days.
+L22 closes the unit on Dec 17 with a closed-note check on everything the unit
+touched — centres, spread, distribution shape, PII, anonymization and
+k-anonymity — and the same period hands out the winter-break field notes. Your
+dashboard is one of the things that check is asking about, so the numbers you
+defend today are the numbers you defend on paper tomorrow.

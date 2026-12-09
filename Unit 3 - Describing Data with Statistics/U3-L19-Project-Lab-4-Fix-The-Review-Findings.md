@@ -6,6 +6,10 @@ You received a review. Some of it was right. Today you fix it, and the
 standard is not "I changed it" — it is **"here is the number that was wrong,
 and here it is now."**
 
+> **Today is 50 minutes.** PART 0 → PART 1 → PART 2 → PART 4 → PART 5 → push.
+> PART 3 is reference: read only the sections your partner's findings point at.
+> PART 5 is the table you hand in.
+
 ## PART 0 — SET UP (5 min)
 
 ```bash
@@ -29,13 +33,28 @@ git branch before-fixes
 You now have a named point to compare against. Skipping this is how you end
 up unable to prove your own fixes worked.
 
-## PART 1 — TRIAGE, THEN COMMIT TO A NUMBER (15 min)
+## PART 1 — PEER SWAP, THEN TRIAGE (15 min)
 
-Open your review issue again and re-read your triage. Take only the rows you
-marked **Fix now**. Ignore the push-backs — defending those is not today's
-job.
+There is no review issue to open today: the review happens in the room.
 
-For each fix-now finding, write down **the specific assertion that will change
+Swap screens with your partner and run their `python3 dashboard.py`. Check the
+four things on your L13 specification sheet, in this order:
+
+| # | Check | Pass looks like |
+|---|---|---|
+| 1 | Four charts render | histogram, visits by tier, age bands, median spend by city |
+| 2 | The filter blocks an unsafe dataset | `PUBLISHED_FIELDS = ["Age","City"]` prints FAILED and writes no PNG |
+| 3 | It prints *why* | the reason names the column and the k it got, not just "blocked" |
+| 4 | Bar axes start at zero | charts 2 and 4 have their y floor at 0 |
+
+Hand back two findings and no more: **one** that fails a row above, and **one**
+that is a judgement call — a title that hides the method, a missing blind-spot
+note. Write each one as a number, not an adjective. If all four rows pass, say
+so and name the strongest row of evidence for it.
+
+Take only the findings that fail.
+
+For each finding, write down **the specific assertion that will change
 when it is fixed.** Not "improve the chart." A number or a string:
 
 ```text

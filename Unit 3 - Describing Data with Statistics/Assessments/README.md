@@ -2,7 +2,7 @@
 
 ## Status: NOT SCHEDULED — source material, not a paper to print
 
-There is no Unit 3 unit-assessment day in the 2026-27 Comp Math pacing. Unit 3 is graded on the four closed-note paper checks (L07, L11, L16, L22) plus the Privacy-Aware Stats Dashboard project, and the cumulative midterm (Jan 18-21) covers Units 1-3.
+There is no Unit 3 unit-assessment day in the 2026-27 Comp Math pacing. Unit 3 is graded on the three closed-note paper checks (L07, L11, L22) plus the Privacy-Aware Stats Dashboard project, and the cumulative midterm (Jan 18-21) covers Units 1-3.
 
 [`Unit-3-Assessment.md`](Unit-3-Assessment.md) — 50 points, 45 minutes, closed book, no computer — is retained as the **Unit 3 section of the midterm**. Its items are the item bank for that section; do not print it as a standalone assessment unless a day is added to the pacing.
 
@@ -17,7 +17,7 @@ If it is ever sat, print double-sided, one per student, with the coversheet on p
 
 ### Why the weighting is 34 / 46 / 20 and not the old 60 / 20 / 20
 
-v1 of this paper gave 30 of 50 points to hand computation and roughly 5 to privacy. The unit's distinctive claim — that a student knows what a dataset may be used to say, and will refuse to publish a re-identifying table — was worth 10% of the grade. v2 moves 10 points out of A/B and into C, adds an equivalence-class counting item (C3) and a stakeholder-refusal item (C4), and drops the duplicated "what does sd add" prompt from A2. Hand computation is still assessed here and four more times formatively (L07, L11, L16, L22 paper checks).
+v1 of this paper gave 30 of 50 points to hand computation and roughly 5 to privacy. The unit's distinctive claim — that a student knows what a dataset may be used to say, and will refuse to publish a re-identifying table — was worth 10% of the grade. v2 moves 10 points out of A/B and into C, adds an equivalence-class counting item (C3) and a stakeholder-refusal item (C4), and drops the duplicated "what does sd add" prompt from A2. Hand computation is still assessed here and twice more formatively (L07 and L11 paper checks); the L22 check is the third and closes the unit.
 
 ## The key
 

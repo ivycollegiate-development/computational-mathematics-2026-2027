@@ -1,5 +1,10 @@
 # U3 L16 — Paper Check: Percentiles, PII, and Anonymization
 
+> **RETIRED — not scheduled (2026-12-09).** U3 lost this day when L13 and L14 were separated.
+> Everything this check assessed — percentiles, PII classification, suppression vs
+> generalization, k-anonymity verification — is assessed by the L22 comprehensive check on
+> Dec 17. The file is kept as an item bank; do not print it unless a day is added.
+
 **LO:** demonstrate on paper the percentile, k-anonymity, and generalization methods from U3 L08, L10, and L12.
 
 **Closed notes. Paper only. No laptop.** Show your arithmetic and cite the

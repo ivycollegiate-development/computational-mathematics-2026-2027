@@ -72,7 +72,7 @@ Answer on paper (hand in before leaving):
 
 **Python tools you'll use:**
 - `statistics` — `mean`, `median`, `mode`, `stdev`, `variance`, `quantiles`
-- Your own `statslib.py` — you build it lesson by lesson
+- Your own `stats_engine.py` — you build it in U3 L14
 - `csv` — reading data (review from Unit 2)
 
 **First lesson (U3 L01):** Launch — From Charts to Numbers: Why a Picture Is Not Enough. No coding.

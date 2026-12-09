@@ -1,5 +1,10 @@
 # U3 L18 — Peer Review: Statistics Dashboards
 
+> **RETIRED as a standalone day (2026-12-09).** The peer review now runs as a 15-minute
+> checklist swap at the top of L19 (Dec 15), using the L13 specification sheet as the
+> checklist. The review sheet and answer key are kept as reference; the clone-a-partner-repo
+> workflow is not used this year.
+
 **LO:** critique a real dashboard for statistical honesty, privacy, and clarity — and act on what the critique finds.
 
 You built a dashboard. Someone else built one too. Today you break theirs,

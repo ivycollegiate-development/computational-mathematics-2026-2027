@@ -237,6 +237,6 @@ A short report, five to eight sentences, plain prose. It must contain:
 
 **Item 6 is the graded one.** Anyone can compute a fence. The question is
 whether you know when *not* to use the delete button, and that is the skill
-that carries into the statistics-engine lab in U3 L23.
+that carries into the statistics-engine lab in U3 L14.
 
 Keep the terminal open — spot-checks.

@@ -1,30 +1,18 @@
-# U3 L24 — Winter Break Launch: Field Notes (Full Day)
+# U3 L24 — Winter Break Launch: Field Notes
 
 **LO:** close Unit 3 on paper, and set up a break task that works on a plane.
 
-Today you finish the `statslib` lab from L23. Then we do the last thing in the
-unit, and it is **paper** — the same deal as the fall break launch, except this
-break is sixteen days long and the most of it is holiday.
+The last thing in the unit is **paper** — the same deal as the fall break
+launch, except this break is sixteen days long and most of it is holiday.
+
+This is the closing stretch of the Dec 17 period, after the L22 comprehensive
+check. Nothing gets built today; the unit closes with a pencil.
 
 **The rule for the next sixteen days: no laptop.** The assignment below is done
 with a pencil. Students who fly home, stay in Taiwan, or go nowhere at all can
 all finish it. That is on purpose, not a limitation.
 
-## PART 1 — CLOSE THE LIBRARY (first 30 min, whatever you have)
-
-Whatever state `statslib.py` is in right now is the state you walk away with.
-Before anything else:
-
-- ☐  `python3 statslib.py` runs and prints `all tests passed`
-- ☐  the six bad calls print clear `ValueError` messages, not tracebacks
-- ☐  `describe()` runs on your three datasets and you pasted the output
-- ☐  the module docstring answers the five questions from L23 Part 4
-
-**If a test still fails today, you do not delete it.** Leave the failing test in
-the file with a comment saying what you think is wrong. That is worth more on
-Jan 4 than a green run you got by removing the evidence.
-
-## PART 2 — ❄️ WINTER BREAK ASSIGNMENT (due 11:59 PM on the last day of Winter Break)
+## PART 1 — ❄️ WINTER BREAK ASSIGNMENT (due 11:59 PM Jan 03)
 
 **No code over the break. No repo work. This is paper.**
 
@@ -85,7 +73,7 @@ deadline is real. Before you come back on Jan 4, do exactly this, on paper:
 five-number summary, the outliers, and the one-sentence claim. Upload to Google
 Classroom. **Due 11:59 PM Jan 3.**
 
-## PART 3 — ON JAN 4, THIS IS WHAT YOU WILL ALREADY HAVE DONE
+## PART 2 — ON JAN 4, THIS IS WHAT YOU WILL ALREADY HAVE DONE
 
 - ☐  21 real values, sorted
 - ☐  a mean **and** a median computed by hand
@@ -96,7 +84,7 @@ Classroom. **Due 11:59 PM Jan 3.**
 
 None of that needs a computer. All of it makes Jan 4 fast.
 
-## PART 4 — WHAT HAPPENS ON JAN 4
+## PART 3 — WHAT HAPPENS ON JAN 4
 
 Briefly, so you can rest instead of worrying:
 
@@ -127,5 +115,5 @@ launch. Sleep more than you study.
 ## NO TURN-IN TONIGHT
 
 Nothing is due tonight. The break assignment above is due **Jan 3** — photograph
-the instructions or write the four steps down before you leave so you remember
+the instructions or write the steps down before you leave so you remember
 them on Jan 4.

@@ -130,7 +130,7 @@ Your definition of done must include all five of these:
 | L14 | Dec 10 | stats_engine.py — load, compute, summarise | ______________________ |
 | L15 | Dec 11 | privacy_filter.py — the gate, and the refusals | ______________________ |
 | L17 | Dec 14 | dashboard.py — the four charts | ______________________ |
-| L19 | Dec 16 | Fix the findings from peer review | ______________________ |
+| L19 | Dec 15 | Fix the findings from the in-class peer swap | ______________________ |
 
 
 
