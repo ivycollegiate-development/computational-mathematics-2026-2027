@@ -16,7 +16,11 @@ You have 45 minutes for sections 0 to 6. Sections 7 and 8 are the checkpoint and
 
 _____________________________________________________________________
 
-☐  Create stats_engine.py in the repo root — everything today goes into that one file.
+☐  Create the file at the repo root and open it in the editor:  **touch stats_engine.py**   then   **code stats_engine.py**
+
+☐  Confirm the editor tab reads stats_engine.py and the Explorer shows it beside data/, not inside it. A tab reading data/stats_engine.py means you are in data/ — **rm data/stats_engine.py**, then **cd ..**, then create it again. Everything today goes into that one file.
+
+☐  **code** not found? Use **code-server stats_engine.py**, or right-click in the Explorer and choose New File.
 
 ## 1: The loader (8 min)
 
