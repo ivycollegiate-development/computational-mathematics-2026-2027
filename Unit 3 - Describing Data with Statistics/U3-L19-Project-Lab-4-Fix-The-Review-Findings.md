@@ -126,6 +126,19 @@ ax.set_xlabel("Spend (USD, log10 scale — each bar is a 10x range)")
   **1.98** and **4.27**, more than two decades apart, so both are visible as
   distinct features. If your version cannot show that, the log scale is not
   doing its job.
+- Count the bars yourself. There is no numpy in this course, so bin the values
+  by hand — this is the same arithmetic `ax.hist` did, and it is the only way
+  to check the fix instead of hoping:
+
+  ```python
+  lo, hi = min(log_values), max(log_values)
+  width = (hi - lo) / 20
+  counts = [0] * 20
+  for v in log_values:
+      counts[min(int((v - lo) / width), 19)] += 1
+  print(max(counts))                    # 17 — the busiest bar after the log
+  print(counts.index(max(counts)) + 1)  # which bar it is, 1-based
+  ```
 
 ### Fix B — the title that hides the method
 

@@ -17,7 +17,7 @@ sheet is the record of the paper, not a replacement for it.
 | Test | Passes | Fails |
 | --- | --- | --- |
 | it appears in my actual week, not just at school | ____________ | ____________ |
-| I could collect it 21 or more days | ____________ | ____________ |
+| I could collect 21 or more values in the sixteen days | ____________ | ____________ |
 
 ☐  Name one number you considered and rejected, and the test it failed:
 
