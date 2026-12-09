@@ -25,7 +25,7 @@ Must not: _________________________________________________________
 _____________________________________________________________________
 
 
-## 2: Choose your four charts
+## 2: Choose your two charts
 
 
 Name the **exact statistic** and the **exact column** you group by. "A bar chart of spend" is not a specification.
@@ -33,10 +33,8 @@ Name the **exact statistic** and the **exact column** you group by. "A bar chart
 
 | # | Question the chart answers | Group by | Statistic plotted | Why this statistic |
 | --- | --- | --- | --- | --- |
-| 1 | ______________________ | __________ | __________ | ______________________ |
-| 2 | ______________________ | __________ | __________ | ______________________ |
-| 3 | ______________________ | __________ | __________ | ______________________ |
-| 4 | ______________________ | __________ | __________ | ______________________ |
+| 1 | the shape of spend across all members | none | __________ | ______________________ |
+| 2 | how the typical spend differs by city | City | __________ | ______________________ |
 
 
 
@@ -44,7 +42,7 @@ Name the **exact statistic** and the **exact column** you group by. "A bar chart
 
 5. Every "why this statistic" cell must survive the question what does this hide? Write the one thing your riskiest chart hides: ______________________
 
-6. Average spend by tier makes the **Basic** tier look like the biggest spenders. If one of your charts is spend by tier, state which statistic protects the reader from this: ______________
+6. Average spend by tier makes the **Basic** tier look like the biggest spenders. You are not charting by tier, but the trap is the mean itself. State which statistic protects the reader in chart 2, and from what: ______________
 
 
 ## 3: Specify the refusals
@@ -109,7 +107,7 @@ _____________________________________________________________________
 
 Your definition of done must include all five of these:
 
-☐  The dashboard renders **four** charts.
+☐  The dashboard renders **two** charts.
 
 ☐  The privacy filter runs **before** any chart is drawn, provable by running your code on a deliberately unsafe dataset and watching it stop.
 
@@ -129,7 +127,7 @@ Your definition of done must include all five of these:
 | --- | --- | --- | --- |
 | L14 | Dec 10 | stats_engine.py — load, compute, summarise | ______________________ |
 | L15 | Dec 11 | privacy_filter.py — the gate, and the refusals | ______________________ |
-| L17 | Dec 14 | dashboard.py — the four charts | ______________________ |
+| L17 | Dec 14 | dashboard.py — the two charts (spend histogram, median spend by city) | ______________________ |
 | L19 | Dec 15 | Fix the findings from the in-class peer swap | ______________________ |
 
 

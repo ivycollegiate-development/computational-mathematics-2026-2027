@@ -7,45 +7,45 @@ what you leave behind is what gets graded. Today is about the unglamorous
 work that separates a working program from something you would be willing to
 put your name on.
 
-## PART 0 — THE HONEST STARTING CHECK (10 min)
+> **You have 45 minutes.** The README skeleton is written for you — you fill
+> the blanks. The defense is **four to six sentences answering three
+> questions**, not an essay on five. What is not cut: the fresh-clone test, the
+> README's honest section, and the numbers.
+
+## PART 0 — THE HONEST STARTING CHECK (6 min)
 
 ```bash
 cd ~/compmath-u3-stats-lab
 git checkout u3-dashboard-fix
-git log --oneline | head -5
 python3 dashboard.py
 ```
 
-Before you polish anything, answer these three in your notes:
-
-1. Does it run clean from a fresh clone? (If not, everything else today is
-   wasted effort on top of a broken base.)
-2. Does `git status` show anything uncommitted? ______
-3. If a classmate cloned your repo right now and ran `python3 dashboard.py`
-   with nothing but the datasets, would they get the same PNG you get? ______
-
-Question 3 is the real one. Test it honestly:
+Then the test that actually matters — does it run **without you**?
 
 ```bash
-cd /tmp && rm -rf clone-test && git clone -b u3-dashboard-fix <your-repo-url> clone-test
-cd clone-test
-ls data/
-python3 dashboard.py
+cd /tmp && rm -rf clone-test
+git clone -b u3-dashboard-fix <your-repo-url> clone-test
+cd clone-test && ls data/ && python3 dashboard.py
 ```
 
-If that fails, **stop and fix it before anything else.** A project that only
-runs on your laptop is not finished, it is merely finished on your laptop.
+Answer in your notes:
 
-## PART 1 — THE README (25 min)
+1. Did the fresh clone print the gate result and write `dashboard.png`?
+2. Does `git status` in your real repo show anything uncommitted? ______
 
-You have code and a picture. What you do not have is anything that lets
-someone else use it safely. Write `README.md`:
+If the clone failed, **fix that before anything else today.** A project that
+only runs on your laptop is not finished, it is merely finished on your laptop.
+
+## PART 1 — THE README (14 min)
+
+The skeleton below is the file. Copy it into `README.md` and replace every
+`<...>` — the structure is not the work, the answers are.
 
 ```markdown
 # Privacy-Aware Member Statistics Dashboard
 
 ## What this shows
-<four sentences: the four charts, and the one question the dashboard exists
+<two sentences: the two charts, and the one question the dashboard exists
 to answer>
 
 ## Data
@@ -53,9 +53,8 @@ to answer>
 <where it comes from, and whether it is real or synthetic>
 
 ## How to run
-```bash
-python3 dashboard.py
-```
+    python3 dashboard.py
+
 Outputs `dashboard.png`. Requires Python 3.10+ and matplotlib.
 
 ## The privacy filter
@@ -74,8 +73,6 @@ Location within a city is not protected. The dataset is synthetic.">
 
 ## What the charts hide
 - **Spend distribution:** <...>
-- **Visits by tier:** <...>
-- **Age bands:** <...>
 - **Median spend by city:** <...>
 
 ## Known problems
@@ -83,102 +80,88 @@ Location within a city is not protected. The dataset is synthetic.">
 "nothing to declare", which is never true.>
 ```
 
-**The "Known problems" section is the part that matters.** A dashboard with
-an honest list of its weaknesses is more trustworthy than one claiming
-perfection, and a section you left empty is a claim of perfection.
+**The "Known problems" section is the part that matters.** A dashboard with an
+honest list of its weaknesses is more trustworthy than one claiming perfection,
+and a section you left empty is a claim of perfection.
 
-## PART 2 — THE VISUAL POLISH (20 min)
+## PART 2 — THE VISUAL POLISH (6 min)
 
-Ten minutes, and only these four things. Do not start redesigning.
+Four things, no redesign:
 
 1. **Title case consistency.** Every axis, title, and label follows the same
    convention. Pick one.
-2. **Units on every numeric axis.** "Spend (USD)", "Visits per month",
-   "Age band (years)". A number without a unit is a number nobody can use.
-3. **Readable fonts.** Your labels should be legible at 100% zoom. If
-   anything is tiny, change the figure size — do not shrink the font.
+2. **Units on every numeric axis.** "Spend (USD)", "Median spend (USD)". A
+   number without a unit is a number nobody can use.
+3. **Readable fonts** at 100% zoom. If anything is tiny, change the figure
+   size — do not shrink the font.
 4. **One honest subtitle** on the figure:
    ```python
-fig.suptitle("Member statistics — anonymized, k≥5, no direct identifiers",
-             fontsize=13)
-```
+   fig.suptitle("Member statistics — anonymized, k≥5, no direct identifiers",
+                fontsize=13)
+   ```
    If your actual k is not ≥5, this text is a lie. Fix the text or fix the
    filter.
 
-Then regenerate and **look at it**. Open `dashboard.png` and read it as
-someone who has never seen your data. Does anything look like a mistake?
+Then regenerate and **look at it**. Open `dashboard.png` and read it as someone
+who has never seen your data. Does anything look like a mistake?
 
-## PART 3 — THE FINAL SELF-AUDIT (25 min)
+## PART 3 — THE FINAL SELF-AUDIT (8 min)
 
 Run every check and record the actual result. No boxes ticked by assumption.
 
 **Privacy**
 
 - [ ] `python3 dashboard.py` prints a gate result **before** any chart
-- [ ] The gate result says PASSED
-- [ ] Achieved k is ≥ `MIN_K`
+- [ ] The gate says PASSED, and its k is ≥ `MIN_K`
 - [ ] No `First_Name`, `Last_Name`, `Member_ID`, or `Zip_Code` appears in the
-      PNG, in a title, in a legend, or in the printed output
-- [ ] Ages appear only as bands
-- [ ] The `Age + City` failure still blocks (L19 Part 4 evidence)
+      PNG, in a title, in a legend, or in the printed output; ages appear only
+      as bands
+- [ ] The `Age + City` failure still blocks (your L19 Part 4 evidence)
 
 **Statistics**
 
 - [ ] Every chart's title names the statistic it plots
 - [ ] Every numeric axis has a label and a unit
-- [ ] Every bar chart's y-axis starts at zero
-- [ ] No mean is plotted for a right-skewed column without a note
+- [ ] No bar chart's y-axis starts above zero
 - [ ] The log-axis chart, if you have one, says "log" on its axis label
 
-**Honesty**
+**Honesty and reproducibility**
 
-- [ ] Each of the four charts carries a statistic note and a blind-spot note
+- [ ] Each chart carries a statistic note and a blind-spot note
 - [ ] The README's "Known problems" is non-empty and specific
-- [ ] The README's "Known limits of this anonymization" names what is still
-      exposed
-
-**Reproducibility**
-
-- [ ] A fresh clone runs and produces the same PNG
-- [ ] `git status` is clean
-- [ ] `python3 stats_engine.py` passes its own tests
+- [ ] The README's "Known limits" names what is still exposed
+- [ ] A fresh clone runs and produces the same PNG, and `git status` is clean
 
 For each box you cannot tick, write the reason. A completed audit with six
 honest failures is worth more than a ticked list with a broken program.
 
-## PART 4 — THE DEFENSE (20 min)
+## PART 4 — THE DEFENSE (6 min)
 
 You will present this dashboard to someone who does not care about your
-project. Prepare these five answers. You will be asked.
+project. Prepare these three answers in your notes — they become the written
+defense.
 
 1. **"What is the one thing this dashboard is for?"** One sentence, no
-   hedging.
-2. **"Your mean spend is 379.56 and your median is 94.71. Which is the real
-   number?"** (Neither. The median describes the typical member; the mean
-   describes the total divided by 120. Ask which question you are answering
-   before you pick one.)
-3. **"Why can't you show the city and the age together?"** (k = 1 at every
+   hedging. And then: **"your mean spend is 379.56 and your median is 94.71 —
+   which is the real number?"** (Neither. The median describes the typical
+   member; the mean describes the total divided by 120. Ask which question you
+   are answering before you pick one.)
+2. **"Why can't you show the city and the age together?"** (k = 1 at every
    band width from 5 to 30 years. One member is alone in their age-and-city
    cell no matter how coarsely you band, and k-anonymity forbids k = 1.)
-4. **"What is the worst thing someone could do with this data?"** Have a
-   real answer. Consider: combining with an external list, differencing
-   against a previous version, or noting that membership in a 15-person band
-   in one city is itself identifying for a small group.
-5. **"What would you do differently with two more days?"** A real answer
-   beats a humble one. "Ship the four charts as an HTML report so the
-   numbers are selectable" is a real answer. "I would try harder" is not.
+3. **"What is the worst thing someone could do with this data, and what would
+   you do differently with two more days?"** One real risk — combining with an
+   external list, differencing against a previous version, or noting that
+   membership in a 15-person band in one city is itself identifying for a small
+   group — and one real improvement. "I would try harder" is not an answer;
+   "ship the charts as an HTML report so the numbers are selectable" is.
 
-## PART 5 — FINAL PUSH (10 min)
+## PART 5 — FINAL PUSH (5 min)
 
 ```bash
 git add -A
 git commit -m "U3 L20: README with k, anonymization limits, and known problems; visual polish; final audit"
 git push
-```
-
-Verify the push landed:
-
-```bash
 git log --oneline -1
 git status          # must be clean
 ```
@@ -190,10 +173,10 @@ git status          # must be clean
 1. **Your repository link.**
 2. **`dashboard.png`** — attached directly, not just linked. I want to see the
    image in the assignment stream, not go hunting for it.
-3. **A written defense, six to ten sentences**, answering the five questions
-   from Part 4. Plain prose, not a list. This is the piece I read most
-   closely, because it is the only part that shows whether you understood
-   what you built or just assembled it.
+3. **A written defense, four to six sentences**, answering the three questions
+   from Part 4. Plain prose, not a list. This is the piece I read most closely,
+   because it is the only part that shows whether you understood what you built
+   or just assembled it.
 
 **Required in the defense, by name:**
 
@@ -203,8 +186,8 @@ git status          # must be clean
   fields (should be **0** at k ≥ 5)
 - one thing your anonymization does **not** protect against
 
-Submissions without those four numbers are returned ungraded. Not harsh —
-just not gradable, because the numbers are the work.
+Submissions without those four numbers are returned ungraded. Not harsh — just
+not gradable, because the numbers are the work.
 
 ## AND THEN
 

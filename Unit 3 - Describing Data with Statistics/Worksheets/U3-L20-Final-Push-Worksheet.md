@@ -29,7 +29,7 @@ Work top to bottom in your terminal and your editor, and change each ☐ to ☑ 
 
 ## 1: Files
 
-☐  List all four deliverables and the dataset in one command:  ls README.md dashboard.py stats_engine.py dashboard.png data/u3_project_dataset.csv
+☐  List the deliverables and the dataset in one command:  ls README.md dashboard.py stats_engine.py dashboard.png data/u3_project_dataset.csv
 
 ☐  Fill the table from what ls prints. A file you cannot see is a file that is not submitted:
 
@@ -76,16 +76,14 @@ cd clone-test && ls data/ && python3 dashboard.py
 
 ☐  Open dashboard.png and read it as someone who has never seen your data.
 
-☐  Copy the four chart titles exactly as they appear in the image:
+☐  Copy both chart titles exactly as they appear in the image:
 
 | Chart | Title shown on the image |
 | --- | --- |
-| 1 | ________________________________ |
-| 2 | ________________________________ |
-| 3 | ________________________________ |
-| 4 | ________________________________ |
+| 1 spend histogram | ________________________________ |
+| 2 median spend by city | ________________________________ |
 
-☐  Confirm every bar chart's y-axis starts at zero, a log axis says log in its label, and each of the four charts carries a statistic note and a blind-spot note.
+☐  Confirm the bar chart's y-axis starts at zero, a log axis says log in its label, and each of the two charts carries a statistic note and a blind-spot note.
 
 ## 4: The privacy gate
 
@@ -161,7 +159,7 @@ _____________________________________________________________________
 | --- | --- | --- |
 | Repository link posted | ____________ | ________ |
 | dashboard.png attached, not linked | ____________ | ________ |
-| Defense written as six to ten sentences of prose | ____________ | ________ |
+| Defense written as four to six sentences of prose | ____________ | ________ |
 | Achieved k and MIN_K stated in the defense | ____________ | ________ |
 | Median and mean of Spend_USD stated | ____________ | ________ |
 | Count of members still identifiable stated | ____________ | ________ |

@@ -4,7 +4,7 @@
 Name: ___________________________  Date: ____   Period: ____
 
 
-Work top to bottom in your terminal with dashboard.py open beside this sheet. Change each ☐ to ☑ as you finish that step. Every number you record comes off your own screen — nothing here gives you the answer, and the sheet is checked against your running dashboard.
+Work top to bottom in your terminal with dashboard.py open beside this sheet. You have 45 minutes, and you fix one finding properly — two at most. Change each ☐ to ☑ as you finish that step. Every number you record comes off your own screen — nothing here gives you the answer, and the sheet is checked against your running dashboard.
 
 
 ## 0: Set up
@@ -27,7 +27,7 @@ _____________________________________________________________________
 
 ## 1: Triage the findings
 
-☐  Re-open your review issue and take only the rows you marked Fix now. Target count = ______________
+☐  Swap screens with your partner and run their dashboard.py against the four checks on the L13 sheet. Take only the findings that FAIL. Target count = ______________  (one is the target, two is a good day)
 
 ☐  Finding 1, as the specific thing that is wrong:
 
@@ -39,7 +39,7 @@ finding 1 after = ______________________
 
 finding 1 evidence that will change = ______________________
 
-☐  Finding 2. A finding with no measurable after line is not a fix:
+☐  Finding 2 — a judgement call, not another bug. A finding with no measurable after line is not a fix:
 
 finding 2 now = ______________________
 
@@ -61,7 +61,7 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
-## 3: The three fixes that usually apply
+## 3: Reference — the three fixes that usually apply
 
 ☐  Fix A, the histogram. Run the current 20-bin Spend_USD chart and say where the bars pile up:
 
@@ -75,7 +75,7 @@ _____________________________________________________________________
 
 ☐  Print the bin counts again. Busiest bin = ______________________
 
-☐  Fix B, the titles. A title that does not name its statistic, exactly as it appears now:
+☐  Fix B, the titles. A title that does not name its statistic, exactly as it appears now (check both titles):
 
 _____________________________________________________________________
 
@@ -83,7 +83,7 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
-☐  Two counts: columns your four charts group by = ______________  and columns in the gate's group_cols = ______________
+☐  Two counts: columns your two charts group by = ______________  and columns in the gate's group_cols = ______________
 
 ## 4: Re-test the gate
 
@@ -105,14 +105,12 @@ _____________________________________________________________________
 
 ## 5: Your before-and-after table
 
-☐  One row per fix you committed. Re-test result is what you saw the second time you ran it.
+☐  One row per fix you committed, two rows max. Before and after are the numbers you recorded in section 1; evidence is what you can point at on screen.
 
-| Finding | Fix applied | Re-test result |
-| --- | --- | --- |
-| ______________ | ______________ | ______________ |
-| ______________ | ______________ | ______________ |
-| ______________ | ______________ | ______________ |
-| ______________ | ______________ | ______________ |
+| # | Finding | Before | After | Evidence |
+| --- | --- | --- | --- | --- |
+| 1 | ______ | ______ | ______ | ______ |
+| 2 | ______ | ______ | ______ | ______ |
 
 
 ## 6: Project checkpoint
@@ -129,7 +127,7 @@ _____________________________________________________________________
 
 ☐  The gate still blocks Age + City. Final k = ______________   MIN_K = ______________
 
-☐  Rows in the section 5 table with a re-test result = ______________________
+☐  Rows in the section 5 table with no blank evidence cell = ______________________
 
 ☐  None of those items leaves this room unproven. Show me the terminal if one does.
 
@@ -161,11 +159,7 @@ _____________________________________________________________________
 
 ☐  Final k = ______________________   MIN_K = ______________________
 
-☐  One finding you pushed back on, with the number that justifies the push-back:
-
-_____________________________________________________________________
-
-☐  One finding you traded off on purpose, and what the dashboard gave up:
+☐  One thing you chose to trade off — a finding you pushed back on, with the number that justifies it, or a fix you deliberately skipped and why:
 
 _____________________________________________________________________
 

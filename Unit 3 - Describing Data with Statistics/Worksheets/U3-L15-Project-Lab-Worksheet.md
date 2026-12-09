@@ -114,17 +114,7 @@ k over ["Age"] = ______________________
 
 k over ["Age", "City"] = ______________________
 
-☐  Rerun at each band width and fill the table:
-
-| age_width | k (Age alone) | k (Age + City) | rows still unique |
-| --- | --- | --- | --- |
-| 5 | ________ | ________ | ________ |
-| 10 | ________ | ________ | ________ |
-| 15 | ________ | ________ | ________ |
-| 25 | ________ | ________ | ________ |
-| 30 | ________ | ________ | ________ |
-
-☐  State the decision your filter makes — which fields you publish, which you drop, and whether you suppressed rows — and defend it against the band-width table you just filled:
+☐  L12 already swept the band widths and every width from 5 to 30 leaves k(Age + City) at 1. You do not re-run the sweep today. State the decision your filter makes — which fields you publish, which you drop, and whether you suppressed rows — and defend it against that ladder:
 
 _____________________________________________________________________
 
@@ -140,17 +130,9 @@ problems listed = ______________________
 _____________________________________________________________________
 
 
-## 7: The wiring
+## 7: Checkpoint — what must exist on screen before you leave
 
-☐  Write publish(rows, draw) so the gate runs first and draw is called only when ok is True, then run it on the filtered rows and on the raw rows and record the return each time:
-
-filtered rows = ______________________
-
-raw rows = ______________________
-
-## 8: Checkpoint — what must exist on screen before you leave
-
-☐  privacy_filter.py holds check_identifiers, k_value, check_k, check_small_cells, privacy_gate, describe_result, anonymize and publish.
+☐  privacy_filter.py holds check_identifiers, k_value, check_k, check_small_cells, privacy_gate, describe_result, anonymize.
 
 ☐  python3 -c "import privacy_filter" prints nothing at all — no demo output, no traceback.
 
@@ -167,7 +149,7 @@ raw rows = ______________________
 | filtered | ["Age", "City"] | ________ | ________ |
 
 
-## 9: Save and push
+## 8: Save and push
 
 ☐  git add privacy_filter.py demo_gate.py
 
@@ -178,7 +160,7 @@ raw rows = ______________________
 _____________________________________________________________________
 
 
-## 10: Turn in
+## 9: Turn in
 
 ☐  Screenshot the push confirmation line and post it to the Classroom assignment.
 

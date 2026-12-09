@@ -6,34 +6,32 @@ You received a review. Some of it was right. Today you fix it, and the
 standard is not "I changed it" — it is **"here is the number that was wrong,
 and here it is now."**
 
-> **Today is 50 minutes.** PART 0 → PART 1 → PART 2 → PART 4 → PART 5 → push.
-> PART 3 is reference: read only the sections your partner's findings point at.
-> PART 5 is the table you hand in.
+> **You have 45 minutes, and you fix one finding properly.** Two findings at
+> most if the first one goes fast, and the second one is a judgement call, not
+> another bug. PART 3 is reference — read only the fix your partner's finding
+> points at. PART 5 is the table you hand in.
 
-## PART 0 — SET UP (5 min)
+## PART 0 — SET UP (4 min)
 
 ```bash
 cd ~/compmath-u3-stats-lab
 git checkout -b u3-dashboard-fix
 ```
 
-If you are on a branch name from L17, use that. Either way, confirm:
+If you are on a branch name from L17, use that. Either way, confirm the state
+you are about to change:
 
 ```bash
 git log --oneline | head -3
 python3 dashboard.py   # does it still run?
-```
-
-Record the current state before you change anything:
-
-```bash
 git branch before-fixes
 ```
 
-You now have a named point to compare against. Skipping this is how you end
-up unable to prove your own fixes worked.
+`git branch before-fixes` is the whole point of this step: you now have a named
+point to compare against. Skipping it is how you end up unable to prove your
+own fixes worked.
 
-## PART 1 — PEER SWAP, THEN TRIAGE (15 min)
+## PART 1 — PEER SWAP, THEN TRIAGE (12 min)
 
 There is no review issue to open today: the review happens in the room.
 
@@ -42,10 +40,10 @@ four things on your L13 specification sheet, in this order:
 
 | # | Check | Pass looks like |
 |---|---|---|
-| 1 | Four charts render | histogram, visits by tier, age bands, median spend by city |
+| 1 | Both charts render | histogram of spend, median spend by city |
 | 2 | The filter blocks an unsafe dataset | `PUBLISHED_FIELDS = ["Age","City"]` prints FAILED and writes no PNG |
 | 3 | It prints *why* | the reason names the column and the k it got, not just "blocked" |
-| 4 | Bar axes start at zero | charts 2 and 4 have their y floor at 0 |
+| 4 | Bar axes start at zero | the city chart's y floor is at 0 |
 
 Hand back two findings and no more: **one** that fails a row above, and **one**
 that is a judgement call — a title that hides the method, a missing blind-spot
@@ -54,14 +52,14 @@ so and name the strongest row of evidence for it.
 
 Take only the findings that fail.
 
-For each finding, write down **the specific assertion that will change
-when it is fixed.** Not "improve the chart." A number or a string:
+For each finding, write down **the specific assertion that will change when it
+is fixed.** Not "improve the chart." A number or a string:
 
 ```text
-Finding:  y-axis on "Visits by tier" starts at 1.5
-Now:      axis min = 1.5
-After:    axis min = 0
-Evidence: the 2.0 bar is drawn at 20% of axis height instead of 50%
+Finding:  city chart title says "Spend by city" but plots the median
+Now:      title = "Spend by city"
+After:    title = "Median spend by city"
+Evidence: the reader cannot tell a mean from a median from the title alone
 
 Finding:  gate passes but k = 1 over ["Age","City"]
 Now:      privacy_gate(...) returns (True, [], [...])
@@ -70,11 +68,11 @@ After:    returns (False, ["k=1 over ['Age','City'] ..."], [])
 
 **A finding with no measurable "after" is a wish, not a finding.** If you
 cannot write the "After" line, the finding was not specific enough, and you
-should go back to the review and say so rather than inventing a change.
+should say so to your partner rather than inventing a change.
 
-Count how many you are fixing. That number is your target for today.
+Count how many you are fixing. **One is the target, two is a good day.**
 
-## PART 2 — FIX THEM, ONE AT A TIME (40 min)
+## PART 2 — FIX IT, ONE COMMIT (15 min)
 
 For each finding, in this order:
 
@@ -82,11 +80,11 @@ For each finding, in this order:
 2. **Commit it separately** with a message naming the finding, not the file:
    ```bash
    git add -A
-   git commit -m "fix: y-axis on visits-by-tier now starts at 0 (review finding 3)"
+   git commit -m "fix: city chart title now names the median (review finding 1)"
    ```
-   One commit per finding. Six commits are better than one giant commit,
-   because then your partner can verify each fix independently and you can
-   revert one without losing the rest.
+   One commit per finding. Two small commits beat one giant one, because your
+   partner can verify each fix independently and you can revert one without
+   losing the rest.
 3. **Record the evidence.** Paste the before and after in your notes.
 
 Do **not** do a stylistic rewrite while you are in there. If you spot
@@ -94,10 +92,10 @@ something unrelated, add it to a `### Minor` list and move on. Mixing a
 refactor into a correctness fix means nobody can tell which change solved the
 problem.
 
-## PART 3 — THE THREE FIXES YOU WILL PROBABLY NEED (25 min)
+## PART 3 — REFERENCE: THE THREE FIXES YOU WILL PROBABLY NEED
 
-These are the findings that come up most often in this project. Check each
-against your own dashboard; if it does not apply, say why in your notes.
+Read only the fix your finding points at. These are the findings that come up
+most often in this project; if one does not apply, say why in your notes.
 
 ### Fix A — the histogram that shows nothing
 
@@ -123,28 +121,11 @@ ax.set_xlabel("Spend (USD, log10 scale — each bar is a 10x range)")
   zero-spend member cannot be shown on a log scale." Dropping a value
   silently is the L09 truncated-axis mistake wearing a better hat.
 - **Check the fix worked** rather than assuming. The linear version put ~115
-  of 120 in one bin. After the log transform, the busiest bin holds **17**.
-  Print your bin counts and compare:
-
-  ```python
-log_values = [math.log10(v) for v in values if v > 0]
-lo, hi = min(log_values), max(log_values)
-counts = [0] * 20
-for x in log_values:
-    i = min(19, int((x - lo) / (hi - lo) * 20))
-    counts[i] += 1
-print(counts)
-```
-
-  You should get roughly `[4, 6, 12, 11, 13, 12, 10, 17, 6, 10, 8, 4, 3, 1, 0, 0, 1, 0, 0, 1]`
-  — spread across the range instead of piled in one place. If your counts
-  still show a single dominant bin, something is wrong with the transform,
-  not the data.
-
-- Can a reader now see both the 94.71 median and the 18,500.00 outlier as
-  distinct features? On a log axis they sit at log10 = **1.98** and
-  log10 = **4.27**, more than two decades apart, so yes. If your version
-  cannot, the log scale is not doing its job.
+  of 120 in one bin; after the log transform the busiest bin holds **17**.
+  On a log axis the 94.71 median and the 18,500.00 outlier sit at log10 =
+  **1.98** and **4.27**, more than two decades apart, so both are visible as
+  distinct features. If your version cannot show that, the log scale is not
+  doing its job.
 
 ### Fix B — the title that hides the method
 
@@ -159,7 +140,7 @@ once: which statistic to trust, and that another one exists and was omitted
 **on purpose**. A reader who knows a choice was made cannot mistake it for an
 oversight.
 
-Check all four of your titles. Each must name its statistic.
+Check **both** of your titles. Each must name its statistic.
 
 ### Fix C — the gate that passes something it should not
 
@@ -182,11 +163,11 @@ one that groups by a small column, `published_fields` may be empty while the
 **chart** still splits people into tiny cells. The small-cell check has to
 catch that case, and it only does so if you passed the right `group_cols`.
 
-Check: does your gate's `group_cols` list every column your four charts
-actually group by? Count them. A chart that groups by something the gate
-never heard of is an unsupervised split.
+Check: does your gate's `group_cols` list every column your charts actually
+group by? Count them. A chart that groups by something the gate never heard of
+is an unsupervised split.
 
-## PART 4 — RE-RUN THE FAILURE PROOF (10 min)
+## PART 4 — RE-RUN THE FAILURE PROOF (6 min)
 
 Your gate must still block. A fix to the charts must never have quietly
 weakened the filter.
@@ -210,22 +191,21 @@ It must pass and write the PNG. Record both outputs.
 commit.** You have traded a broken chart for a privacy hole, and that is a
 strictly worse outcome than an ugly picture.
 
-## PART 5 — YOUR BEFORE-AND-AFTER TABLE (10 min)
+## PART 5 — YOUR BEFORE-AND-AFTER TABLE (4 min)
 
-This is the deliverable that proves the work. One row per fix:
+This is the deliverable that proves the work. One row per fix, two rows max:
 
 | # | Finding | Before | After | Evidence |
 |---|---|---|---|---|
 | 1 | | | | |
 | 2 | | | | |
-| 3 | | | | |
 
 If you fixed nothing because your partner found nothing blocking, say so and
 show the evidence that made that the right conclusion — the gate output, the
-k, and the four chart titles. "Nothing to fix" is a legitimate result when
-you can defend it.
+k, and both chart titles. "Nothing to fix" is a legitimate result when you can
+defend it.
 
-## PART 6 — SAVE + PUSH (last 10 min)
+## PART 6 — SAVE + PUSH (4 min)
 
 ```bash
 git add -A
@@ -239,13 +219,14 @@ Push confirmation screenshot, to this assignment on Google Classroom.
 
 Your push message must contain:
 
-1. the number of findings you fixed
-2. the **before** and **after** gate output (both must be in your message)
+1. the number of findings you fixed, and the before/after line for each
+2. both gate outputs — the failing run and the passing one
 3. your final k and your `MIN_K`
-4. one finding you **pushed back** on, with the number that justifies it
-5. one finding you chose to **trade off**, and what you gave up
+4. one thing you chose to **trade off**: either a finding you pushed back on
+   (with the number that justifies it) or a fix you deliberately skipped and
+   why
 
-Item 5 is the one I am most interested in. A dashboard that fixes everything
+Item 4 is the one I am most interested in. A dashboard that fixes everything
 criticised is often a dashboard that has given away its most interesting
 finding. If you traded something away on purpose, say what and why — that is a
 judgement, and I want to see you make one.

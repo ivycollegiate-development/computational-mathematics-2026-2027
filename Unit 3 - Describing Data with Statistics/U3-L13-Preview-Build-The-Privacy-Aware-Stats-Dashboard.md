@@ -36,16 +36,15 @@ is *trying* to identify people — how does that change your threshold?
 
 ## PART 2 — CHOOSE YOUR CHARTS (12 min)
 
-You have four charts to draw. For each, name the **exact statistic** you will
-plot and the **exact column** you will group by. You may not write "a bar
-chart of spend" — that is not a specification.
+You have **two** charts to draw — the unit plan carried four and the build now
+ships two, because two honest charts beat four decorative ones. For each, name
+the **exact statistic** you will plot and the **exact column** you will group
+by. You may not write "a bar chart of spend" — that is not a specification.
 
 | # | Question the chart answers | Group by | Statistic plotted | Why this statistic |
 |---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| 1 | the shape of spend across all members | none | | |
+| 2 | how the typical spend differs by city | City | | |
 
 **Rule from L09: bars start at zero.** If any of your charts is a bar chart,
 its y-axis begins at 0. No exceptions, and I will check.
@@ -56,8 +55,9 @@ A mean with a comment, or a median because one member is enormous.
 
 **Watch for this trap.** Average spend by tier makes the **Basic** tier look
 like the biggest spenders. That is arithmetically true and completely
-misleading, and it will be a grading criterion. If your chart 1 is spend by
-tier, state in your spec which statistic protects the reader from this.
+misleading. You are not charting by tier, but the trap is the mean itself: in
+chart 1 you draw the shape rather than an average, and in chart 2 you plot the
+median. State in your spec which statistic protects the reader, and from what.
 
 ## PART 3 — SPECIFY THE REFUSALS (18 min)
 
@@ -97,7 +97,7 @@ Now, decide and justify:
 A project without a definition of done produces infinite fiddling. Write
 your definition. It must include:
 
-1. The dashboard renders **four** charts.
+1. The dashboard renders **two** charts.
 2. The privacy filter runs **before** any chart is drawn, and I can prove it
    by running your code on a deliberately unsafe dataset and watching it stop.
 3. If the filter fails, the program prints **why** in plain English and exits
@@ -114,7 +114,7 @@ Which of those five is the one you are most tempted to skip, and why?
 |---|---|---|
 | L14 | Dec 10 | `stats_engine.py` — load, compute, summarise |
 | L15 | Dec 11 | `privacy_filter.py` — the gate, and the refusals |
-| L17 | Dec 14 | `dashboard.py` — the four charts |
+| L17 | Dec 14 | `dashboard.py` — the two charts (spend histogram, median spend by city) |
 | L19 | Dec 15 | Fix the findings from a 15-minute peer swap in class |
 
 Write one sentence per lab saying what *done* looks like. Keep this spec — in
@@ -129,7 +129,7 @@ initial it only if all three of these are true:
 | Check | Initial |
 |---|---|
 | The CSV is `u3_project_dataset.csv` — not a substituted or hand-built file | |
-| Your audience and your four charts named only columns that file actually has | |
+| Your audience and your two charts named only columns that file actually has | |
 | Your `MIN_K` is stated, and you can name the specific chart it blocks | |
 
 Team: ____________________  Audience: ____________________
