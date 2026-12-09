@@ -89,7 +89,7 @@ print("k =", k_value(rows, THEIR_FIELDS))
 
 ## PART 3 — THE STATISTICS REVIEW (25 min)
 
-This is the heart of it. For **each** of their four charts, answer:
+This is the heart of it. For **each** of their two charts, answer:
 
 11. Which statistic does the chart use? (mean, median, five-number summary,
     something else) ______

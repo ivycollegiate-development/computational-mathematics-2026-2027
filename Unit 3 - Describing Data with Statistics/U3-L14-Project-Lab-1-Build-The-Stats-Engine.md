@@ -2,7 +2,7 @@
 
 **LO:** build a reusable module that loads, validates, and summarises a dataset, so the dashboard never computes statistics ad hoc.
 
-This is the first of four project labs. Today you build the **engine**. It
+This is the first of five project labs. Today you build the **engine**. It
 has no charts and no privacy logic — tomorrow's lab adds the gate, and the
 day after adds the charts. The point of doing it this way is that every
 number your dashboard shows comes from **one** tested function, not from
