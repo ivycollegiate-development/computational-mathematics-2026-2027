@@ -1,0 +1,166 @@
+# U3 Project — Branch Map and Recovery
+
+**Who this is for:** anyone who missed one of the five U3 project labs, worked
+in the wrong folder, or opened a second clone and found nothing in it.
+
+The whole project lives on branches, not on `main`. If you branch from `main`
+you are branching from an empty starter folder, and everything you build sits
+on top of nothing.
+
+---
+
+## The branch map
+
+| Branch | Created in | Holds | Every later lab that needs it |
+| --- | --- | --- | --- |
+| `main` | the repo itself | `data/`, `self_check.py`, `README.md`, `journal-TEMPLATE.md` | — never the project |
+| `u3-dashboard` | U3 L14 | `stats_engine.py` | L15, L17, L19, L20 |
+| `u3-dashboard` + L15 work | U3 L15 | `privacy_filter.py`, `demo_gate.py` | L17, L19, L20 |
+| `u3-dashboard` + L17 work | U3 L17 | `dashboard.py` | L19, L20 |
+| `u3-dashboard-fix` | U3 L19 (branched **off `u3-dashboard`**) | the fixes, `before-fixes` marker | L20, L21, L23 |
+
+Base rule: `u3-dashboard` comes off `main`; `u3-dashboard-fix` comes off
+`u3-dashboard`. Nothing branches off `main` after L14.
+
+---
+
+## First question: do you have the branch?
+
+```bash
+cd ~/compmath-u3-stats-lab
+git branch -a
+```
+
+- `u3-dashboard` listed → you are fine. `git checkout u3-dashboard`.
+- Only `main`, or `remotes/origin/u3-dashboard` with no local copy → you have a
+  pushed branch but no local one:
+
+```bash
+git fetch origin
+git checkout -b u3-dashboard origin/u3-dashboard
+```
+
+- Nothing at all → go to the next section.
+
+---
+
+## Missed U3 L14 — you have no `u3-dashboard` branch
+
+`main` is the correct base, because L14 branched off `main` too. Create the
+branch, then check what survived:
+
+```bash
+cd ~/compmath-u3-stats-lab
+git pull
+git checkout -b u3-dashboard
+ls stats_engine.py
+```
+
+- File listed → the branch is right and the engine is there. Carry on with the
+  lab you are actually in.
+- `No such file or directory` → the branch is right, the work is missing. Work
+  **U3 L14 PARTS 1–4** from the lesson file now; it is about 20 minutes, and
+  the full code for `stats_engine.py` is printed there. Do not start the next
+  lab before this passes:
+
+```bash
+python3 stats_engine.py
+```
+
+It must print a summary block and exit without a traceback.
+
+---
+
+## Missed U3 L15 — no `privacy_filter.py`
+
+```bash
+git checkout u3-dashboard
+ls privacy_filter.py
+```
+
+Missing means work U3 L15 PARTS 1–4. Every later lab calls the gate; a dashboard
+with no gate is a failing project, not a partial one.
+
+---
+
+## Missed U3 L17 — no `dashboard.py`
+
+```bash
+git checkout u3-dashboard
+ls dashboard.py
+```
+
+Missing means work U3 L17. It is the only lab that produces the two charts, and
+L19's review findings are written against those charts — you cannot fix findings
+for a dashboard that does not exist.
+
+---
+
+## Missed U3 L19 — no `u3-dashboard-fix`
+
+```bash
+git branch --list "u3-dashboard*"
+```
+
+- `u3-dashboard` listed → branch now, keeping every file:
+
+```bash
+git checkout u3-dashboard
+git checkout -b u3-dashboard-fix
+python3 dashboard.py
+```
+
+- Nothing listed → you have no project on this clone. Work L14, L15, L17 and L19
+  in order.
+
+---
+
+## Before you push, every time
+
+```bash
+git branch --show-current
+git ls-remote --heads origin u3-dashboard u3-dashboard-fix
+```
+
+The first prints the branch you are on — `main` at this point in the project is
+always wrong. The second prints one line per branch that exists on GitHub; a
+branch that exists only on your laptop disappears the moment you use another
+computer, and it is invisible to anyone grading your work.
+
+Push what you have:
+
+```bash
+git push -u origin HEAD
+```
+
+---
+
+## Second clone, new machine, or “my folder is gone”
+
+Clone again and pull your own branches back — they are on GitHub if you pushed:
+
+```bash
+cd ~
+git clone https://github.com/<your-account>/compmath-u3-stats-lab.git
+cd compmath-u3-stats-lab
+git fetch --all
+git checkout u3-dashboard      # or u3-dashboard-fix
+git log --oneline | head -5
+```
+
+Nothing there means the branch was never pushed. Rebuild from the lesson files
+in the order above; the code for every file is printed in its lesson.
+
+---
+
+## The one habit that prevents all of this
+
+At the end of every project lab, before you close the laptop:
+
+```bash
+git add -A
+git commit -m "U3 L<n>: <what you built>"
+git push -u origin HEAD
+```
+
+The push is the lab. An unpushed branch is a lab that did not happen.

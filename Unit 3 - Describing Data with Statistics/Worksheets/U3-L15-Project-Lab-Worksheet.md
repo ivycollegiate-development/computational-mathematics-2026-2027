@@ -10,6 +10,8 @@ Work top to bottom at your own terminal, building the files as you go. Change ea
 
 ☐  cd ~/compmath-u3-stats-lab   then   git pull   then   git checkout u3-dashboard   and confirm with git branch --show-current
 
+☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then   ls stats_engine.py — nothing listed means U3 L14 is unfinished and goes first
+
 ☐  Create privacy_filter.py with yesterday's import at the top:  from stats_engine import load, summarise, numeric
 
 ☐  Load the project data and print the row count:  rows = load("data/u3_project_dataset.csv")

@@ -12,6 +12,8 @@ Work top to bottom in your terminal and your editor, and change each ☐ to ☑ 
 
 ☐  Switch to the branch you have been building on:  git checkout u3-dashboard-fix
 
+☐  If that answered *did not match any file(s)*:  git branch --list "u3-dashboard*" — u3-dashboard listed means L19 was missed, so  git checkout -b u3-dashboard-fix  and run dashboard.py; nothing listed means U3 L14, L15, L17 and L19 go first
+
 ☐  Record the branch you are on and the newest commit line git log shows:
 
 | Branch | Newest commit line |

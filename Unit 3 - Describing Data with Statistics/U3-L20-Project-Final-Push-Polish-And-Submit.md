@@ -20,6 +20,21 @@ git checkout u3-dashboard-fix
 python3 dashboard.py
 ```
 
+**No `u3-dashboard-fix` branch?** If `git checkout u3-dashboard-fix` answers `did not match any file(s)`, check what you do have:
+
+```bash
+git branch --list "u3-dashboard*"
+```
+
+`u3-dashboard` listed means L19 was missed — make the fix branch now, on top of it, and you keep every file:
+
+```bash
+git checkout -b u3-dashboard-fix
+python3 dashboard.py
+```
+
+Nothing listed means there is no project on this clone: work U3 L14, L15, L17 and L19 before today. Submitting a repo whose only branch is `main` scores zero on every criterion below. The full branch map, with the commands for every case, is in `U3-Branch-Recovery.md`.
+
 Then the test that actually matters — does it run **without you**?
 
 ```bash

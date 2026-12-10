@@ -241,6 +241,14 @@ git commit -m "U3 L14 stats engine: load, summarise, group, with assertions"
 git push -u origin u3-dashboard
 ```
 
+Then prove the branch landed on GitHub, not just on your laptop:
+
+```bash
+git ls-remote --heads origin u3-dashboard
+```
+
+One line with a commit hash means the branch is on GitHub and every later lab can find it. No line means the push did not land — run it again before you leave. An unpushed branch is how a week of project work disappears at the next clone, and `u3-dashboard` is the branch L15, L17, L19 and L20 all start from.
+
 ## TURN IN — PUSH CONFIRMATION SCREENSHOT (due 11:59 PM tonight)
 
 Your `stats_engine.py`, pushed above, is the turn-in. Submit the **push

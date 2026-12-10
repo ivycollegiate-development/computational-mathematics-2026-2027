@@ -25,6 +25,15 @@ git checkout u3-dashboard
 
 `git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone gives you stale numbers.
 
+**No `u3-dashboard` branch to check out?** `git checkout u3-dashboard` answers `did not match any file(s)` if you missed U3 L14, or did it in a different folder on a different clone. Create it from the same base L14 used, then check what is in it:
+
+```bash
+git checkout -b u3-dashboard
+ls stats_engine.py
+```
+
+If `ls` lists the file, you are on the right branch and today runs normally. If it answers `No such file or directory`, the engine was never built: work U3 L14 PARTS 1–4 now (about 20 minutes) before starting PART 1 below. `privacy_filter.py` imports the engine, so today's file cannot run without it and no amount of today's code fixes that. The full branch map, with the commands for every case, is in `U3-Branch-Recovery.md`.
+
 Create `privacy_filter.py`. It will import from yesterday's file:
 
 ```python

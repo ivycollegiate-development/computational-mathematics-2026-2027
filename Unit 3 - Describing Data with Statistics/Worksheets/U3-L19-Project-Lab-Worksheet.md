@@ -13,6 +13,8 @@ Work top to bottom in your terminal with dashboard.py open beside this sheet. Yo
 
 ☐  Make the fix branch, or keep your L17 branch if you still have one:  git checkout -b u3-dashboard-fix   →  branch you are on:
 
+☐  Check `git branch --show-current` printed u3-dashboard, not main, before branching. Printed main?  git checkout u3-dashboard   then   git checkout -b u3-dashboard-fix. No u3-dashboard at all? U3 L14, L15 and L17 go first — you have no project yet.
+
 _____________________________________________________________________
 
 ☐  Confirm the recent history:  git log --oneline | head -3

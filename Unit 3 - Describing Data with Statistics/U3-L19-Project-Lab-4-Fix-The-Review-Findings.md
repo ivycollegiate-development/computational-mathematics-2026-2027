@@ -15,8 +15,23 @@ and here it is now."**
 
 ```bash
 cd ~/compmath-u3-stats-lab
+git branch --show-current
+```
+
+That must print `u3-dashboard`, not `main`. Then make the fix branch **on top of it**:
+
+```bash
 git checkout -b u3-dashboard-fix
 ```
+
+If the first command printed `main`, do not branch from there — you would be making a fix branch out of an empty project. Get back to the project first:
+
+```bash
+git checkout u3-dashboard
+git checkout -b u3-dashboard-fix
+```
+
+And if `u3-dashboard` itself does not exist (`did not match any file(s)`), you have no project on this clone: work U3 L14, L15 and L17 to build `stats_engine.py`, `privacy_filter.py` and `dashboard.py` before starting today. Branching over an empty folder produces a "fixed" dashboard that never existed. The full branch map, with the commands for every case, is in `U3-Branch-Recovery.md`.
 
 If you are on a branch name from L17, use that. Either way, confirm the state
 you are about to change:

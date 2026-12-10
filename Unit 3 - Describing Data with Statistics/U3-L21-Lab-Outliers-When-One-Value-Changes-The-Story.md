@@ -9,8 +9,11 @@ stop assuming, and we deal with the values that are not.
 
 ```bash
 cd ~/compmath-u3-stats-lab
+git branch --show-current
 ls data/
 ```
+
+The branch must read `u3-dashboard-fix` (or the `u3-dashboard` branch you kept). If it reads `main`, you are not on the project branch: `git checkout u3-dashboard-fix`, and if that name does not exist, `git checkout u3-dashboard` then `git checkout -b u3-dashboard-fix`. Today's work is pushed to that branch, and a push from `main` does not count. The full branch map is in `U3-Branch-Recovery.md`.
 
 ```python
 import csv

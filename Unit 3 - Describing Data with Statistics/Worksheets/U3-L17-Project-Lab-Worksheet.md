@@ -11,6 +11,8 @@ Work top to bottom as you build the dashboard, filling this sheet from your own 
 
 ☐  In the terminal:  cd ~/compmath-u3-stats-lab   then   git pull   then   git checkout u3-dashboard   then   ls stats_engine.py privacy_filter.py   then   git branch --show-current — record the branch it prints below.
 
+☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then   ls stats_engine.py privacy_filter.py — a missing name means U3 L14 (engine) or U3 L15 (gate) is unfinished and goes first
+
 ☐  Create dashboard.py in that repo. No new libraries — matplotlib and csv, as in Unit 2.
 
 branch = ______________________
