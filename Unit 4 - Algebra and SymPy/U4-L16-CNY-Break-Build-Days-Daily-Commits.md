@@ -109,7 +109,7 @@ cat README.md
 
 ---
 
-## 📋 TOMORROW (Feb 15)
+## 📋 TOMORROW
 
 **Next:** L17 — Final Checks and Final Push. In-class verification, last fixes, push by 11:59 PM.
 
