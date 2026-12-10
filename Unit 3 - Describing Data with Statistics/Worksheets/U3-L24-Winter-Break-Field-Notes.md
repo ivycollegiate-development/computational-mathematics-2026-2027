@@ -167,4 +167,4 @@ claim = _____________________________________________________________
 
 ☐  This sheet comes back on Jan 4 with the paper. Nothing is due tonight.
 
-Due 11:59 PM Sunday, January 3.
+Due 11:59 PM January 3.
