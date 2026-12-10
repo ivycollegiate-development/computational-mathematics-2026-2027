@@ -8,9 +8,9 @@ Work top to bottom at your own terminal, building the files as you go. Change ea
 
 ## 0: Set up
 
-☐  cd ~/compmath-u3-stats-lab   then   git pull   then   git checkout u3-dashboard   and confirm with git branch --show-current
+☐  cd ~/compmath-u3-stats-lab   then   git fetch origin   then   git checkout u3-dashboard   then   git push -u origin u3-dashboard   then   git pull   and confirm with git branch --show-current
 
-☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then   ls stats_engine.py — nothing listed means U3 L14 is unfinished and goes first
+☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then run the same push line   then   ls stats_engine.py — nothing listed means U3 L14 is unfinished and goes first
 
 ☐  Create privacy_filter.py with yesterday's import at the top:  from stats_engine import load, summarise, numeric
 

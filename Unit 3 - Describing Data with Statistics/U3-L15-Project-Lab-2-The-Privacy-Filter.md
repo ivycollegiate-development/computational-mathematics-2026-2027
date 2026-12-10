@@ -19,13 +19,24 @@ dataset.**
 
 ```bash
 cd ~/compmath-u3-stats-lab
-git pull
+git fetch origin
 git checkout u3-dashboard
+git push -u origin u3-dashboard
+git pull
 ```
 
-`git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone gives you stale numbers.
+`git push -u origin u3-dashboard` is not housekeeping. A branch that lives only
+on your laptop is invisible to me, invisible from the lab machine, and gone if
+the laptop dies. For most of you this is the first time this branch reaches
+GitHub at all. It also sets the upstream, which is why `git pull` sits *below*
+it — before that line, `git pull` on this branch has nothing to pull from and
+stops you on the first command of the period.
 
-**No `u3-dashboard` branch to check out?** `git checkout u3-dashboard` answers `did not match any file(s)` if you missed U3 L14, or did it in a different folder on a different clone. Create it from the same base L14 used, then check what is in it:
+If the push asks for a password, or refuses with `403`, your access to the repo
+is broken and no command in this file fixes it. Say so out loud and keep going;
+everything after this works without it.
+
+**No `u3-dashboard` branch to check out?** `git checkout u3-dashboard` answers `did not match any file(s)` if you missed U3 L14, or did it in a different folder on a different clone. Create it from the same base L14 used, run the push line above, then check what is in it:
 
 ```bash
 git checkout -b u3-dashboard
