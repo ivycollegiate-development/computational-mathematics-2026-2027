@@ -4,14 +4,14 @@
 Name: ___________________________  Date: ____   Period: ____
 
 
-Work top to bottom as you build the dashboard, filling this sheet from your own screen. Change each ☐ to ☑ when that step is finished. Everything you record is your own output — nothing on this sheet hands you the number, and the sheet is checked against your running dashboard, not against an answer key.
+Work top to bottom as you build the dashboard, filling this sheet from your own screen. Print it or use File ▸ Make a copy so you have a writable one — the copy in Classroom stays read-only. Change each ☐ to ☑ when that step is finished. Everything you record is your own output — nothing on this sheet hands you the number, and the sheet is checked against your running dashboard, not against an answer key.
 
 
 ## 0: Set up
 
-☐  In the terminal:  cd ~/compmath-u3-stats-lab   then   git pull   then   git checkout u3-dashboard   then   ls stats_engine.py privacy_filter.py   then   git branch --show-current — record the branch it prints below.
+☐  In the terminal:  cd ~/compmath-u3-stats-lab   then   git fetch origin   then   git checkout u3-dashboard   then   git push -u origin u3-dashboard   then   git pull   then   ls stats_engine.py privacy_filter.py   then   git branch --show-current — record the branch it prints below.
 
-☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then   ls stats_engine.py privacy_filter.py — a missing name means U3 L14 (engine) or U3 L15 (gate) is unfinished and goes first
+☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then   git push -u origin u3-dashboard   then   ls stats_engine.py privacy_filter.py — a missing name means U3 L14 (engine) or U3 L15 (gate) is unfinished and goes first
 
 ☐  Create dashboard.py in that repo. No new libraries — matplotlib and csv, as in Unit 2.
 
@@ -44,7 +44,7 @@ _____________________________________________________________________
 | mean printed | ______________________ |
 | members in the tallest bar | ______________________ |
 
-☐  Try at least two of the three fixes for the squashed histogram — more bins, a capped axis with an annotation, a log x-axis — and keep an image of each attempt:
+☐  Try all three of these on the squashed histogram — more bins, a capped axis with an annotation, a log x-axis — and keep an image of each. Only two of them are fixes and both are required before you move on:
 
 | Fix tried | What you changed | Image kept |
 | --- | --- | --- |
@@ -126,7 +126,7 @@ instructor initials = ______________________
 
 ☐  git commit -m "U3 L17 dashboard: two gated charts, each labelled with its statistic and blind spot"
 
-☐  git push   →  Paste the confirmation line GitHub printed:
+☐  git push -u origin u3-dashboard   →  Paste the confirmation line GitHub printed:
 
 
 _____________________________________________________________________

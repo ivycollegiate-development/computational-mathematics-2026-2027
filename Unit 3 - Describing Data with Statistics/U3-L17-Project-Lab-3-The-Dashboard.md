@@ -15,24 +15,36 @@ day the whole unit becomes something a person can look at.
 any plotting, renders **two** charts into one figure, and each chart carries a
 title, axis labels with units, and a note naming what it hides.
 
-## PART 0 — SET UP (3 min)
+## PART 0 — SET UP (5 min)
 
 ```bash
 cd ~/compmath-u3-stats-lab
-git pull
+git fetch origin
 git checkout u3-dashboard
-```
-
-`git pull` first — the starter files and the dataset comment line change between lessons, and a stale clone gives you stale numbers.
-
-**No `u3-dashboard` branch to check out?** `git checkout u3-dashboard` answers `did not match any file(s)` if you missed U3 L14, or did it in a different folder on a different clone. Create it from the same base L14 used, then check what is in it:
-
-```bash
-git checkout -b u3-dashboard
+git push -u origin u3-dashboard
+git pull
 ls stats_engine.py privacy_filter.py
 ```
 
-Both names listed means today runs normally. One name missing means that lab was never finished — work U3 L14 (engine) or U3 L15 (gate) before PART 1 below. `dashboard.py` calls both, so today's two charts cannot render without them. The full branch map, with the commands for every case, is in `U3-Branch-Recovery.md`.
+`git push -u origin u3-dashboard` comes *before* `git pull`, the same order as
+U3 L15. A branch that lives only on your machine is invisible to me, invisible
+from the lab machine, and gone if the machine dies; the `-u` is what lets the
+`git pull` below work at all. If the push asks for a password or refuses with
+`403`, your access to the repo is broken and no command in this file fixes it —
+say so out loud and keep going.
+
+`git pull` after the push — the starter files and the dataset comment line
+change between lessons, and a stale clone gives you stale numbers.
+
+**No `u3-dashboard` branch to check out?** `git checkout u3-dashboard` answers `did not match any file(s)` if you missed U3 L14, or did it in a different folder on a different clone. Create it from the same base L14 used, push it so it exists on GitHub and has somewhere to pull from, then check what is in it:
+
+```bash
+git checkout -b u3-dashboard
+git push -u origin u3-dashboard
+ls stats_engine.py privacy_filter.py
+```
+
+Both names listed means today runs normally. One name missing means that lab was never finished — work U3 L14 (engine) or U3 L15 (gate) before PART 1 below, because `dashboard.py` calls both and today's two charts cannot render without them. Say out loud which one is missing so I know where you are. The full branch map, with the commands for every case, is in `U3-Branch-Recovery.md`.
 
 You should have `stats_engine.py` and `privacy_filter.py` in your repo. You
 are adding `dashboard.py`. No new libraries — matplotlib and `csv`, same as
@@ -74,7 +86,7 @@ def load_publishable(path):
 Print the gate output and paste it in your notes. **Do not start Part 2
 until you have seen it pass.**
 
-## PART 2 — CHART 1: THE SPREAD OF SPEND (14 min)
+## PART 2 — CHART 1: THE SPREAD OF SPEND (13 min)
 
 The most important chart in the dashboard, because it is the one the
 misleading version gets wrong.
@@ -143,7 +155,7 @@ is a bar chart of tier *averages* actively wrong? (U3 L09: average spend by
 tier makes the **Basic** tier look like the biggest spenders, at 648.03,
 when dropping one 18,500.00 member drops that to 32.44.)
 
-## PART 3 — CHART 2: SPEND BY CITY (11 min)
+## PART 3 — CHART 2: SPEND BY CITY (10 min)
 
 The chart most likely to hide something, which is why it is the one that gets
 the labels.
@@ -247,7 +259,7 @@ L15: k = 1, two members still alone.)
 ```bash
 git add dashboard.py dashboard.png
 git commit -m "U3 L17 dashboard: two gated charts, each labelled with its statistic and blind spot"
-git push
+git push -u origin u3-dashboard
 ```
 
 ## TURN IN — PUSH CONFIRMATION SCREENSHOT (due 11:59 PM tonight)
