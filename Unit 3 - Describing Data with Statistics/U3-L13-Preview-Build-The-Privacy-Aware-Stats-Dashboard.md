@@ -77,7 +77,7 @@ Use these facts about the data, which you have already established:
 - Four tiers of 30 members each pass a k ≥ 5 rule; five cities of 20–40 also
   pass.
 - One member has `Spend_USD` of **18,500.00** in the **Basic** tier, and
-  dropping them moves the Basic mean from **648.03** to **32.44**.
+  dropping them moves the Basic mean from **648.02** to **32.44**.
 - `Zip3` (3-digit prefix) maps to exactly one `City`, so it adds no privacy.
 - No age-band width makes `Age + City` safe: a 15-year band gives k = 15 on
   its own, but k = 1 as soon as `City` joins it, at **every** width from 5 to

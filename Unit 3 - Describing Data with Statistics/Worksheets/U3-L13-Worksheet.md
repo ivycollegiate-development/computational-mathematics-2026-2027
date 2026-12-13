@@ -78,7 +78,7 @@ Facts about the data you have already established:
 
 - Four tiers of 30 members each pass a k ≥ 5 rule; five cities of 20–40 also pass.
 
-- One member has Spend_USD of 18,500.00 in the Basic tier; dropping them moves the Basic mean from 648.03 to 32.44.
+- One member has Spend_USD of 18,500.00 in the Basic tier; dropping them moves the Basic mean from 648.02 to 32.44.
 
 - Zip3 (3-digit prefix) maps to exactly one City, so it adds no privacy.
 

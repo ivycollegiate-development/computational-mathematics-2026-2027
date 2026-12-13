@@ -189,7 +189,7 @@ and produced a chart" is not the same as "the chart communicates something."**
 
 **The statistic question:** why is a histogram the right chart here, and why
 is a bar chart of tier *averages* actively wrong? (U3 L09: average spend by
-tier makes the **Basic** tier look like the biggest spenders, at 648.03,
+tier makes the **Basic** tier look like the biggest spenders, at 648.02,
 when dropping one 18,500.00 member drops that to 32.44.)
 
 ## PART 3 — CHART 2: SPEND BY CITY (10 min)
