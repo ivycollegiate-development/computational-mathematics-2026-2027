@@ -24,6 +24,28 @@ Base rule: `u3-dashboard` comes off `main`; `u3-dashboard-fix` comes off
 
 ---
 
+## From U3 L17 on, the engine and the gate are supplied
+
+`stats_engine.py` and `privacy_filter.py` ship with the repo on `u3-dashboard`,
+and on `main`. A missing name now means your clone is behind, not that the lab
+was never done:
+
+```bash
+git checkout u3-dashboard
+git pull
+ls stats_engine.py privacy_filter.py
+```
+
+If the pull refuses with `untracked working tree files would be overwritten`,
+you have an uncommitted copy of the same name — move yours aside
+(`mv stats_engine.py stats_engine_mine.py`), pull again, and keep your version
+next to the supplied one.
+
+Read both files. You are not asked to rewrite them, but the Unit 3 assessment
+asks what each function returns and why the gate blocks a chart.
+
+---
+
 ## First question: do you have the branch?
 
 ```bash
@@ -90,16 +112,14 @@ ls stats_engine.py
 
 - File listed → the branch is right and the engine is there. Carry on with the
   lab you are actually in.
-- `No such file or directory` → the branch is right, the work is missing. Work
-  **U3 L14 PARTS 1–4** from the lesson file now; it is about 20 minutes, and
-  the full code for `stats_engine.py` is printed there. Do not start the next
-  lab before this passes:
+- `No such file or directory` → you are behind. The engine is supplied; pull
+  it, do not rebuild it:
 
 ```bash
-python3 stats_engine.py
+git pull
+ls stats_engine.py
+python3 stats_engine.py          # must print: all engine tests passed
 ```
-
-It must print a summary block and exit without a traceback.
 
 ---
 
@@ -107,11 +127,17 @@ It must print a summary block and exit without a traceback.
 
 ```bash
 git checkout u3-dashboard
+git pull
 ls privacy_filter.py
 ```
 
-Missing means work U3 L15 PARTS 1–4. Every later lab calls the gate; a dashboard
-with no gate is a failing project, not a partial one.
+Still missing after the pull means you are on the wrong clone — not that you
+have to rebuild the gate. Every later lab calls it, so confirm it imports before
+you move on:
+
+```bash
+python3 -c "from privacy_filter import privacy_gate; print('gate loaded')"
+```
 
 ---
 
@@ -142,8 +168,8 @@ git checkout -b u3-dashboard-fix
 python3 dashboard.py
 ```
 
-- Nothing listed → you have no project on this clone. Work L14, L15, L17 and L19
-  in order.
+- Nothing listed → you have no project on this clone. Take `u3-dashboard` from
+  GitHub (the engine and gate arrive with the pull) and work L17 and L19 in order.
 
 ---
 
@@ -180,8 +206,9 @@ git checkout u3-dashboard      # or u3-dashboard-fix
 git log --oneline | head -5
 ```
 
-Nothing there means the branch was never pushed. Rebuild from the lesson files
-in the order above; the code for every file is printed in its lesson.
+Nothing there means the branch was never pushed. Bring `u3-dashboard` down from
+GitHub — the engine and the gate are supplied there — and work forward from the
+lesson you are in.
 
 ---
 

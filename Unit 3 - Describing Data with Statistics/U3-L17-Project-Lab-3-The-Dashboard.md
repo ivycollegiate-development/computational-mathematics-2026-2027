@@ -15,7 +15,7 @@ day the whole unit becomes something a person can look at.
 any plotting, renders **two** charts into one figure, and each chart carries a
 title, axis labels with units, and a note naming what it hides.
 
-## PART 0 — SET UP (5 min)
+## PART 0 — SET UP (6 min)
 
 ```bash
 cd ~/compmath-u3-stats-lab
@@ -31,7 +31,10 @@ U3 L15. A branch that lives only on your machine is invisible to me, invisible
 from the lab machine, and gone if the machine dies; the `-u` is what lets the
 `git pull` below work at all. It prints `Everything up-to-date` today, because
 GitHub already has the branch at the same commit — that line is the proof your
-push path works, not a mistake. If it instead answers `rejected` or
+push path works, not a mistake. It says nothing about whether you have written
+anything, though: a push with no new commit prints the same two words, so a
+screenshot of that line is not evidence of work. Your turn-in is the pushed
+commit with the dashboard in it. If the push instead answers `rejected` or
 `non-fast-forward`, your local branch has commits GitHub does not; run
 `git pull --rebase origin u3-dashboard` and repeat the push once before saying
 anything. If the push asks for a password or refuses with `403`, your access to
@@ -39,43 +42,50 @@ the repo is broken and no command in this file fixes it — say so out loud and
 keep going.
 
 `git pull` after the push — the starter files and the dataset comment line
-change between lessons, and a stale clone gives you stale numbers.
+change between lessons, and a stale clone gives you stale numbers. From this
+lesson on the pull also carries `stats_engine.py` and `privacy_filter.py`: both
+are supplied modules, handed to you here, because `dashboard.py` calls both and
+a clone that was behind has no engine to call and no gate to run.
 
 **`git checkout u3-dashboard` answered `did not match any file(s)`?** You
 skipped `git fetch origin` above, so your local Git still thinks the branch does
 not exist. Run the block again from the top. If it survives a fetch, you did
 this lab in a different folder on a different clone — take the branch here and
-check what came with it:
+pull the supplied files into it:
 
 ```bash
 git checkout -b u3-dashboard
 git push -u origin u3-dashboard
+git pull
 ls stats_engine.py privacy_filter.py
 ```
 
-Both names listed means today runs normally. One name missing means that lab was never finished — work U3 L14 (engine) or U3 L15 (gate) before PART 1 below, because `dashboard.py` calls both and today's two charts cannot render without them. Say out loud which one is missing so I know where you are. The full branch map, with the commands for every case, is in `U3-Branch-Recovery.md`.
+Both names listed means today runs normally. A name still missing after the
+pull means the pull did not apply — read its output before you do anything else;
+it prints `Already up to date.` when your clone is level with GitHub, and that
+line next to two files on `ls` is the answer you want. The full branch map, with
+the commands for every case, is in `U3-Branch-Recovery.md`.
 
-**Both names missing, but they are on `main`?** The branch now exists on GitHub, so the checkout always lands somewhere — but if your L14/L15 work was committed on `main` before the branch existed, the branch you land on does not contain it. Check before you decide you have to rebuild anything:
+**`git pull` refused with `untracked working tree files would be overwritten`?**
+You wrote your own `stats_engine.py` or `privacy_filter.py` in this folder and
+never committed it. Do not delete it — move it aside and pull:
 
 ```bash
-git checkout main
+mv stats_engine.py stats_engine_mine.py        # only the name git complained about
+git pull
 ls stats_engine.py privacy_filter.py
 ```
 
-If both names appear there, move the branch onto your work — do not rebuild it, and do not redo L14 or L15:
+Commit your own copy later if you want it in your history. Today's two charts
+call the supplied module, and the turn-in judges your dashboard, not the engine.
 
-```bash
-git checkout main
-git checkout -B u3-dashboard
-git push -u origin u3-dashboard
-ls stats_engine.py privacy_filter.py
-```
+Read both supplied files before PART 1. You did not write them and you are not
+asked to rewrite them, but you will be asked what `median()` returns at even
+`n` and why `k_value()` is the smallest group size, and the Unit 3 assessment
+covers this code as well as your charts.
 
-`-B` moves `u3-dashboard` onto your current `main` and checks it out. The push is a plain fast-forward, because GitHub's copy of the branch sits on the same commit L14 started from, so nothing you pushed is being overwritten. If `ls` on `main` also finds nothing, the work really was never committed and PART 1 starts from the L14/L15 material.
-
-You should have `stats_engine.py` and `privacy_filter.py` in your repo. You
-are adding `dashboard.py`. No new libraries — matplotlib and `csv`, same as
-Unit 2.
+You have `stats_engine.py` and `privacy_filter.py`; you are adding
+`dashboard.py`. No new libraries — matplotlib and `csv`, same as Unit 2.
 
 ## PART 1 — THE GATE COMES FIRST (9 min)
 
@@ -113,7 +123,7 @@ def load_publishable(path):
 Print the gate output and paste it in your notes. **Do not start Part 2
 until you have seen it pass.**
 
-## PART 2 — CHART 1: THE SPREAD OF SPEND (13 min)
+## PART 2 — CHART 1: THE SPREAD OF SPEND (12 min)
 
 The most important chart in the dashboard, because it is the one the
 misleading version gets wrong.

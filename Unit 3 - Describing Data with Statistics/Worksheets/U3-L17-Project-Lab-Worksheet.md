@@ -11,7 +11,11 @@ Work top to bottom as you build the dashboard, filling this sheet from your own 
 
 ☐  In the terminal:  cd ~/compmath-u3-stats-lab   then   git fetch origin   then   git checkout u3-dashboard   then   git push -u origin u3-dashboard   then   git pull   then   ls stats_engine.py privacy_filter.py   then   git branch --show-current — record the branch it prints below.
 
-☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then   git push -u origin u3-dashboard   then   ls stats_engine.py privacy_filter.py — a missing name means U3 L14 (engine) or U3 L15 (gate) is unfinished and goes first
+☐  If that checkout answered *did not match any file(s)* you had no branch to land on:  git checkout -b u3-dashboard   then   git push -u origin u3-dashboard   then   git pull   then   ls stats_engine.py privacy_filter.py — both files are supplied with the repo; a name missing after the pull means your clone is behind, not that a lab is unfinished
+
+☐  If the pull refused with *untracked working tree files would be overwritten*, you have an uncommitted copy of that name:  mv stats_engine.py stats_engine_mine.py   (the name git complained about)   then   git pull   then   ls stats_engine.py privacy_filter.py
+
+☐  Read the supplied stats_engine.py and privacy_filter.py: know what median() returns at even n, and why k_value() is the smallest group size
 
 ☐  Create dashboard.py in that repo. No new libraries — matplotlib and csv, as in Unit 2.
 
