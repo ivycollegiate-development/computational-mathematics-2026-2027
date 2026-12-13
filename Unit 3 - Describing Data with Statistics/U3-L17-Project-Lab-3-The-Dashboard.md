@@ -46,6 +46,24 @@ ls stats_engine.py privacy_filter.py
 
 Both names listed means today runs normally. One name missing means that lab was never finished — work U3 L14 (engine) or U3 L15 (gate) before PART 1 below, because `dashboard.py` calls both and today's two charts cannot render without them. Say out loud which one is missing so I know where you are. The full branch map, with the commands for every case, is in `U3-Branch-Recovery.md`.
 
+**Both names missing, but they are on `main`?** The branch now exists on GitHub, so the checkout always lands somewhere — but if your L14/L15 work was committed on `main` before the branch existed, the branch you land on does not contain it. Check before you decide you have to rebuild anything:
+
+```bash
+git checkout main
+ls stats_engine.py privacy_filter.py
+```
+
+If both names appear there, move the branch onto your work — do not rebuild it, and do not redo L14 or L15:
+
+```bash
+git checkout main
+git checkout -B u3-dashboard
+git push -u origin u3-dashboard
+ls stats_engine.py privacy_filter.py
+```
+
+`-B` moves `u3-dashboard` onto your current `main` and checks it out. The push is a plain fast-forward, because GitHub's copy of the branch sits on the same commit L14 started from, so nothing you pushed is being overwritten. If `ls` on `main` also finds nothing, the work really was never committed and PART 1 starts from the L14/L15 material.
+
 You should have `stats_engine.py` and `privacy_filter.py` in your repo. You
 are adding `dashboard.py`. No new libraries — matplotlib and `csv`, same as
 Unit 2.

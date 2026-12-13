@@ -32,27 +32,59 @@ git branch -a
 ```
 
 - `u3-dashboard` listed → you are fine. `git checkout u3-dashboard`.
-- Only `main`, or `remotes/origin/u3-dashboard` with no local copy → you have a
-  pushed branch but no local one:
+- Only `main`, or `remotes/origin/u3-dashboard` with no local copy → the branch
+  is already on GitHub in every repo that has this project, so take it from there:
 
 ```bash
 git fetch origin
-git checkout -b u3-dashboard origin/u3-dashboard
+git checkout u3-dashboard
 ```
 
-- Nothing at all → go to the next section.
+`git checkout` of a branch that exists only on `origin` creates your local copy,
+points it at GitHub's, and makes `git pull` work immediately — no `-b` needed.
+
+- Nothing at all → you are in a folder that is not this repo, or the clone is
+  stale. Re-clone with the block at the bottom of this file.
+
+---
+
+## Your work is on `main` and the branch looks empty
+
+The branch on GitHub starts at the same commit L14 started from. If you built
+`stats_engine.py` or `privacy_filter.py` on `main` before the branch existed,
+`git checkout u3-dashboard` lands on a branch that does not contain those
+commits and `ls` says the files are missing. Check `main` before rebuilding
+anything:
+
+```bash
+git checkout main
+ls stats_engine.py privacy_filter.py
+```
+
+If they are there, put the branch on top of them:
+
+```bash
+git checkout -B u3-dashboard
+git push -u origin u3-dashboard
+ls stats_engine.py privacy_filter.py
+```
+
+`-B` moves `u3-dashboard` onto your `main` and checks it out; the push is a
+fast-forward, because GitHub's copy of the branch is the commit you branched
+from. Nothing is lost either way.
 
 ---
 
 ## Missed U3 L14 — you have no `u3-dashboard` branch
 
-`main` is the correct base, because L14 branched off `main` too. Create the
+`main` is the correct base, because L14 branched off `main` too. Take the
 branch, then check what survived:
 
 ```bash
 cd ~/compmath-u3-stats-lab
+git fetch origin
+git checkout u3-dashboard
 git pull
-git checkout -b u3-dashboard
 ls stats_engine.py
 ```
 
