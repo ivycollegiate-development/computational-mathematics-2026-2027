@@ -112,7 +112,34 @@ launch. Sleep more than you study.
 - ☐  no screenshotting someone else's break assignment. Your week is not the
   assignment.
 
-## NO TURN-IN TONIGHT
+## DAY 2 — THURSDAY 17 DECEMBER: START THE FIELD NOTES IN CLASS
+
+Wednesday launched the assignment. Thursday is a working period on it, paper only,
+so that nothing about the recording format is new to you on the first morning of
+break.
+
+☐  Choose your source and your 21 values. It has to be something you can record once
+a day for sixteen days with a pencil — your own sleep hours, a family member's
+commute minutes, the price of one item at the market, the temperature at the same
+time each morning.
+
+☐  Rule page 1: date, value, context, one line of what happened that day.
+
+☐  Enter your first five values by hand, with the context line for each.
+
+☐  Compute the mean of those five by hand and show the arithmetic. Then do the same
+five in Python, to see that the code and the pencil agree.
+
+☐  Write one log-scale observation: what a bar chart of five values hides that the
+sorted list shows.
+
+**TURN IN (due 11:59 PM Thursday):** one photo of page 1 with all five values and
+their context lines entered, plus your hand mean.
+
+You do not have to finish the 21 values here. You have to leave knowing exactly how
+to record the next one tomorrow.
+
+## NO TURN-IN TONIGHT (WEDNESDAY)
 
 Nothing is due tonight. The break assignment above is due **Jan 3** — photograph
 the instructions or write the steps down before you leave so you remember

@@ -1,5 +1,12 @@
 # U3 L19 — Project Lab 4: Fix the Review Findings
 
+> **RETIRED for this week (2026-12-14).** Nothing is scheduled here. The job of this
+> lesson — fixing what the review found — is covered by L17 PART 5's failure proof,
+> which will not draw when the gate refuses. The two Classroom drafts were deleted in
+> both sections on 2026-12-14 and a snapshot is kept at
+> `~/.hermes/cache/scratch/cm_cw_snapshot_gate0_pre.json`. The lesson returns if the
+> fix sprint does; it is not deleted from the repo.
+
 **LO:** turn a critique into correct code, and prove the fix with before-and-after evidence.
 
 You received a review. Some of it was right. Today you fix it, and the

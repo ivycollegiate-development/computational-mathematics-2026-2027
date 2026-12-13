@@ -61,6 +61,15 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
+## 2b: Day 1 checkpoint — collected before you leave
+
+☐  The gate pass line is on screen, printed by `python3 dashboard.py`.
+
+☐  Chart 1 is saved, with its title, unit labels, statistic note and blind-spot note.
+
+Nothing is uploaded today. Stop here; tomorrow you start at section 3, and the same
+period carries the L20 final submission.
+
 ## 3: Chart 2 — spend by city
 
 ☐  Write chart_spend_by_city(rows, ax) from group_summary(rows, "Spend_USD", "City"): bars on the median, the y-axis from zero, an n= label above every bar.
@@ -108,7 +117,7 @@ _____________________________________________________________________
 
 panels rendered = ______________________
 
-## 6: Checkpoint — what must be on screen before you leave
+## 6: Checkpoint — what must be on screen before you PUSH (Day 2)
 
 ☐  load_publishable is called, and draw_all_charts is not reachable without it.
 
@@ -152,4 +161,6 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
-☐  Keep the terminal open for a spot-check. Due 11:59 PM.
+☐  Keep the terminal open for a spot-check. Due 11:59 PM **Tuesday 15 December** —
+which is also the day the L20 final submission (repo link, dashboard.png, written
+defense) is due.

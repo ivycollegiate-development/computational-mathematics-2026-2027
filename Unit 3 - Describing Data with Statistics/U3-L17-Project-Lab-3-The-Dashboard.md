@@ -5,13 +5,18 @@
 You have the engine (L14) and the gate (L15). Today you draw. This is the
 day the whole unit becomes something a person can look at.
 
-> **You have 45 minutes and two charts.** The unit plan used to carry four.
-> The two that survived are the two that teach something the other two could
-> not: the histogram, where the mean lies about the data, and median spend by
-> city, where the mean lies about a city. A dashboard that is honest with two
-> charts is worth more than one that is decorative with four.
+> **Two charts, across two periods.** The unit plan used to carry four; the two
+> that survived are the two that teach something the other two could not: the
+> histogram, where the mean lies about the data, and median spend by city, where
+> the mean lies about a city. A dashboard that is honest with two charts is worth
+> more than one that is decorative with four.
 
-**Definition of done for today:** `dashboard.py` runs, calls the gate before
+**Day 1 (Mon 14 Dec) is PARTs 0-2** — set up, the gate, chart 1 — and ends at the
+Day 1 checkpoint before you leave. **Day 2 (Tue 15 Dec) is PARTs 3-5** — chart 2,
+assemble and save, the failure proof, then the push — followed in the same period
+by the L20 README, the written defense and the final submission.
+
+**Definition of done for the lab:** `dashboard.py` runs, calls the gate before
 any plotting, renders **two** charts into one figure, and each chart carries a
 title, axis labels with units, and a note naming what it hides.
 
@@ -192,6 +197,16 @@ is a bar chart of tier *averages* actively wrong? (U3 L09: average spend by
 tier makes the **Basic** tier look like the biggest spenders, at 648.02,
 when dropping one 18,500.00 member drops that to 32.44.)
 
+## DAY 1 ENDS HERE — CHECKPOINT, COLLECTED IN CLASS
+
+Before you leave today, show me two things:
+
+1. the gate pass line on screen in your terminal
+2. chart 1 saved, with its title, unit labels, statistic note and blind-spot note
+
+Nothing is uploaded. Tomorrow you start at PART 3, in the same period as the
+project submission.
+
 ## PART 3 — CHART 2: SPEND BY CITY (10 min)
 
 The chart most likely to hide something, which is why it is the one that gets
@@ -299,7 +314,7 @@ git commit -m "U3 L17 dashboard: two gated charts, each labelled with its statis
 git push -u origin u3-dashboard
 ```
 
-## TURN IN — PUSH CONFIRMATION SCREENSHOT (due 11:59 PM tonight)
+## TURN IN — PUSH CONFIRMATION SCREENSHOT (due 11:59 PM TUESDAY, 15 December)
 
 Your `dashboard.py` and `dashboard.png`, pushed above, are the turn-in.
 Submit the **push confirmation line** as a screenshot to this assignment on
