@@ -29,14 +29,23 @@ ls stats_engine.py privacy_filter.py
 `git push -u origin u3-dashboard` comes *before* `git pull`, the same order as
 U3 L15. A branch that lives only on your machine is invisible to me, invisible
 from the lab machine, and gone if the machine dies; the `-u` is what lets the
-`git pull` below work at all. If the push asks for a password or refuses with
-`403`, your access to the repo is broken and no command in this file fixes it —
-say so out loud and keep going.
+`git pull` below work at all. It prints `Everything up-to-date` today, because
+GitHub already has the branch at the same commit — that line is the proof your
+push path works, not a mistake. If it instead answers `rejected` or
+`non-fast-forward`, your local branch has commits GitHub does not; run
+`git pull --rebase origin u3-dashboard` and repeat the push once before saying
+anything. If the push asks for a password or refuses with `403`, your access to
+the repo is broken and no command in this file fixes it — say so out loud and
+keep going.
 
 `git pull` after the push — the starter files and the dataset comment line
 change between lessons, and a stale clone gives you stale numbers.
 
-**No `u3-dashboard` branch to check out?** `git checkout u3-dashboard` answers `did not match any file(s)` if you missed U3 L14, or did it in a different folder on a different clone. Create it from the same base L14 used, push it so it exists on GitHub and has somewhere to pull from, then check what is in it:
+**`git checkout u3-dashboard` answered `did not match any file(s)`?** You
+skipped `git fetch origin` above, so your local Git still thinks the branch does
+not exist. Run the block again from the top. If it survives a fetch, you did
+this lab in a different folder on a different clone — take the branch here and
+check what came with it:
 
 ```bash
 git checkout -b u3-dashboard
