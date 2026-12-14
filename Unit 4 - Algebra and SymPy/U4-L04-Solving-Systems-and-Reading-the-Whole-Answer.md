@@ -2,6 +2,8 @@
 
 **LO:** solve systems with SymPy, and read the three possible answer shapes — point, nothing, or family.
 
+> **Worksheet:** `Worksheets/U4-L04-Lab-Worksheet.md` — the follow-along sheet. The Part 1 audit, the Part 2 table and the Part 5 blanks are all on it.
+
 Yesterday you hand-solved and predicted. Today you find out how often you were
 right, and then you learn the part that actually matters for the rest of the
 unit: **`solve` has three possible shapes of answer, not one.**
@@ -21,9 +23,9 @@ the *real* column and compute the Part 4 audit for real:
 
 | section | value right | form right | form I actually got | verdict |
 |---|---|---|---|---|
-| linear (1–5) | /5 | /5 | | |
-| quadratic (6–9) | /4 | /4 | | |
-| two-symbol (10–12) | /3 | /3 | | |
+| linear (1–8) | /8 | /8 | | |
+| quadratic (9–16) | /8 | /8 | | |
+| two-symbol (17–20) | /4 | /4 | | |
 
 **Do not rewrite your predictions.** If you got a form wrong, the wrong
 prediction is the evidence.
@@ -95,11 +97,12 @@ three shapes are not interchangeable and a bare `[]` loses the difference.
 def solve_system(eq_strs, sym_names):
     """Solve a linear system given as strings.
 
-    Returns a dict with exactly one key:
-      'unique'     -> the {symbol: value} mapping
-      'none'       -> None, the system contradicts itself
+    Returns a dict with three keys, exactly one of which carries the answer:
+      'unique'     -> the {symbol: value} mapping, or None
+      'none'       -> True when the system contradicts itself, else False
       'family'     -> a {symbol: expression} mapping that still contains a
-                      free symbol; the caller must decide if that is allowed
+                      free symbol, or None; the caller must decide if that is
+                      allowed
     Raises ValueError on anything it cannot parse.
     """
     from sympy import sympify, solve, symbols, simplify
@@ -196,7 +199,7 @@ exact comparison rejects some right answers and no wrong ones until the day a
 wrong answer happens to be exact. **Reach for `Rational(a, b)` or `sympify(a)/b`,
 never for `a/b` on two literals, whenever the answer feeds a comparison.**
 
-## TURN IN (Google Classroom, due 11:59 PM tonight)
+## TURN IN (Google Classroom, due 23:59)
 
 1. `symkit.py` and `test_symkit.py` pushed, with the three new system cases in
 2. Your **Part 2 table**, filled in, with the two "how would a person miss
