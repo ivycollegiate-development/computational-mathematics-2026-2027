@@ -17,7 +17,9 @@ Work top to bottom as you build the dashboard, filling this sheet from your own 
 
 ☐  Read the supplied stats_engine.py and privacy_filter.py: know what median() returns at even n, and why k_value() is the smallest group size
 
-☐  Create dashboard.py in that repo. No new libraries — matplotlib and csv, as in Unit 2.
+☐  Create dashboard.py in the repo root of ~/compmath-u3-stats-lab — the folder holding stats_engine.py, privacy_filter.py and data/ — not in data/, not in another folder, not at a >>> prompt. All of PART 1 goes at the top of that file: two imports, the four constants, then the function. No new libraries — matplotlib and csv, as in Unit 2.
+
+☐  Type the constants exactly as they appear in the lab, PUBLISHED_FIELDS = ["Age"] on one line in double quotes — L19's repair command is a sed built on that exact text
 
 branch = ______________________
 
@@ -26,6 +28,8 @@ branch = ______________________
 ☐  Write load_publishable(path) before a single plotting call: anonymize(load(path)), then privacy_gate(rows, PUBLISHED_FIELDS, GROUP_COLS, MIN_K), print describe_result(...), and hand back rows only if the gate passed. Run that step alone and do not start the charts until you have watched it pass.
 
 ☐  Copy DATA, PUBLISHED_FIELDS, GROUP_COLS and MIN_K from the lab exactly as written, then read the control flow back to yourself.
+
+☐  The block defines the function but never calls it, so add a temporary runner at the bottom of the file —  if __name__ == "__main__":  then  rows = load_publishable(DATA)  then a print of how many rows survived — and run it from the repo root:  cd ~/compmath-u3-stats-lab   then   python3 dashboard.py  . PART 4 replaces this block with its own guard; two guards in one file means the gate runs and the dashboard never draws
 
 ☐  Is there any path through that function that returns rows while ok is False? Name the line that makes it impossible, and say why SystemExit beats returning None or printing a warning and carrying on:
 

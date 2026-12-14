@@ -98,6 +98,24 @@ Write this before you write a single plotting call. This is the
 non-negotiable part of the lab, and it is the wiring L15 deliberately left
 out: the gate exists, today it gets a caller.
 
+**Where this code goes, before you type it.** All of it, verbatim, at the top of
+`dashboard.py` in the root of `~/compmath-u3-stats-lab` — the folder that holds
+`stats_engine.py`, `privacy_filter.py` and `data/`. The first sixteen lines of
+the file, in this order: imports, then the four constants, then the function.
+Nothing above it, not even a docstring. Every snippet after this one goes below
+it.
+
+Not the Python prompt. Code typed at `>>>` lives in that one terminal session,
+is gone when the window closes, and never reaches the file you commit. Not a
+scratch file in another folder either: there line 102 stops with
+`ModuleNotFoundError: No module named 'stats_engine'`, which looks like a broken
+repo and is really a wrong directory.
+
+Write the constants exactly as shown — `PUBLISHED_FIELDS = ["Age"]` on one line,
+double quotes, one space each side of the `=`. L19 changes that line with a
+`sed` built on that exact text; a reflowed or retyped line turns the L19 command
+into a silent no-op.
+
 ```python
 from stats_engine import load, summarise, group_summary, numeric
 from privacy_filter import privacy_gate, describe_result, anonymize, k_value
@@ -125,8 +143,29 @@ def load_publishable(path):
   L15 finding. Write in your notes what changes if you add `"City"` back, and
   what the gate will say.
 
+**It will not run by itself yet.** The block above defines `load_publishable`
+and never calls it, so `python3 dashboard.py` on its own exits in silence. Add
+this at the bottom of the file — until PART 4 it is the only executable line
+`dashboard.py` has:
+
+```python
+if __name__ == "__main__":
+    rows = load_publishable(DATA)
+    print(f"{len(rows)} rows cleared the gate")
+```
+
+Run it from the repo root, not from `data/`:
+
+```bash
+cd ~/compmath-u3-stats-lab
+python3 dashboard.py
+```
+
 Print the gate output and paste it in your notes. **Do not start Part 2
-until you have seen it pass.**
+until you have seen it pass.** PART 4 deletes that temporary block and puts its
+own `if __name__ == "__main__"` in its place: replace it, do not stack a second
+one under it. Two guards in one file means the first runs, the gate passes, and
+no dashboard is ever drawn.
 
 ## PART 2 — CHART 1: THE SPREAD OF SPEND (12 min)
 
