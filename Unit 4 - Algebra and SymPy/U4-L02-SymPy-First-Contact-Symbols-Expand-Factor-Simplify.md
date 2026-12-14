@@ -2,7 +2,9 @@
 
 **LO:** declare symbols, run the four algebraic verbs, and use round-tripping as a self-check.
 
-Yesterday's idea, today in the machine. We do not do anything you could not do
+> **Worksheet:** `Worksheets/U4-L02-Lab-Worksheet.md` — the follow-along sheet for this lab. Every ☐, every prediction cell and every blank below lives on that sheet; work it as you go, not afterwards.
+
+L01's idea, today in the machine. We do not do anything you could not do
 by hand — we do it faster, and we make the machine **show its work** so you can
 audit it.
 
@@ -227,13 +229,13 @@ something that was never guaranteed. You are learning to tell them apart.
 wrong on purpose — writing what you *expected* it to return — is worth more than
 a screenshot of it returning the truth. I need to know what you assumed.
 
-## 📋 PREVIEW OF TOMORROW
+## 📋 PREVIEW OF L03
 
 **Next:** L03 — paper. You hand-solve, then predict what the machine
 will say, then check. Same four verbs, no laptop, and the place where the two
 versions of algebra start to disagree in ways worth noticing.
 
-**Bring tomorrow:** pencil and notebook. Not the laptop. Genuinely not.
+**Bring to L03:** pencil and notebook. Not the laptop. Genuinely not.
 
 ## 🇹🇼 TAIWAN CONTEXT
 

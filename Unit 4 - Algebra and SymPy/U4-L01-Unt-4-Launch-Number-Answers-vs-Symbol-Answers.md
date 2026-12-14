@@ -2,6 +2,8 @@
 
 **LO:** understand what a computer gains from keeping a variable symbolic, and preview the four things SymPy will do for you.
 
+> **Worksheet:** `Worksheets/U4-L01-Worksheet.md` — the paper sheet you fill in and hand in. Every blank and every ☐ in Parts 1–5 below lives on that sheet; this lesson is the reading, not the form.
+
 Unit 4 is **Algebra and SymPy**. Everything in it is math you already know. The
 only new thing is *who does the bookkeeping*.
 
@@ -163,7 +165,7 @@ computer is better at expanding and I am better at spotting which factor to try"
 is a better answer than anything I could write. "Computers are good at math" is
 not.
 
-## 📋 TOMORROW
+## 📋 BEFORE L02
 
 Bring: pencil, notebook, a laptop, and the `PART 1` guard code from today typed
 into a file called `sympy_check.py`. We will run it first thing and find out
