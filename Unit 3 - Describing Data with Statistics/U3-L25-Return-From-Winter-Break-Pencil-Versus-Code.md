@@ -11,7 +11,7 @@ and find out where the gaps are before the midterm.
 now past due — bring your pages. We work with them today so you can fix anything
 wrong *before* it is graded.
 
-## PART 1 — PULL THE REPO (10 min)
+## PART 1 — PULL THE REPO (4 min)
 
 ```bash
 pwd
@@ -22,11 +22,11 @@ ls data/
 ```
 
 - If your clone lives somewhere else, `cd ~` first and check with `ls`.
-- **If `stats_engine.py` runs and prints `all tests passed`**, good. If any test
-  still fails from Dec 17, do not delete it — fix it today, and note what the
-  bug was.
+-- **If `stats_engine.py` runs and prints `all tests passed`**, good. If a test
+  still fails from 17 December, do not delete it: note the failing test on your
+  table page and fix it after the period.
 
-## PART 2 — DOES PYTHON AGREE WITH YOUR PENCIL? (20 min)
+## PART 2 — DOES PYTHON AGREE WITH YOUR PENCIL? (14 min)
 
 Put your hand-computed page next to the keyboard. Type your 21 values into
 Python **exactly as you wrote them** — do not tidy them up first.
@@ -47,8 +47,8 @@ print("min    =", min(values), " max =", max(values))
 print("range  =", max(values) - min(values))
 ```
 
-Now the five-number summary, using **your** convention from L08 — `k = (n - 1) x
-p`, interpolated:
+Now the five-number summary, using the L08 convention the code implements:
+`k = (n - 1) x p`, interpolated.
 
 ```python
 def percentile(v, p):
@@ -86,7 +86,7 @@ graded part of today. Almost always it is you, and almost always it is the sort
 or the `k`. But "Python disagreed with me" is not an answer; "Python disagreed
 with me because I interpolated q1 when k landed exactly on an index" is.
 
-## PART 3 — THE UNIT 3 POST-MORTEM (20 min, in writing)
+## PART 3 — THE UNIT 3 POST-MORTEM (9 min, in writing)
 
 In your notebook, one line each. No discussion with your partner, no group
 chat — this one is yours, because a group answer is a negotiated answer.
@@ -102,12 +102,12 @@ chat — this one is yours, because a group answer is a negotiated answer.
 their own code is fragile is further along than a person whose project got full
 marks.
 
-## PART 4 — OUTLIERS, ONE MORE TIME (15 min)
+## PART 4 — OUTLIERS, ONE MORE TIME (8 min)
 
 The break data gave you outliers. Now the uncomfortable question, from L21:
 
-For **each** outlier you found, write one of these two labels and a half-sentence
-of justification:
+Take **your most extreme outlier** (or your largest one), and give it one of
+these two labels with a half-sentence of justification:
 
 - **KEEP** — a real observation that happens to be extreme
 - **DROP** — a measurement or transcription error
@@ -122,23 +122,14 @@ barely notices one removed value; the mean moves immediately. If you can see
 that here, with your own data, you have understood more than the paper check on
 6 January asked for.
 
-## PART 5 — PREVIEW: WHAT UNIT 4 IS (10 min)
+## PART 5 — UNIT 4 IN ONE SENTENCE (3 min)
 
-Unit 4 is **Algebra and SymPy** — the same math you already know, handed to a
-computer that does the bookkeeping.
+Unit 4 is **Algebra and SymPy**: the same math you already know, handed to a
+computer that does the bookkeeping. No prep is required and there is no break
+assignment for Unit 4. Bring one thought to 5 January: what does it mean to ask
+a computer for *every* solution to an equation, rather than one solution?
 
-- SymPy solves `2x + 5 = 17` symbolically and tells you *how* it got `x = 6`.
-- It factors, expands, and simplifies expressions that you would not want to do
-  by hand.
-- It handles modular arithmetic, which is the arithmetic underneath hashes and
-  ciphers.
-
-No prep over the break is required, and there is no break assignment for Unit 4.
-One curiosity, if you want it: think about what it means to ask a computer for
-*every* solution to an equation, rather than one solution. Bring that thought
-Jan 5.
-
-## TURN IN (Google Classroom, due 11:59 PM tonight)
+## TURN IN (Google Classroom, due 23:59, 4 January)
 
 1. A photo of your **Part 2 table**, filled in, with the words *mine* or
    *Python's* marked on every disagreement
