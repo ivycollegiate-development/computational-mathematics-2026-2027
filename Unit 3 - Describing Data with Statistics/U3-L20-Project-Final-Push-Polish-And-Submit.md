@@ -1,6 +1,6 @@
 # U3 L20 — Project Final Push: Polish and Submit
 
-> **RUNS ON TUESDAY 15 DECEMBER, INSIDE THE L17 DAY 2 PERIOD.** This is the project
+> **RUNS ON 16 DECEMBER, INSIDE THE L17 DAY 2 PERIOD.** This is the project
 > submission day: the README, a written defense done in class, then the final push.
 > **PARTs 0, 2 and 3 do not run this year** — no fresh-clone test, no polish pass, no
 > self-audit. Start at the README. The Classroom item closes 23:59 Dec 17, which
@@ -13,10 +13,10 @@ what you leave behind is what gets graded. Today is about the unglamorous
 work that separates a working program from something you would be willing to
 put your name on.
 
-> **You have 45 minutes.** The README skeleton is written for you — you fill
-> the blanks. The defense is **four to six sentences answering three
-> questions**, not an essay on five. What is not cut: the fresh-clone test, the
-> README's honest section, and the numbers.
+> **You have about 25 minutes for this part.** The README skeleton is written for
+> you: you fill the blanks. The defense is **four to six sentences answering
+> three questions**, not an essay on five. What is not cut: the README's honest
+> section and the numbers.
 
 ## PART 0 — THE HONEST STARTING CHECK (6 min)
 
@@ -187,7 +187,7 @@ git log --oneline -1
 git status          # must be clean
 ```
 
-## TURN IN — FINAL SUBMISSION (due 11:59 PM tonight)
+## TURN IN — FINAL SUBMISSION (submit in class 16 December; due 23:59, 17 December)
 
 **Three things to this assignment on Google Classroom:**
 
@@ -212,8 +212,8 @@ not gradable, because the numbers are the work.
 
 ## AND THEN
 
-L22 closes the unit on Dec 17 with a closed-note check on everything the unit
-touched — centres, spread, distribution shape, PII, anonymization and
-k-anonymity — and the same period hands out the winter-break field notes. Your
-dashboard is one of the things that check is asking about, so the numbers you
-defend today are the numbers you defend on paper tomorrow.
+The U3 L22 paper check runs on 6 January, the first week back, and covers
+everything the unit touched: centres, spread, distribution shape, PII,
+anonymization and k-anonymity. Your dashboard is one of the things that check
+is asking about, so the numbers you defend now are the numbers you defend on
+paper then. The winter-break field notes (L24) go out on 17 December.

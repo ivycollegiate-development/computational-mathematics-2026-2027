@@ -5,8 +5,9 @@
 The last thing in the unit is **paper** — the same deal as the fall break
 launch, except this break is sixteen days long and most of it is holiday.
 
-This is the closing stretch of the Dec 17 period, after the L22 comprehensive
-check. Nothing gets built today; the unit closes with a pencil.
+This is the whole of the 17 December period. The break packet goes out, the
+recording format is practised in class, and nothing gets built; the unit closes
+with a pencil.
 
 **The rule for the next sixteen days: no laptop.** The assignment below is done
 with a pencil. Students who fly home, stay in Taiwan, or go nowhere at all can
@@ -112,11 +113,16 @@ launch. Sleep more than you study.
 - ☐  no screenshotting someone else's break assignment. Your week is not the
   assignment.
 
-## DAY 2 — THURSDAY 17 DECEMBER: START THE FIELD NOTES IN CLASS
+## IN CLASS — 17 DECEMBER: START THE FIELD NOTES
 
-Wednesday launched the assignment. Thursday is a working period on it, paper only,
-so that nothing about the recording format is new to you on the first morning of
-break.
+The packet is handed out and the recording format is practised here, paper only,
+so that nothing about it is new to you on the first morning of break.
+
+☐  Handout: the assignment above, on paper.
+
+☐  One IQR fence by hand: q1, q3, IQR, then `lo = q1 - 1.5 x IQR` and
+`hi = q3 + 1.5 x IQR` on the sample values in the packet, and name what falls
+outside the fences.
 
 ☐  Choose your source and your 21 values. It has to be something you can record once
 a day for sixteen days with a pencil — your own sleep hours, a family member's
@@ -127,20 +133,7 @@ time each morning.
 
 ☐  Enter your first five values by hand, with the context line for each.
 
-☐  Compute the mean of those five by hand and show the arithmetic. Then do the same
-five in Python, to see that the code and the pencil agree.
-
-☐  Write one log-scale observation: what a bar chart of five values hides that the
-sorted list shows.
-
-**TURN IN (due 11:59 PM Thursday):** one photo of page 1 with all five values and
-their context lines entered, plus your hand mean.
-
-You do not have to finish the 21 values here. You have to leave knowing exactly how
-to record the next one tomorrow.
-
-## NO TURN-IN TONIGHT (WEDNESDAY)
-
-Nothing is due tonight. The break assignment above is due **Jan 3** — photograph
-the instructions or write the steps down before you leave so you remember
-them on Jan 4.
+Page 1 is checked before you leave. Nothing is turned in this period: the break
+assignment above is due 23:59, 3 January. The mean and the five-number summary
+are break work, and the Python cross-check is optional. You have to leave knowing
+exactly how to record the next value.
