@@ -120,7 +120,7 @@ Then, separately:
 **That second blank is the one to get right.** The median of a 21-value list
 barely notices one removed value; the mean moves immediately. If you can see
 that here, with your own data, you have understood more than the paper check on
-Dec 16 asked for.
+6 January asked for.
 
 ## PART 5 — PREVIEW: WHAT UNIT 4 IS (10 min)
 
