@@ -1,10 +1,11 @@
 # U3 L20 — Project Final Push: Polish and Submit
 
-> **RUNS ON 16 DECEMBER, INSIDE THE L17 DAY 2 PERIOD.** This is the project
-> submission day: the README, a written defense done in class, then the final push.
-> **PARTs 0, 2 and 3 do not run this year** — no fresh-clone test, no polish pass, no
-> self-audit. Start at the README. The Classroom item closes 23:59 Dec 17, which
-> remains the project's hard deadline.
+> **SUPERSEDED FOR THE 16 DECEMBER RUN.** This year the submission period runs
+> the merged lesson **U3 L17 Day 2 + L20 — Dashboard Final Submission**
+> (`U3-Dashboard-Final-Submission.md`): README, written defense, final push, no
+> fresh-clone test, no polish pass, no self-audit. Keep this file as the full
+> L20 reference. The Classroom item closes 23:59 Dec 17, which remains the
+> project's hard deadline.
 
 **LO:** finish, document, and defend a dashboard that a stranger can trust.
 
