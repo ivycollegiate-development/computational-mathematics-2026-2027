@@ -1,5 +1,10 @@
 # U3 L20 — Project Final Push: Polish and Submit — Submission Checklist
 
+> **SUPERSEDED for the 16 December run.** The merged lesson
+> (`U3-Dashboard-Final-Submission.md`) uses the checklist
+> `Worksheets/U3-Dashboard-Final-Submission-Checklist.md`, and the live Google Doc
+> is built from that file, not this one. Keep this worksheet as the older L20 record.
+
 
 Name: ___________________________  Date: ____   Period: ____
 

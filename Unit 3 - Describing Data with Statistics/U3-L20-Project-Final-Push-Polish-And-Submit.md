@@ -87,7 +87,7 @@ Outputs `dashboard.png`. Requires Python 3.10+ and matplotlib.
 | Dropped columns | First_Name, Last_Name, Member_ID, Zip_Code, Signup_Date | direct identifiers / near-identifiers |
 | `GROUP_COLS` | City, Membership_Tier | the columns the charts split by |
 
-**Achieved k: ____ .** The gate prints this on every run.
+**Achieved k: ____ .** `k_value(rows, PUBLISHED_FIELDS)` returns it; the gate reports pass or fail, not the number.
 
 **Known limits of this anonymization:**
 <be specific. "Age banded to 15 years, city retained for grouping only.
