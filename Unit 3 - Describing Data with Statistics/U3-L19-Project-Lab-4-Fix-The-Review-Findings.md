@@ -5,7 +5,9 @@
 > which will not draw when the gate refuses. The two Classroom drafts were deleted in
 > both sections on 2026-12-14 and a snapshot is kept at
 > `~/.hermes/cache/scratch/cm_cw_snapshot_gate0_pre.json`. The lesson returns if the
-> fix sprint does; it is not deleted from the repo.
+> fix sprint does; it is not deleted from the repo. No `u3-dashboard-fix` branch
+> is created this year: students stay on `u3-dashboard`. See
+> `U3-Branch-Recovery.md`.
 
 **LO:** turn a critique into correct code, and prove the fix with before-and-after evidence.
 

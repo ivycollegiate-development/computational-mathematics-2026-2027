@@ -1,6 +1,6 @@
 # U3 Project — Branch Map and Recovery
 
-**Who this is for:** anyone who missed one of the five U3 project labs, worked
+**Who this is for:** anyone who missed one of the U3 project labs, worked
 in the wrong folder, or opened a second clone and found nothing in it.
 
 The whole project lives on branches, not on `main`. If you branch from `main`
@@ -14,13 +14,13 @@ on top of nothing.
 | Branch | Created in | Holds | Every later lab that needs it |
 | --- | --- | --- | --- |
 | `main` | the repo itself | `data/`, `self_check.py`, `README.md`, `journal-TEMPLATE.md` | — never the project |
-| `u3-dashboard` | U3 L14 | `stats_engine.py` | L15, L17, L19, L20 |
-| `u3-dashboard` + L15 work | U3 L15 | `privacy_filter.py`, `demo_gate.py` | L17, L19, L20 |
-| `u3-dashboard` + L17 work | U3 L17 | `dashboard.py` | L19, L20 |
-| `u3-dashboard-fix` | U3 L19 (branched **off `u3-dashboard`**) | the fixes, `before-fixes` marker | L20, L21, L23 |
+| `u3-dashboard` | U3 L14 | `stats_engine.py` | L15, L17, L20, L21, L23 |
+| `u3-dashboard` + L15 work | U3 L15 | `privacy_filter.py`, `demo_gate.py` | L17, L20, L21, L23 |
+| `u3-dashboard` + L17 work | U3 L17 | `dashboard.py` | L20, L21, L23 |
 
-Base rule: `u3-dashboard` comes off `main`; `u3-dashboard-fix` comes off
-`u3-dashboard`. Nothing branches off `main` after L14.
+Base rule: `u3-dashboard` comes off `main`. Nothing branches off `main` after
+L14, and there is no `u3-dashboard-fix` branch this year: U3 L19 is retired, so
+everything from L14 to L23 stays on `u3-dashboard`.
 
 ---
 
@@ -149,27 +149,25 @@ ls dashboard.py
 ```
 
 Missing means work U3 L17. It is the only lab that produces the two charts, and
-L19's review findings are written against those charts — you cannot fix findings
-for a dashboard that does not exist.
+those two charts are what the final submission is graded on — there is no fix
+sprint afterwards to rescue a dashboard that does not exist.
 
 ---
 
-## Missed U3 L19 — no `u3-dashboard-fix`
+## U3 L19 is retired — there is no `u3-dashboard-fix`
 
-```bash
-git branch --list "u3-dashboard*"
-```
-
-- `u3-dashboard` listed → branch now, keeping every file:
+If you have read about a second project branch anywhere, ignore it: L19 was
+retired for this run, so no fix branch is created. Confirm you are on the one project branch
+and that the dashboard still runs:
 
 ```bash
 git checkout u3-dashboard
-git checkout -b u3-dashboard-fix
+git pull
 python3 dashboard.py
 ```
 
-- Nothing listed → you have no project on this clone. Take `u3-dashboard` from
-  GitHub (the engine and gate arrive with the pull) and work L17 and L19 in order.
+If you already made a `u3-dashboard-fix` branch earlier, it holds nothing the
+project needs. Do not delete it; just work on `u3-dashboard` from here on.
 
 ---
 
@@ -177,7 +175,7 @@ python3 dashboard.py
 
 ```bash
 git branch --show-current
-git ls-remote --heads origin u3-dashboard u3-dashboard-fix
+git ls-remote --heads origin u3-dashboard
 ```
 
 The first prints the branch you are on — `main` at this point in the project is
@@ -202,7 +200,7 @@ cd ~
 git clone https://github.com/<your-account>/compmath-u3-stats-lab.git
 cd compmath-u3-stats-lab
 git fetch --all
-git checkout u3-dashboard      # or u3-dashboard-fix
+git checkout u3-dashboard
 git log --oneline | head -5
 ```
 
