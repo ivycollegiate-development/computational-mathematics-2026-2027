@@ -98,7 +98,7 @@
 | Dec 18 | Winter Break — half day (12:30 dismissal) |
 | Dec 19–Jan 3 | Winter Break |
 | Jan 04 | Classes resume |
-| Jan 18–21 | Midterms (modified schedule) |
+| Jan 18–21 | Midterms (modified schedule). Comp Math midterm: Mon Jan 18, 1:00–3:00 PM, Period 1 in Room 23, Period 2 in Room 14A; make-up Thu Jan 21 afternoon |
 | Feb 03 | CNY — half day (12:30 dismissal) |
 | Feb 04–14 | Chinese New Year |
 | Feb 20 | Lantern Festival |
