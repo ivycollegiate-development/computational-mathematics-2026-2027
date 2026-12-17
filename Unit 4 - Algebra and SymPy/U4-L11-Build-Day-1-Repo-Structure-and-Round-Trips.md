@@ -48,6 +48,7 @@ def main():
     parser.add_argument("--key", type=int, help="shift key (0-25) or affine 'a'")
     parser.add_argument("--b", type=int, help="affine 'b' parameter")
     parser.add_argument("--text", help="text to encrypt/decrypt; if omitted, reads stdin")
+    parser.add_argument("--decrypt", action="store_true", help="decrypt instead of encrypt (shift, affine)")
     args = parser.parse_args()
 
     if args.cipher == "shift":
@@ -55,7 +56,7 @@ def main():
         if args.key is None or args.text is None:
             print("shift needs --key and --text", file=sys.stderr)
             sys.exit(1)
-        out = shift_cipher(args.text, args.key, decrypt=False)
+        out = shift_cipher(args.text, args.key, decrypt=args.decrypt)
         print(out)
 
     elif args.cipher == "affine":
@@ -63,7 +64,11 @@ def main():
         if args.key is None or args.b is None or args.text is None:
             print("affine needs --key (a), --b, and --text", file=sys.stderr)
             sys.exit(1)
-        out = affine_cipher(args.text, args.key, args.b, decrypt=False)
+        try:
+            out = affine_cipher(args.text, args.key, args.b, decrypt=args.decrypt)
+        except ValueError as exc:
+            print(exc, file=sys.stderr)
+            sys.exit(1)
         print(out)
 
     elif args.cipher == "brute":
@@ -75,8 +80,10 @@ def main():
         for k, plain in candidates:
             print(f"k={k:2d} -> {plain}")
 
-    # Generate manifest after every run
-    integrity.build_manifest(["toolkit.py", "symkit.py", "modkit.py", "integrity.py", "test_toolkit.py"])
+    # Generate manifest after every run (hash only files that exist yet)
+    import os
+    files = ["toolkit.py", "symkit.py", "modkit.py", "integrity.py", "test_toolkit.py"]
+    integrity.build_manifest([f for f in files if os.path.exists(f)], "manifest.sha256")
 
 
 if __name__ == "__main__":
@@ -100,7 +107,7 @@ git clone <your-repo-url>
 cd compmath-u4-cipher-toolkit
 python3 toolkit.py --cipher shift --key 7 --text "hello"
 python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"
-python3 toolkit.py --cipher brute --text "khear"
+python3 toolkit.py --cipher brute --text "nkrru"
 python3 test_toolkit.py
 ```
 
@@ -109,10 +116,10 @@ Fill in the actual output for each:
 | command | actual output | PASS/FAIL |
 |---|---|---|
 | `shift --key 7 --text "hello"` | | |
-| `shift --key 7 --text "olssv"` (decrypt) | | |
+| `shift --key 7 --text "olssv" --decrypt` | | |
 | `affine --key 5 --b 8 --text "hello"` | | |
-| `affine --key 5 --b 8 --text "<ciphertext>"` (decrypt) | | |
-| `brute --text "khear"` | | |
+| `affine --key 5 --b 8 --text "<ciphertext>" --decrypt` | | |
+| `brute --text "nkrru"` | | |
 | `python3 test_toolkit.py` | | |
 
 - ☐ All six rows show PASS
@@ -137,7 +144,7 @@ def brute_force_shift(text):
 ```
 
 - ☐ `brute_force_shift` added to `modkit.py`
-- ☐ `toolkit.py --cipher brute --text "khear"` prints 26 lines
+- ☐ `toolkit.py --cipher brute --text "nkrru"` prints 26 lines
 - ☐ One of them is recognizably English (the real key)
 
 ---
@@ -163,7 +170,7 @@ def test_shift_roundtrip():
     out, err, code = run(["--cipher", "shift", "--key", "7", "--text", "hello"])
     assert code == 0, f"shift encrypt failed: {err}"
     # decrypt
-    out2, err2, code2 = run(["--cipher", "shift", "--key", "7", "--text", out])
+    out2, err2, code2 = run(["--cipher", "shift", "--key", "7", "--text", out, "--decrypt"])
     assert code2 == 0 and out2 == "hello", f"shift decrypt failed: got {out2}"
     return True
 
@@ -171,20 +178,17 @@ def test_shift_roundtrip():
 def test_affine_roundtrip():
     out, err, code = run(["--cipher", "affine", "--key", "5", "--b", "8", "--text", "hello"])
     assert code == 0, f"affine encrypt failed: {err}"
-    out2, err2, code2 = run(["--cipher", "affine", "--key", "5", "--b", "8", "--text", out])
+    out2, err2, code2 = run(["--cipher", "affine", "--key", "5", "--b", "8", "--text", out, "--decrypt"])
     assert code2 == 0 and out2 == "hello", f"affine decrypt failed: got {out2}"
     return True
 
 
 def test_brute_finds_known():
-    out, err, code = run(["--cipher", "brute", "--text", "khear"])
+    out, err, code = run(["--cipher", "brute", "--text", "nkrru"])
     assert code == 0, f"brute failed: {err}"
     lines = out.strip().split("\n")
     assert len(lines) == 26, f"expected 26 lines, got {len(lines)}"
-    # k=6 should produce "hello" from "khear" (shift by 6: h->k, e->h, l->o, l->o, o->r -> khear? wait)
-    # Actually "hello" shifted by 6: h+6=n, e+6=k, l+6=r, l+6=r, o+6=u -> "nkrru"
-    # So "khear" shifted by 6: k-6=e, h-6=b, e-6=y, a-6=u, r-6=l -> "ebyul" no
-    # Let's just check it runs and produces 26 lines
+    # "nkrru" decrypted at k=6 is "hello": n-6=h, k-6=e, r-6=l, r-6=l, u-6=o
     return True
 
 

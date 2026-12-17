@@ -79,7 +79,7 @@ compmath-u4-cipher-toolkit
 - ☐  `python3 toolkit.py --cipher shift --key 7 --text "hello"` round-trips
 - ☐  `python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"` round-trips
 - ☐  `python3 toolkit.py --cipher brute --text <25 letters>` finds something
-      (try `khear` — 4 letters, a shift of 6)
+      (try `nkrru` — 5 letters, a shift of 6)
 - ☐  `python3 test_toolkit.py` prints `all tests passed`
 - ☐  `manifest.sha256` generated and committed
 - ☐  README has your Part 2 defense with the four questions answered

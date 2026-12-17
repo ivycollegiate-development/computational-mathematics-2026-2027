@@ -8,7 +8,7 @@
 
 ## TODAY'S PURPOSE
 
-**No class meeting.** This lesson is your accountability structure for the 10-day CNY break (Feb 3 half day – Feb 14). You made a plan in L15. Today through Feb 14, you execute it. One 30-minute session = one commit. No exceptions.
+**No class meeting.** This lesson is your accountability structure for the 12-day CNY break (Feb 3–14). You made a plan in L15. Today through Feb 14, you execute it. One 30-minute session = one commit. No exceptions.
 
 ---
 
@@ -30,7 +30,7 @@ git clone <your-repo-url>
 cd compmath-u4-cipher-toolkit
 python3 toolkit.py --cipher shift --key 7 --text "hello"
 python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"
-python3 toolkit.py --cipher brute --text "khear"
+python3 toolkit.py --cipher brute --text "nkrru"
 python3 test_toolkit.py
 python3 demo_tamper.py
 ```
@@ -65,10 +65,10 @@ cd compmath-u4-cipher-toolkit
 
 # 1. All three ciphers round-trip
 python3 toolkit.py --cipher shift --key 7 --text "hello"
-python3 toolkit.py --cipher shift --key 7 --text "olssv"
+python3 toolkit.py --cipher shift --key 7 --text "olssv" --decrypt
 python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"
-python3 toolkit.py --cipher affine --key 5 --b 8 --text "<ciphertext>"
-python3 toolkit.py --cipher brute --text "khear"
+python3 toolkit.py --cipher affine --key 5 --b 8 --text "<ciphertext>" --decrypt
+python3 toolkit.py --cipher brute --text "nkrru"
 
 # 2. Test driver
 python3 test_toolkit.py
@@ -92,7 +92,7 @@ cat README.md
 **In class Feb 15:** You bring a laptop with your repo. We run the verification sequence together. You hand in:
 
 1. Repo URL (public, default branch `main`)
-2. `CNY_BUILD_LOG.md` with 22 entries (or explanation for any gaps)
+2. `CNY_BUILD_LOG.md` with 23 entries (or explanation for any gaps)
 3. Fresh-clone verification output (run in class)
 4. Demo readiness: you can run the tamper demo in 30 seconds
 
@@ -103,7 +103,7 @@ cat README.md
 ## TURN IN (Google Classroom, due Feb 15, 11:59 PM)
 
 1. **Repo URL**
-2. **`CNY_BUILD_LOG.md`** (full log with 22 entries)
+2. **`CNY_BUILD_LOG.md`** (full log with 23 entries)
 3. **Fresh-clone verification output** (run in class Feb 15)
 4. **One paragraph**: what you learned from maintaining daily commits over a break, and what you would do differently next time
 

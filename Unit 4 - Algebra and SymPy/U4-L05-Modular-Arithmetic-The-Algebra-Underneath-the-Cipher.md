@@ -205,9 +205,11 @@ def affine_cipher(text, a, b, n=26, decrypt=False):
 
     Encrypts each letter p as (a*p + b) % n.
     Decrypts by solving p = a_inv * (c - b) % n.
-    Raises ValueError from pow(a, -1, n) if a is not invertible.
+    Raises ValueError if gcd(a, n) != 1, for encrypt and decrypt alike.
     """
     validate_modulus(n)
+    if math.gcd(a, n) != 1:
+        raise ValueError("a=%d not invertible mod %d" % (a, n))
     if decrypt:
         a_inv = pow(a, -1, n)      # ValueError when gcd(a, n) != 1
         return "".join(
@@ -255,9 +257,9 @@ means your encrypt and decrypt are not inverses, and the bug is almost always a
 sign or a misplaced `% n`:
 
 ```
-attackatdawn          -> tmmtvdtmwtpg        -> attackatdawn        OK
-hello world           -> axeeh phkew         -> hello world         OK
-the quick brown fox   -> max jnbvd ukhpg yhq -> the quick brown fox OK
+attackatdawn          -> dggdrvdgydbq        -> attackatdawn        OK
+hello world           -> afccx bxscy         -> hello world         OK
+the quick brown fox   -> gaf lnhrv ksxbq mxi -> the quick brown fox OK
 ```
 
 And the decryption failure you are asked to test produces exactly this — a

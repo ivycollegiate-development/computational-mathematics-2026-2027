@@ -30,7 +30,7 @@ Build day. Work top to bottom in your terminal. Tick each ☐ as you finish that
 
     Printed: ______________   Exit code: ______
 
-☐  **`python3 toolkit.py --cipher brute --text "khear"`** runs.
+☐  **`python3 toolkit.py --cipher brute --text "nkrru"`** runs.
 
     Printed: ______________________________________________
 
@@ -66,7 +66,7 @@ The only definition of "working" that matters: a fresh clone passes.
 
 ☐  **`python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"`**
 
-☐  **`python3 toolkit.py --cipher brute --text "khear"`**
+☐  **`python3 toolkit.py --cipher brute --text "nkrru"`**
 
 ☐  **`python3 test_toolkit.py`**
 
@@ -75,10 +75,10 @@ Fill in the actual output for each command in the clone.
 | command | actual output | PASS/FAIL |
 |---|---|---|
 | `shift --key 7 --text "hello"` |  |  |
-| `shift --key 7 --text "olssv"` (decrypt) |  |  |
+| `shift --key 7 --text "olssv" --decrypt` |  |  |
 | `affine --key 5 --b 8 --text "hello"` |  |  |
-| `affine --key 5 --b 8 --text "<ciphertext>"` (decrypt) |  |  |
-| `brute --text "khear"` |  |  |
+| `affine --key 5 --b 8 --text "<ciphertext>" --decrypt` |  |  |
+| `brute --text "nkrru"` |  |  |
 | `python3 test_toolkit.py` |  |  |
 
 ☐  All six rows show PASS
@@ -91,7 +91,7 @@ Fill in the actual output for each command in the clone.
 
 _____________________________________________________________________
 
-6. Two rows say "(decrypt)". What did you have to add or change in `toolkit.py` to make those rows PASS? If nothing: what did the row actually print?
+6. Two rows use `--decrypt`. What did each print, and what does `--decrypt` change inside the code?
 
 _____________________________________________________________________
 
@@ -113,7 +113,7 @@ Add `brute_force_shift(text)` to `modkit.py`. It returns `[(k, plaintext), ...]`
 
 ☐  `brute_force_shift` added to `modkit.py`
 
-☐  **`python3 toolkit.py --cipher brute --text "khear"`** prints 26 lines. Number of lines printed: ______
+☐  **`python3 toolkit.py --cipher brute --text "nkrru"`** prints 26 lines. Number of lines printed: ______
 
 ☐  One of them is recognizably English. Most readable line and its `k`: ______________________________
 
@@ -121,9 +121,9 @@ Add `brute_force_shift(text)` to `modkit.py`. It returns `[(k, plaintext), ...]`
 
 _____________________________________________________________________
 
-11. Look down the 26 lines for `khear`. Does any line read as English? Which `k` gives the most readable output, and is it `hello`?
+11. Look down the 26 lines for `nkrru`. Which `k` gives the most readable output, and what word is it?
 
-k = ______   is it `hello`?  yes / no
+k = ______   word: ______________________
 
 _____________________________________________________________________
 

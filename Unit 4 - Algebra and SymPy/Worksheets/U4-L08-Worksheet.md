@@ -86,7 +86,9 @@ Open your L06 six-day plan. The first row has already passed.
 
 13. Row 1: my evidence is ______________________________________________________
 
-14. Rows 3 and 4: the highest-value thing I can put in each.
+14. Rows 2, 3 and 4: the highest-value thing I can put in each.
+
+    Row 2: ______________________________________________________________
 
     Row 3: ______________________________________________________________
 

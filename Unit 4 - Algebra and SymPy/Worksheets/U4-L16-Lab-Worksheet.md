@@ -33,7 +33,7 @@ Run at the end of every session, in a fresh directory each time.
 | 1 | clone | `git clone <url>` | | |
 | 2 | shift encrypt | `toolkit.py --cipher shift --key 7 --text "hello"` | | |
 | 3 | affine encrypt | `toolkit.py --cipher affine --key 5 --b 8 --text "hello"` | | |
-| 4 | brute | `toolkit.py --cipher brute --text "khear"` | | |
+| 4 | brute | `toolkit.py --cipher brute --text "nkrru"` | | |
 | 5 | tests | `python3 test_toolkit.py` | | |
 | 6 | tamper demo | `python3 demo_tamper.py` | | |
 
@@ -94,7 +94,7 @@ Run in a completely fresh directory. Tick each step as it passes.
 - ☐  `--cipher shift --key 7 --text "olssv"`
 - ☐  `--cipher affine --key 5 --b 8 --text "hello"`
 - ☐  `--cipher affine --key 5 --b 8 --text "<ciphertext printed by the affine line above>"`
-- ☐  `--cipher brute --text "khear"`
+- ☐  `--cipher brute --text "nkrru"`
 - ☐  `python3 test_toolkit.py`
 - ☐  `python3 demo_tamper.py`
 - ☐  `python3 test_toolkit.py` again
@@ -106,7 +106,7 @@ Run in a completely fresh directory. Tick each step as it passes.
 | shift olssv | | |
 | affine hello | | |
 | affine ciphertext back through the same key | | |
-| brute khear | | |
+| brute nkrru | | |
 | test_toolkit | | |
 | demo_tamper | | |
 | test_toolkit again | | |

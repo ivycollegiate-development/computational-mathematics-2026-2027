@@ -32,7 +32,7 @@
 from sympy import expand
 print(expand((x + 2)(x + 3)))
 ```
-and gets `SyntaxError`. Why? Write the corrected line.
+and it fails. Why does it fail? Write the corrected line.
 
 ---
 

@@ -68,9 +68,16 @@ def brute_force_shift(text):
     return results
 ```
 
+Because combined scores are floats, update the `brute` branch of `toolkit.py` to print them with a float format:
+
+```python
+        for k, plain, score in brute_force_shift(args.text):
+            print(f"k={k:2d} score={score:8.2f} -> {plain}")
+```
+
 - ☐ `chi_squared` and `combined_score` in `modkit.py`
 - ☐ `brute_force_shift` sorts by combined score (ascending)
-- ☐ Test: `python3 toolkit.py --cipher brute --text "khear"` — top is still `k=6 -> hello`
+- ☐ Test: `python3 toolkit.py --cipher brute --text "nkrru"` — top is still `k= 6 score=  -77.63 -> hello`
 - ☐ Test on longer text: encrypt a 100-char paragraph with shift 13, brute should rank k=13 top
 - ☐ `git commit -am "L13: chi-squared frequency analysis" && git push`
 
@@ -87,10 +94,10 @@ for weight in [10, 25, 50, 75, 100, 150]:
     pass
 ```
 
-Pick the weight that puts the true key in **top 3 for at least 8/10 test strings** of varying length (20-200 chars). Document your choice in a comment.
+Use 10 test strings of varying length, and include some short ones (7 to 12 letters). Pick the weight with the **best top-3 count** on your ten strings. If every weight ties, pick 50, say what you tested, and record the tie in a comment. Document your choice in a comment.
 
 - ☐ Weight chosen and documented
-- ☐ 8/10 test strings rank true key top 3
+- ☐ Top-3 count recorded for all six weights
 - ☐ `git commit -am "L13: tuned combined score weight" && git push`
 
 ---
@@ -120,7 +127,7 @@ Open `README.md`. Write your answers to the **four questions from L10 Part 2** i
 The `ValueError` from `pow(a, -1, 26)` reveals that `gcd(a, 26) != 1`, which tells an attacker that `a` shares a factor with 26 (i.e., `a` is even or 13). My error message says "a=X has no inverse mod 26" — it confirms the same fact but does not leak the factorization. This is acceptable chatter.
 
 ### 3. Candidate vs Conclusion
-My brute-force output is a **candidate list** because: (a) short texts have multiple plausible decryptions (e.g., ROT13 on "hello" -> "uryyb" is also a word), (b) the combined score is a heuristic, not a proof. The top candidate is the *most likely*, not the *proven* key.
+My brute-force output is a **candidate list** because: (a) short texts have multiple plausible decryptions (e.g., key 0 on "bar" gives "bar", key 13 gives "one", and both are English words), (b) the combined score is a heuristic, not a proof. The top candidate is the *most likely*, not the *proven* key.
 
 ### 4. Frequency Analysis Decision
 I **did** implement frequency analysis (chi-squared) combined with bigram scoring, because: on texts >50 chars it reliably identifies the correct shift; on shorter texts the bigram score prevents chi-squared from overfitting to noise. The combination is more robust than either alone.

@@ -20,7 +20,7 @@ Open your `README.md`. Revise each of the four answers using this rubric:
 |---|---|---|
 | 1. Proof vs exhaustive | "shift is proof, brute is search" | "Shift/affine encrypt/decrypt are proofs because modular inversion guarantees a unique inverse. Brute force is exhaustive search because it enumerates all 26 keys and ranks by heuristic — no mathematical guarantee the top candidate is correct." |
 | 2. Error leakage | "my error message is fine" | "The stdlib `pow(a,-1,26)` raises `ValueError` for non-invertible `a`, leaking that `a` shares a factor with 26. My message says 'a=X has no inverse mod 26; choose from {1,3,5,7,9,11,15,17,19,21,23,25}' — it confirms the same fact without exposing the factorization. Acceptable." |
-| 3. Candidate vs conclusion | "brute force might be wrong" | "A wrong key can produce readable English (e.g., ROT13 on 'hello' → 'uryyb'). My combined score (chi-squared + bigrams) is a statistical heuristic. On short texts (<30 chars) multiple keys score similarly. The output is a ranked candidate list; the human must decide." |
+| 3. Candidate vs conclusion | "brute force might be wrong" | "A wrong key can produce readable English (e.g., key 0 on 'bar' → 'bar', key 13 → 'one'). My combined score (chi-squared + bigrams) is a statistical heuristic. On short texts (<30 chars) multiple keys score similarly. The output is a ranked candidate list; the human must decide." |
 | 4. Frequency analysis | "I didn't do it because it's hard" | "I implemented chi-squared frequency analysis combined with bigram scoring. Chi-squared alone overfits on short texts; bigrams provide local structure evidence. The weighted combination puts the true key in top 3 for 8/10 test strings (20–200 chars). Weight=50 chosen by grid search." |
 
 **Your revised answers must:**
@@ -40,9 +40,9 @@ Swap laptops with a partner. **Do not talk them through it.** They must:
 
 1. `git clone <your-repo-url>`
 2. `cd compmath-u4-cipher-toolkit`
-3. `python3 toolkit.py --cipher shift --key 7 --text "hello"`
-4. `python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"`
-5. `python3 toolkit.py --cipher brute --text "khear"`
+3. `python3 toolkit.py --cipher shift --key 7 --text "hello"` then `python3 toolkit.py --cipher shift --key 7 --text "olssv" --decrypt`
+4. `python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"` then `python3 toolkit.py --cipher affine --key 5 --b 8 --text "rclla" --decrypt`
+5. `python3 toolkit.py --cipher brute --text "nkrru"`
 6. `python3 test_toolkit.py`
 7. `python3 demo_tamper.py`
 
@@ -68,11 +68,11 @@ Swap laptops with a partner. **Do not talk them through it.** They must:
 
 ## PART 3 — CNY BREAK BUILD PLAN (10 min)
 
-You have **10 days** (Feb 3–14). CNY is Feb 4–14 (Feb 3 half day). Fill this table with **specific 30-minute sessions**. One session per row. Commit at the end of every session.
+You have **12 days** (Feb 3–14). CNY break is Feb 3–14 (Fri Feb 2 is a half day). Fill this table with **specific 30-minute sessions**. One session per row. Commit at the end of every session.
 
 | date | session | target | commit message |
 |---|---|---|---|
-| Feb 3 (half) | 1 | | |
+| Feb 3 | 1 | | |
 | Feb 4 | 1 | | |
 | Feb 4 | 2 | | |
 | Feb 5 | 1 | | |
@@ -99,7 +99,7 @@ You have **10 days** (Feb 3–14). CNY is Feb 4–14 (Feb 3 half day). Fill this
 **Suggested targets (pick yours):**
 - Polish README defense (clarify, shorten, add code snippets)
 - Add docstrings to every function in all 4 modules
-- Add `--decrypt` flag to shift/affine (currently decrypt = encrypt with negative key)
+- Handle bad input with a one-line error message instead of a traceback
 - Handle stdin input (`--text -` reads from stdin)
 - Add `--verify-only` flag to `toolkit.py` (just checks manifest, exits)
 - Test on Windows line endings (clone on Windows VM or WSL)
@@ -108,7 +108,7 @@ You have **10 days** (Feb 3–14). CNY is Feb 4–14 (Feb 3 half day). Fill this
 
 **Rule:** No new features after Feb 10. Feb 11–14 are polish, test, document only.
 
-- ☐ Table filled with 22 specific sessions
+- ☐ Table filled with 23 specific sessions
 - ☐ No "new feature" sessions after Feb 10
 - ☐ Plan pushed to repo as `CNY_BUILD_PLAN.md`
 - ☐ `git commit -am "L15: CNY build plan locked" && git push`
@@ -126,7 +126,7 @@ You have **10 days** (Feb 3–14). CNY is Feb 4–14 (Feb 3 half day). Fill this
 
 ## 📋 TOMORROW
 
-**No class Feb 3 (half day) through Feb 14 (CNY break).**
+**No class Feb 3 through Feb 14 (CNY break; Fri Feb 2 is a half day).**
 
 **Next class: Feb 15** — Final checks, final push. **Feb 16** — Demo day.
 

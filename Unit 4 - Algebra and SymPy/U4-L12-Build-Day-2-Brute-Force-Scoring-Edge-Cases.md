@@ -66,7 +66,7 @@ elif args.cipher == "brute":
 
 - ☐ `bigram_score` and updated `brute_force_shift` in `modkit.py`
 - ☐ `toolkit.py` prints scored, sorted output
-- ☐ Test: `python3 toolkit.py --cipher brute --text "khear"` — top result should be `k=6 score=2 -> hello` (bigrams: he, ll)
+- ☐ Test: `python3 toolkit.py --cipher brute --text "nkrru"` — top result should be `k= 6 score= 2 -> hello` (bigrams: he, ll)
 - ☐ `git commit -am "L12: bigram scoring for brute force" && git push`
 
 ---
@@ -86,7 +86,7 @@ Every cipher must handle these without a traceback. Write the test **first**, th
 | affine a=13 | `--key 13 --b 0` | clear error: "a=13 not invertible mod 26" |
 | affine n=1 | (not user-facing) | internal: degenerate modulus handled |
 
-**Affine error message rule:** The user must learn *what* is wrong, not *where* it crashed. `ValueError("a=4 has no inverse mod 26; choose a in {1,3,5,7,9,11,15,17,19,21,23,25}")` is good. `ValueError("pow() 2nd argument cannot be negative when 3rd argument specified")` is not.
+**Affine error message rule:** The user must learn *what* is wrong, not *where* it crashed. `ValueError("a=4 not invertible mod 26")` is good. `ValueError("pow() 2nd argument cannot be negative when 3rd argument specified")` is not.
 
 - ☐ All eight rows tested, all behave as specified
 - ☐ No traceback reaches the user for any row
@@ -101,11 +101,11 @@ Add these tests to `test_toolkit.py`:
 
 ```python
 def test_brute_ranks_correctly():
-    out, err, code = run(["--cipher", "brute", "--text", "khear"])
+    out, err, code = run(["--cipher", "brute", "--text", "nkrru"])
     assert code == 0
     lines = out.strip().split("\n")
     top = lines[0]
-    assert "k=6" in top and "hello" in top, f"top candidate wrong: {top}"
+    assert top.startswith("k= 6 ") and "hello" in top, f"top candidate wrong: {top}"
     # scores should be non-increasing
     scores = [int(l.split("score=")[1].split()[0]) for l in lines if "score=" in l]
     assert all(scores[i] >= scores[i+1] for i in range(len(scores)-1)), "scores not sorted"
@@ -142,7 +142,7 @@ def test_edge_cases():
 
 ## TURN IN (Google Classroom, due 11:59 PM tonight)
 
-1. **Output of `toolkit.py --cipher brute --text "khear"`** showing top 5 lines with scores
+1. **Output of `toolkit.py --cipher brute --text "nkrru"`** showing top 5 lines with scores
 2. **Output of each edge case** (8 rows) showing actual behavior
 3. **Output of `python3 test_toolkit.py`** — all tests passed
 4. **One sentence**: which edge case was hardest to handle cleanly, and why?
@@ -153,7 +153,7 @@ def test_edge_cases():
 
 **Next:** L13 — Build Day 3. Frequency analysis as a *second* scoring signal (combine with bigrams), and the written defense (README) gets its first real draft. The manifest must verify on every run, not just on demand.
 
-**Reminder:** CNY break starts Feb 3 (half day). You have L13, L14, L15, then the break. Use the break for polish, not first-time coding.
+**Reminder:** CNY break starts Feb 3 (Fri Feb 2 is a half day). You have L13, L14, L15, then the break. Use the break for polish, not first-time coding.
 
 ## 🇹🇼 TAIWAN CONTEXT
 

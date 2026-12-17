@@ -28,15 +28,15 @@ python3 toolkit.py --cipher shift --key 7 --text "olssv"
 ### 0:30–1:00 — Affine Cipher
 ```bash
 python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"
-# output: <ciphertext>
-python3 toolkit.py --cipher affine --key 5 --b 8 --text "<ciphertext>"
+# output: rclla
+python3 toolkit.py --cipher affine --key 5 --b 8 --text "rclla" --decrypt
 # output: hello
 ```
 **Say:** "Affine cipher with modular inverse. Key 5 is invertible mod 26."
 
 ### 1:00–2:00 — Brute Force with Scoring
 ```bash
-python3 toolkit.py --cipher brute --text "khear"
+python3 toolkit.py --cipher brute --text "nkrru"
 ```
 **Say:** "Brute force tries all 26 shifts and ranks by combined chi-squared + bigram score. Top candidate is k=6 → 'hello'. This is a candidate list, not a proof — short texts can have multiple plausible decryptions."
 

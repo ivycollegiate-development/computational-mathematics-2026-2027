@@ -11,7 +11,7 @@ finally use it. If you kept it, this lesson takes twenty minutes and teaches you
 something true. If you did not, you will be reconstructing from memory, and
 that is still worth doing badly rather than not at all.
 
-**Three days of study remain after today, and the exams are Jan 18–21.**
+**Five study days remain, Jan 13–17, and the exams are Jan 18–21.**
 Whatever this lesson teaches you is the highest-leverage thing you can act on.
 
 ## PART 1 — REBUILD THE LOG (10 min)
@@ -105,7 +105,7 @@ something you did not, and I would rather know the plan is unrealistic than
 discover it the night before the exams.
 
 - ☐  Row 1 — hashing, and my evidence is: ______
-- ☐  Rows 3 and 4 — the three days that matter most. What is the
+- ☐  Rows 2, 3 and 4 — the three days that matter most. What is the
      highest-value thing I can put in each? ______
 - ☐  Am I leaving a day with nothing scheduled, on purpose, for sleep? Yes / No
 

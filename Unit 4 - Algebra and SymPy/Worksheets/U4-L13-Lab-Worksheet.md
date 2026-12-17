@@ -16,9 +16,9 @@ Add `ENGLISH_FREQ`, `chi_squared` and `combined_score` to `modkit.py`. Update `b
 
 ☐  `brute_force_shift` sorts by combined score, ascending
 
-☐  **`python3 toolkit.py --cipher brute --text "khear"`** runs. Top line: ______________________________
+☐  **`python3 toolkit.py --cipher brute --text "nkrru"`** runs. Top line: ______________________________
 
-☐  Lesson checkpoint: top is still `k=6 -> hello`. My top line is: ______________________________
+☐  Lesson checkpoint: top is still `hello` at k=6. My top line is: ______________________________
 
 ☐  **Long text test.** Encrypt a paragraph of about 100 letters with shift 13, then run brute on the ciphertext. Top `k`: ______
 
@@ -36,11 +36,11 @@ _____________________________________________________________________
 
 3. `chi_squared("hello")` = ______________   `bigram_score("hello")` = ______   `combined_score("hello")` = ______________
 
-4. `combined_score("khear")` = ______________. What does the negative sign mean here?
+4. `combined_score("nkrru")` = ______________. What does the positive number mean here?
 
 _____________________________________________________________________
 
-5. Look at your top line for `khear`. What happened to the lesson's claim that `k=6 -> hello` is still on top?
+5. Look at your top line for `nkrru`. Copy the top three lines. How far ahead of second place is first place?
 
 _____________________________________________________________________
 
@@ -52,7 +52,7 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
-8. Run brute after the change. If the program crashed, paste the last line of the traceback and the one change that fixed it.
+8. Run brute after updating the print format. Record the top line. Why must the score use `:8.2f` and not `:2d`?
 
 _____________________________________________________________________
 
@@ -62,7 +62,7 @@ The weight `50` in `combined_score` is a guess. Write a throwaway script (run on
 
 ☐  Weight chosen and documented in a comment in `modkit.py`: ______
 
-☐  8/10 test strings rank the true key in the top 3. My result: ______ / 10 at weight ______
+☐  Best top-3 count across the six weights: ______ / 10 at weight ______ (tie: pick 50 and say so)
 
 ☐  **`git commit -am "L13: tuned combined score weight" && git push`**
 
@@ -121,7 +121,7 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
-17. The lesson's sample README says ROT13 of `hello` is `uryyb` and is also a word. Check both claims. Is `uryyb` a word, and what would be a better example of a wrong key giving readable text?
+17. The lesson's sample README gives the example key 0 on `bar` gives `bar` and key 13 gives `one`, both English words. Check both: is `one` really the ROT13 of `bar`? And why is a short text with two readable candidates a problem for scoring?
 
 _____________________________________________________________________
 
@@ -136,7 +136,7 @@ _____________________________________________________________________
 ## Turn in
 
 - Output of brute force on a 100-char ciphertext: top 5 ranked.
-- Your chosen weight for the combined score and the 8/10 test result.
+- Your chosen weight for the combined score and the top-3 count for each weight you tried.
 - Link to `README.md` in your repo, public so the teacher can read it.
 - One sentence: which of the four defense questions is hardest to answer honestly?
 

@@ -90,7 +90,7 @@ Answer on paper (hand in before leaving):
 
 **Unit 5 — Sets & Probability** starts next class (L21).
 
-**Homework (optional, recommended):** Read the `itertools` docs (`product`, `combinations`, `permutations`). Try: `list(combinations("AKQJT", 5))` — how many 5-card hands from 10 cards?
+**Homework (optional, recommended):** Read the `itertools` docs (`product`, `combinations`, `permutations`). Try: `list(combinations("AKQJT98765", 5))` — how many 5-card hands from 10 cards?
 
 ---
 

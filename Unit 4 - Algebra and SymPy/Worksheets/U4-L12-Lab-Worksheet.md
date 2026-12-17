@@ -14,7 +14,7 @@ Add `ENGLISH_BIGRAMS`, `bigram_score` and the updated `brute_force_shift` to `mo
 
 ☐  `brute_force_shift` returns `(key, plaintext, score)` sorted by score, highest first
 
-☐  **`python3 toolkit.py --cipher brute --text "khear"`** prints scored, sorted output:
+☐  **`python3 toolkit.py --cipher brute --text "nkrru"`** prints scored, sorted output:
 
     First three lines:
 
@@ -34,7 +34,7 @@ Add `ENGLISH_BIGRAMS`, `bigram_score` and the updated `brute_force_shift` to `mo
 
 pairs: ______________  score: ______
 
-2. `bigram_score("khear")` = ______. List the pairs you counted as English.
+2. `bigram_score("nkrru")` = ______. List the pairs you counted as English.
 
 _____________________________________________________________________
 
@@ -46,9 +46,7 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
-5. The lesson says the top line for `khear` should be `k=6 score=2 -> hello`. What printed on top, and what is the `k=6` line for `khear`? Write both lines.
-
-top: ______________________________   `k=6`: ______________________________
+5. The lesson says the top line for `nkrru` should be `k=6 score=2 -> hello`. Write the top line and the second line.
 
 6. Is a top-scoring candidate a proof of the key? One sentence.
 
@@ -77,15 +75,15 @@ Every cipher must handle these without a traceback. Write the test first, then m
 
 ☐  **`git commit -am "L12: edge cases hardened" && git push`**
 
-7. For the `a=4` row, what printed **before** you added a check? On which operation, encrypt or decrypt, did the error appear?
+7. For the `a=4` row, what does your toolkit print, and on which operation, encrypt or decrypt, does the error appear?
 
 _____________________________________________________________________
 
-8. Quote the message your toolkit now prints for `a=4`. Does it name the invalid value and the valid set?
+8. Quote the message your toolkit prints for `a=4`. Does it name the invalid value and the valid set?
 
 _____________________________________________________________________
 
-9. Write the message your toolkit now prints for `a=13`.
+9. Write the message your toolkit prints for `a=13`.
 
 _____________________________________________________________________
 
@@ -121,11 +119,11 @@ Add `test_brute_ranks_correctly` and `test_edge_cases` to `test_toolkit.py`.
 
 ☐  **`git commit -am "L12: expanded test driver" && git push`**
 
-15. Run `test_brute_ranks_correctly`. What is `top`, and does `"k=6" in top and "hello" in top` pass?
+15. Run `test_brute_ranks_correctly`. What is `top`, and does the assertion pass?
 
 top: ______________________________   passes?  yes / no
 
-16. The print uses `f"k={k:2d}"`. For `k=6` that produces `k= 6`, with a space. Could the substring `"k=6"` ever be found? What should the assertion test instead?
+16. The print uses `f"k={k:2d}"`. For `k=6` that produces `k= 6`, with a space. Why does the assertion use `top.startswith("k= 6 ")` instead of `"k=6" in top`?
 
 _____________________________________________________________________
 
@@ -137,13 +135,13 @@ _____________________________________________________________________
 
 _____________________________________________________________________
 
-19. If `test_brute_ranks_correctly` fails, what does the driver print, and what exit code does it return?
+19. When every test passes, what does the driver print, and what exit code does it return?
 
 _____________________________________________________________________
 
 ## Turn in
 
-- Output of `toolkit.py --cipher brute --text "khear"` showing the top 5 lines with scores. In a fresh clone the top is whichever line your scorer ranks first; paste five.
+- Output of `toolkit.py --cipher brute --text "nkrru"` showing the top 5 lines with scores. In a fresh clone the top is whichever line your scorer ranks first; paste five.
 - Output of each edge case (8 rows) showing actual behavior.
 - Output of `python3 test_toolkit.py` showing `all tests passed`.
 - One sentence: which edge case was hardest to handle cleanly, and why?

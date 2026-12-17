@@ -83,7 +83,7 @@ def file_digest(path, chunk=8192):
     return h.hexdigest()
 
 
-def build_manifest(paths, out_path="manifest.txt"):
+def build_manifest(paths, out_path="manifest.sha256"):
     """Write one '<digest>  <path>' line per file. Returns the manifest as text."""
     lines = []
     for p in sorted(paths):
@@ -94,7 +94,7 @@ def build_manifest(paths, out_path="manifest.txt"):
     return body
 
 
-def check_manifest(manifest_path="manifest.txt"):
+def check_manifest(manifest_path="manifest.sha256"):
     """Return a list of (status, path) for every entry in the manifest."""
     results = []
     with open(manifest_path) as fh:
@@ -155,7 +155,7 @@ OK       data/log_3.csv
 
 # after changing ONE character in log_2.csv
 OK       data/log_1.csv   c631fec0c200
-CHANGED  data/log_2.csv   4bb5e7daa670    (was 03126db3b6a2)
+CHANGED  data/log_2.csv   ecd384f0ac6e    (was 03126db3b6a2)
 OK       data/log_3.csv   a9a6e3b7abb5
 ```
 

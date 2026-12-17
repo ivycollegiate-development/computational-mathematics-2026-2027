@@ -22,6 +22,7 @@ Update `toolkit.py`:
 #!/usr/bin/env python3
 """Cipher Toolkit — shift, affine, brute-force with integrity manifest."""
 
+import os
 import sys
 import argparse
 import integrity
@@ -31,6 +32,8 @@ MANIFEST_FILES = ["toolkit.py", "symkit.py", "modkit.py", "integrity.py", "test_
 
 def verify_manifest_or_die():
     """Check manifest on startup. Exit with clear message if any file changed."""
+    if not os.path.exists("manifest.sha256"):
+        return  # first run: no manifest yet; main() creates it at the end
     results = integrity.check_manifest("manifest.sha256")
     changed = [(s, p) for s, p in results if s == "CHANGED"]
     missing = [(s, p) for s, p in results if s == "MISSING"]
@@ -53,6 +56,7 @@ def main():
     parser.add_argument("--key", type=int, help="shift key (0-25) or affine 'a'")
     parser.add_argument("--b", type=int, help="affine 'b' parameter")
     parser.add_argument("--text", help="text to encrypt/decrypt; if omitted, reads stdin")
+    parser.add_argument("--decrypt", action="store_true", help="decrypt instead of encrypt (shift, affine)")
     args = parser.parse_args()
 
     # ... existing cipher logic ...

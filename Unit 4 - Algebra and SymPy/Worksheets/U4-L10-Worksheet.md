@@ -137,15 +137,15 @@ Run each case. Write what actually printed, not what should print.
 
 ☐  Your error messages say what is wrong, not just that something broke
 
-14. Which case leaked a traceback? Paste the last line.
+14. Run the edge-case rows. Does any case leak a traceback? What does the CLI print for `a=4`, and with what exit code?
 
 _____________________________________________________________________
 
-15. Pick one error message and quote it. Does it say what is wrong, or only that something broke?
+15. Quote the message for `a=4`. Does it name the invalid value? Does it list the valid keys?
 
 _____________________________________________________________________
 
-16. Which case printed a result instead of raising, and what should happen instead?
+16. Which case cannot be reached from the CLI, and which function raises its error?
 
 _____________________________________________________________________
 

@@ -24,14 +24,14 @@ cd compmath-u4-cipher-toolkit
 
 # 1. Shift cipher round-trip
 python3 toolkit.py --cipher shift --key 7 --text "hello"
-python3 toolkit.py --cipher shift --key 7 --text "olssv"
+python3 toolkit.py --cipher shift --key 7 --text "olssv" --decrypt
 
 # 2. Affine cipher round-trip (all valid a)
 python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"
-python3 toolkit.py --cipher affine --key 5 --b 8 --text "<ciphertext-from-above>"
+python3 toolkit.py --cipher affine --key 5 --b 8 --text "<ciphertext-from-above>" --decrypt
 
 # 3. Brute force ranks correctly
-python3 toolkit.py --cipher brute --text "khear"
+python3 toolkit.py --cipher brute --text "nkrru"
 
 # 4. Test driver
 python3 test_toolkit.py
@@ -69,7 +69,7 @@ python3 toolkit.py --cipher affine --key 13 --b 0 --text "hello"
 | `test_toolkit.py` prints "all tests passed" | ☐ |
 | `demo_tamper.py` completes successfully | ☐ |
 | `README.md` has all 4 defense answers (strong level) | ☐ |
-| `CNY_BUILD_LOG.md` has 22 entries (or documented gaps) | ☐ |
+| `CNY_BUILD_LOG.md` has 23 entries (or documented gaps) | ☐ |
 | No tracebacks reach user for any input | ☐ |
 
 ---
@@ -102,7 +102,7 @@ git push
 **Demo order (30 seconds each):**
 1. `git clone` → `python3 toolkit.py --cipher shift --key 7 --text "hello"`
 2. `python3 toolkit.py --cipher affine --key 5 --b 8 --text "hello"`
-3. `python3 toolkit.py --cipher brute --text "khear"` (show top 3)
+3. `python3 toolkit.py --cipher brute --text "nkrru"` (show top 3)
 4. `python3 demo_tamper.py` (tamper → fail → restore → pass)
 5. One audience question
 

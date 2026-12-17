@@ -15,7 +15,7 @@ Deadline: 11:59 PM tonight. The clone in Part 1 is made in a new directory, not 
 | 2 | `--cipher shift --key 7 --text "olssv"` | | | |
 | 3 | `--cipher affine --key 5 --b 8 --text "hello"` | | | |
 | 4 | `--cipher affine --key 5 --b 8 --text "<row 3 output>"` | | | |
-| 5 | `--cipher brute --text "khear"` | | | |
+| 5 | `--cipher brute --text "nkrru"` | | | |
 | 6 | `python3 test_toolkit.py` | | | |
 | 7 | `python3 demo_tamper.py` | | | |
 | 8 | `python3 test_toolkit.py` again | | | |

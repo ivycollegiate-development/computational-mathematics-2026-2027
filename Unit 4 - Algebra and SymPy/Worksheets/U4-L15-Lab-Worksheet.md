@@ -52,7 +52,7 @@ I hand over the laptop and say nothing. My partner runs the seven steps; I write
 
 8. First check that failed, or `none`: ______________________________. What the screen said: ______________________________
 
-9. Line 1 of my partner's `brute --text "khear"` output: ______________________________. Does any of the top three lines read as English (yes/no): __________. What I would change about the demo string: ______________________________
+9. Line 1 of my partner's `brute --text "nkrru"` output: ______________________________. Is the top line `hello` (yes/no): __________. Why does a five-letter string make ranking less reliable than a 20-letter sentence? ______________________________
 
 10. One question my partner could not answer from my README alone: ______________________________. The sentence I added so the next reader can: ______________________________
 
