@@ -267,7 +267,7 @@ _________________________________________________________________________
 
 ## Bonus (not graded — for discussion)
 
-39. You built a histogram of login success rates and see three days below 0.75. Your partner says "those are outliers, drop them." You say "no, they're the story." Who is right, and why?
+39. You built a histogram of login success rates and see 53 of the 60 days below 0.75. Your partner says "those are outliers, drop them." You say "no, they're the story." Who is right, and why?
 
 _________________________________________________________________________
 

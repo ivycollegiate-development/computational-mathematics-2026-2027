@@ -43,7 +43,7 @@ The point of naming all three: a visualization is only as good as the honesty of
 
 Now the three cases from class. Each has a real number behind it — use them.
 
-**Case A.** The campus network dataset has daily `failed_logins` counts. A chart of that makes a bad week look worse than it was. The counts run from **7** on the quietest day to **168** on the worst. What is the honest fix?
+**Case A.** The campus network dataset has daily `failed_logins` counts. A chart of that makes a bad week look worse than it was. The counts run from **0** on the quietest day to **33** on the worst. What is the honest fix?
 
    _________________________________________________________________________
 

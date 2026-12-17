@@ -36,7 +36,7 @@
 
    | Scenario | Chart type |
    |----------|------------|
-   | Phishing reports over 72 days | |
+   | Phishing reports over 60 days | |
    | Weekday vs weekend average reports | |
    | Distribution of login success rates | |
 

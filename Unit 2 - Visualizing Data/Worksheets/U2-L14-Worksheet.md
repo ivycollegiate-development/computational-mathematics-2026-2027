@@ -8,7 +8,7 @@ Closed notes. 25 minutes, then swap, grade with the key, and correct every miss 
 
 ### Section A — Chart types and when to use them
 
-1. You have 72 days of phishing reports (a sequence in time). Which chart type, and why?
+1. You have 60 days of phishing reports (a sequence in time). Which chart type, and why?
 
 _________________________________________________________________________
 
@@ -16,7 +16,7 @@ _________________________________________________________________________
 
 _________________________________________________________________________
 
-3. You want to see the distribution of login success rates across all 72 days (one column, shape of the data). Which chart type?
+3. You want to see the distribution of login success rates across all 60 days (one column, shape of the data). Which chart type?
 
 _________________________________________________________________________
 
