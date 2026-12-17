@@ -1,6 +1,6 @@
 # U4 L06 — Midterm Consolidation I: Units 1–4 on Paper, Cold (Full Period)
 
-**LO:** find your own gaps across Units 1–4 before the midterm, in writing, with no machine to hide behind.
+**LO:** find your own gaps across Units 1–3 before the midterm, and confirm that your four-day-old Unit 4 skills hold up on paper, in writing, with no machine to hide behind.
 
 **No laptop today. Pencil, notebook, and your own brain.** This is the first
 half of a two-day consolidation block. Today's job is not to learn anything. It
@@ -9,6 +9,13 @@ is to find out what you have been carrying without checking.
 **Midterms are Jan 18–21.** That is six days from today, and today is the last
 scheduled lesson before you start studying. Treat this as the diagnostic that
 tells you how to spend those six days.
+
+**Scope of the midterm.** The midterm paper covers Units 1, 2 and 3 only:
+30 multiple-choice items, then written sections on Unit 1, Unit 2, Unit 3 and a
+short code item. Section D today is a Unit 4 check. It is here because those
+skills are four days old and because they carry straight into L07 to L09, not
+because Unit 4 is on the exam. A poor Section D score sends you back to the
+Unit 4 lessons, not to midterm review.
 
 ## PART 1 — SET THE CLOCK (3 min, at the start)
 
@@ -87,7 +94,7 @@ makes it identifying even with the names removed. ______
 C6. Explain in one sentence what **generalization** does, and why it costs you
 accuracy. ______
 
-### Section D — Algebra and SymPy (Unit 4) — 8 questions, ~16 min
+### Section D — Algebra and SymPy (Unit 4) — 8 questions, ~16 min (Unit 4 check, not on the midterm)
 
 D1. What is the difference between `3*x` and `3*x*` in Python, and what does it
 mean that Python accepts the first? ______

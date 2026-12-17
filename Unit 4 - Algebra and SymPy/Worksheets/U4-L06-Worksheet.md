@@ -2,7 +2,7 @@
 
 Names: ___________________________  Date: ____  Period: ____   Start: __________  Stop: __________
 
-No laptop today. Pencil and notebook only. This is the diagnostic that tells you how to spend the six days before the midterm, so the paper is marked on method: show work, and a bare answer earns no credit. If you cannot do a question, write `SKIP` and move on. Mark every question where you were **guessing** with a `?`. Those marks are the most valuable thing on the page.
+No laptop today. Pencil and notebook only. This is the diagnostic that tells you how to spend the six days before the midterm, so the paper is marked on method: show work, and a bare answer earns no credit. The midterm covers Units 1, 2 and 3 only. Section D is a Unit 4 check for the lessons that follow, not exam content. If you cannot do a question, write `SKIP` and move on. Mark every question where you were **guessing** with a `?`. Those marks are the most valuable thing on the page.
 
 ## 1: Rules for the 50 minutes
 
@@ -89,7 +89,7 @@ No laptop today. Pencil and notebook only. This is the diagnostic that tells you
 
     _____________________________________________________________________
 
-## 5: Section D: Algebra and SymPy (Unit 4), 8 questions
+## 5: Section D: Algebra and SymPy (Unit 4), 8 questions (Unit 4 check, not on the midterm)
 
 17. What is the difference between `3*x` and `3*x*` in Python, and what does it mean that Python accepts the first?
 
